@@ -2,7 +2,7 @@
 
 [![Preprint](https://img.shields.io/badge/Preprint-bioRxiv%20%2F%20medRxiv%20v2-1E3A5F)](preprint_biorxiv_v2/Kawasaki_Disease_Preprint_bioRxiv_v2.pdf)
 [![License](https://img.shields.io/badge/Code%20%26%20Data-Open%20Reproducible-0D9488)](#data-and-code-availability)
-[![Zenodo](https://img.shields.io/badge/Zenodo%20Archive-Release%20DOI%20Pending-64748B)](#citation)
+[![Zenodo](https://img.shields.io/badge/Zenodo%20DOI-10.5281%2Fzenodo.25787452-0D9488)](https://doi.org/10.5281/zenodo.25787452)
 
 **Author:** Zilong Wu / 武子龙 (Orion Biotech / 三极塔生物, New Zealand; Sanjita (Beijing) Biotechnology Co., Ltd. / 三极塔（北京）生物科技有限公司, Beijing, China)  
 **Contact:** `z.wu@orion-biotech.com`
@@ -69,4 +69,4 @@ kawasaki/
 
 ## Citation
 
-> Wu Z. *A Two-Arm Architecture of Kawasaki Disease: SLAMF7 Genetics and Early-Life BCG-Amplifiable CXCR3 Immunity Converging on Infant Coronary Smooth-Muscle Vulnerability (ELN/SOX17/MEOX1, Low SMAD7/NLRC5) Across 60-Year Surveillance, 13 Sequencing Projects, and Five Heart Atlases.* bioRxiv / medRxiv Preprint v2 (2026). Code & audited outputs: `https://github.com/fatgingercats/kawasaki`.
+> Wu Z (武子龙). *A Two-Arm Architecture of Kawasaki Disease: SLAMF7 Genetics and Early-Life BCG-Amplifiable CXCR3 Immunity Converging on Infant Coronary Smooth-Muscle Vulnerability (ELN/SOX17/MEOX1, Low SMAD7/NLRC5) Across 60-Year Surveillance, 13 Sequencing Projects, and Five Heart Atlases.* bioRxiv / medRxiv Preprint v2 (2026). Code & audited outputs: `https://github.com/fatgingercats/kawasaki`; Archival supplementary data & figures DOI: `https://doi.org/10.5281/zenodo.25787452`.
