@@ -140,7 +140,7 @@ def main():
                 if in_abstract:
                     body_parts.append("</section>")
                     in_abstract = False
-                body_parts.append(f'<div class="page-break"></div><h2 class="sec-h1">{inline_fmt(htxt)}</h2>')
+                body_parts.append(f'<h2 class="sec-h1">{inline_fmt(htxt)}</h2>')
             elif htxt == "Declarations":
                 body_parts.append(f'<div class="page-break"></div><h2 class="sec-h1">{inline_fmt(htxt)}</h2>')
             elif htxt == "References":
