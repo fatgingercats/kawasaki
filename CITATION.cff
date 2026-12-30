@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use these analyses, curated datasets, or findings, please cite this work as below."
+type: software
+title: "A Two-Arm Model of Kawasaki Disease: SLAMF7 Genetics and Early-Life BCG/CXCR3 Immunity Converging on Infant Coronary Vulnerability (ELN/SOX17/MEOX1, Low SMAD7/NLRC5) Across 60-Year Surveillance, 13 Sequencing Projects, and Five Heart Atlases"
+version: "2.0.0"
+date-released: "2026-12-31"
+doi: "10.5281/zenodo.25787452"
+url: "https://github.com/fatgingercats/kawasaki"
+repository-code: "https://github.com/fatgingercats/kawasaki"
+authors:
+  - family-names: "Wu"
+    given-names: "Zilong"
+    name-suffix: "(武子龙)"
+    email: "z.wu@orion-biotech.com"
+    affiliation: "Orion Biotech (三极塔生物), New Zealand; Sanjita (Beijing) Biotechnology Co., Ltd. (三极塔（北京）生物科技有限公司), Beijing, China"
+keywords:
+  - "Kawasaki disease"
+  - "coronary artery aneurysm"
+  - "BCG trained immunity"
+  - "SLAMF7 eQTL"
+  - "CXCR3"
+  - "human heart single-cell atlas"
+  - "viral metagenomics"
+  - "MIS-C"
+  - "epidemiology"
+  - "machine-readable biomedical knowledge"
+preferred-citation:
+  type: article
+  title: "A Two-Arm Model of Kawasaki Disease: SLAMF7 Genetics and Early-Life BCG/CXCR3 Immunity Converging on Infant Coronary Vulnerability (ELN/SOX17/MEOX1, Low SMAD7/NLRC5) Across 60-Year Surveillance, 13 Sequencing Projects, and Five Heart Atlases"
+  authors:
+    - family-names: "Wu"
+      given-names: "Zilong"
+      affiliation: "Orion Biotech (三极塔生物), New Zealand; Sanjita (Beijing) Biotechnology Co., Ltd. (三极塔（北京）生物科技有限公司), Beijing, China"
+  year: 2026
+  doi: "10.5281/zenodo.25787452"
+  url: "https://github.com/fatgingercats/kawasaki"

@@ -19,6 +19,23 @@
 
 ---
 
+## Machine-Readable Scientific Discovery Index (AI-Ready)
+
+This repository exposes a structured, machine-readable scientific index so human researchers and automated research agents can rapidly audit every finding, metric, evidence grade, negative result, limitation, and citation provenance:
+
+| File | Description |
+|---|---|
+| [`RESEARCH_SUMMARY.md`](RESEARCH_SUMMARY.md) | Rapid entry point summarizing the Two-Arm Model and cross-linked finding IDs |
+| [`FINDINGS.json`](FINDINGS.json) | Machine-readable JSON index of 18 core findings with numeric metrics, datasets, sample sizes, evidence grades, and caveats |
+| [`HYPOTHESES.md`](HYPOTHESES.md) | Evidentiary status ledger across 14 Kawasaki disease etiological and mechanistic hypotheses |
+| [`NEGATIVE_RESULTS.csv`](NEGATIVE_RESULTS.csv) | 26 verified negative findings, null bounds, and technical artifacts (RFC-4180 CSV) |
+| [`EVIDENCE_MATRIX.csv`](EVIDENCE_MATRIX.csv) | 18-row crosswalk mapping datasets, control arms, sample reuse, validation status, and model discrimination |
+| [`LIMITATIONS.md`](LIMITATIONS.md) | Explicit counterexamples, ecological/confounding boundaries, and prospective validation designs |
+| [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md) | Environment setup, module-to-output execution map, and public dataset compliance |
+| [`CITATION.cff`](CITATION.cff) | Standardized CFF v1.2.0 author, affiliation, version, and Zenodo DOI metadata |
+
+---
+
 ## Key Discoveries at a Glance
 
 Across **60 years of Japanese national surveillance (`1965–2024`, `N = 475,529`)**, **four national BCG vaccination natural experiments (`>410,000` KD cases + `1.21M` birth cohort)**, **European (`N = 8,456`) and Japanese JECS (`N = 61,862`) GWAS**, **46 GEO blood transcriptomics series**, **13 public raw sequencing projects (14 tissue compartments)**, **six audited shared-epitope papers (`2008–2026`)**, **four *in vivo* human BCG transcriptomes**, **two independent human blood scRNA-seq cohorts**, **mouse LCWE aortitis scRNA-seq**, **prep-matched acute KD vs acute MIS-C RNA-seq**, and **five human heart atlases (`251,338` cells + `12,744` RCA spatial spots)**, this study establishes a **Two-Arm Architecture** of Kawasaki disease alongside a transparent negative-and-null boundary ledger:
