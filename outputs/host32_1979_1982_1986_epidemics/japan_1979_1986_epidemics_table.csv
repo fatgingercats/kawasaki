@@ -1,0 +1,11 @@
+year,survey_wave,is_epidemic,annual_rate_0_4y_per_100k,peak_months,peak_age_months,male_female_ratio,cardiac_sequelae_pct,sibling_case_pct,recurrence_pct,spatial_pattern_notes,source_pdf
+1979,6th_1979_1980,yes,NA,Mar-May (peak ~Apr-May),9-11m (88.8% <=5y),NA,NA,NA,NA,SW to NE wave: Kyushu/Shikoku Mar -> Kanto Apr -> Tohoku/Hokkaido May (parallel to 1978 Flu A),report6.pdf
+1980,6th_1979_1980,no,NA,winter/spring,9-11m,NA,NA,NA,NA,post-epidemic trough,report6.pdf
+1981,7th_1981_1982,no,NA,winter/spring,9-11m,NA,NA,NA,NA,pre-epidemic baseline,report7.pdf
+1982,7th_1981_1982_and_9th_T5,yes,194.7,Mar-Jun (peak May: 3600 cases),9-11m (M 470 / F 386 per 100k),1.30,16.5,2.1,3.1,Chubu/Hokuriku peak (Ishikawa 331 / Shizuoka 330 / Nagano 318 vs Okinawa 31.7 = 10x gradient),report7.pdf;mcls9report.pdf
+1983,8th_1983_1984_and_9th_T5,no,NA,non-epidemic,9-11m,1.40,16.7,1.3,4.4,inter-epidemic baseline,report8.pdf;mcls9report.pdf
+1984,8th_1983_1984_and_9th_T5,no,NA,non-epidemic,9-11m,1.40,18.0,1.4,3.5,inter-epidemic baseline,report8.pdf;mcls9report.pdf
+1985,9th_1985_1986_T5,onset_dec,NA,Dec onset (Tokyo 225.7),9-11m (85.5% <4y in 1985-86),1.40,16.6,1.6,4.3,Started in Kanto (Tokyo 225.7) late 1985,mcls9report.pdf
+1986,9th_1985_1986_T5,yes,NA,Dec 1985-May 1986 (spring peak),9-11m (85.5% <4y in 1985-86),1.30,17.0,1.9,3.0,Kanto -> Hokkaido (70.7->307.3 = 4.3x) & Tohoku (Akita 5x),mcls9report.pdf
+2018-2019,25th_modern_baseline,endemic_high,359.0-371.0,Jan winter peak + summer,9-11m,1.35,2.6,2.1,4.2,Modern endemic baseline nearly 2x higher than 1982 mega-epidemic (no 3-4y nationwide SIR waves),host23_bcg_26yr
+2023-2024,28th_post_covid,post_covid_rebound,385.5,winter/spring,older shift (5-9y +129.5% vs pre-COVID),1.35,NA,NA,NA,Immunity-debt older-child surge sharply contrasts with 1979/1982/1986 infant-locked waves,host23_bcg_26yr

@@ -1,0 +1,7 @@
+   chain  label ref  metric     median   baseline         p         q
+15   TRB  KDCAL  KD     top   0.002263   0.020083  0.033566  0.338083
+2    IGH     KD  NC  length  17.141037  17.575165  0.039984  0.338083
+5    IGH     KD  NC    IGHM   0.290471   0.207204  0.062526  0.338083
+16   TRB  KDCAL  KD    pair   0.000049   0.000858  0.075524  0.338083
+3    IGH     KD  NC    IGHA   0.395291   0.438745  0.093912  0.338083
+9    IGH  KDCAL  KD    IGHA   0.494049   0.395291  0.198601  0.520280

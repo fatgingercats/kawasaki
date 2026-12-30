@@ -1,0 +1,23 @@
+         panel  model       auc     brier
+0       plasma      0  0.641770  0.207791
+1       plasma      1  0.631366  0.209354
+2       plasma      2  0.665839  0.204291
+3            B      0  0.641770  0.207791
+4            B      1  0.641460  0.207100
+5            B      2  0.632298  0.208428
+6   neutrophil      0  0.641770  0.207791
+7   neutrophil      1  0.637888  0.209650
+8   neutrophil      2  0.642547  0.207887
+9            T      0  0.641770  0.207791
+10           T      1  0.630280  0.208244
+11           T      2  0.635093  0.205663
+             panel  model       auc     brier
+12  train_selected      0  0.641770  0.207791
+13  train_selected      1  0.636957  0.208098
+14  train_selected      2  0.657143  0.205434
+feature
+plasma        103
+T              20
+BLK            16
+neutrophil     11
+Name: count, dtype: int64

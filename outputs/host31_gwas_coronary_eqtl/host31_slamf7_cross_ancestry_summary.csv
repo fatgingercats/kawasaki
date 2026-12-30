@@ -1,0 +1,7 @@
+variant,gene,dist_to_gene_kb,dist_to_fcgr2a_kb,risk_allele,eu_beta,eu_se,eu_p,jecs_beta,jecs_se,jecs_p,meta_beta,meta_se,meta_z,meta_p,gtex_top_tissue,gtex_gene,gtex_nes,gtex_p,af_jpt_1000g,af_jecs_jp,af_eas_gnomad,af_eur_gnomad,af_afr_1000g,ld_fcgr2a_eur_jpt
+rs563781,SLAMF7,+24.6,726.0,C,+0.2941,0.0645,6.68e-06,+0.2174,0.0828,8.62e-03,+0.2652,0.0509,+5.215,1.84e-07,Esophagus_Mucosa / Spleen,SLAMF7,+0.178 / +0.145,3.51e-09 / 2.26e-05,0.8942,0.8666,0.8237,0.6510,0.4561,none (r2<0.05 in EUR & JPT)
+rs289724,NLRC5/CETP,0 (intragenic NLRC5),NA,T,+0.2330,NA,1.34e-04,+0.0013,0.0572,9.82e-01,NA,NA,NA,NA,Whole_Blood,NLRC5,-0.127,1.11e-05,NA,0.6378,NA,NA,NA,NA
+rs145527875,BAMBI,+207.4,NA,A,NA,NA,NA,+0.4194,0.0977,1.76e-05,NA,NA,NA,NA,none (EUR AF 0.32%),NA,NA,NA,0.0433,0.0710,0.0795,0.0032,NA,NA
+rs144341101,NGFR,+171.5,NA,A (C protective),NA,NA,NA,-0.5278 (C),0.1260,2.78e-05,NA,NA,NA,NA,none (EUR AF 0.01%),NA,NA,NA,0.0385 (C),0.0601 (C),0.0595 (C),0.0001 (C),NA,NA
+rs79552650,MEOX1,0 (intragenic),NA,A (C protective),NA,NA,NA,-1.0499 (C),0.2673,8.60e-05,NA,NA,NA,NA,none (EUR AF 0.00%),NA,NA,NA,0.0288 (C),0.0172 (C),0.0118 (C),0.0000 (C),NA,NA
+rs36025258,SMAD7,0 (intragenic),NA,AAA (AA protective),NA,NA,NA,-0.2309 (AA),0.0630,2.49e-04,NA,NA,NA,NA,none,NA,NA,NA,0.8317 (AA),0.7953 (AA),0.6938 (AA),0.4735 (AA),NA,NA

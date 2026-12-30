@@ -1,0 +1,16 @@
+gsm,title,tissue,disease,col
+GSM1572233,KD1 - untreated,coronary artery,untreated Kawasaki Disease,X8502X3
+GSM1572234,KD2 - untreated,coronary artery,untreated Kawasaki Disease,X10229X2
+GSM1572235,KD3 - untreated,coronary artery,untreated Kawasaki Disease,X10229X1
+GSM1572236,KD4 - untreated,coronary artery,untreated Kawasaki Disease,X9374X3
+GSM1572237,KD5 - treated,coronary artery,treated Kawasaki Disease,X8898X1
+GSM1572238,KD6 - treated,coronary artery,treated Kawasaki Disease,X8898X2
+GSM1572239,KD7 - treated,coronary artery,treated Kawasaki Disease,X8502X4
+GSM1572240,KD8 - treated,coronary artery,treated Kawasaki Disease,X10229X3
+GSM1572241,C1,coronary artery,Control,X8898X8
+GSM1572242,C2,coronary artery,Control,X8898X5
+GSM1572243,C3,coronary artery,Control,X8502X2
+GSM1572244,C4,coronary artery,Control,X8502X1
+GSM1572245,C5,coronary artery,Control,X8898X3
+GSM1572246,C6,coronary artery,Control,X8898X4
+GSM1572247,C7,coronary artery,Control,X8898X7

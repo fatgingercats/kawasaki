@@ -1,0 +1,155 @@
+id,disease,disease stage,cdna prep,group,il1,neutrophil
+MC-203040,MIS-C,acute,polyA capture,MIS-C,1.6058215637448119,1.150544802064551
+MC-203041,MIS-C,acute,polyA capture,MIS-C,1.2471979053812032,1.4556890756609553
+MC-203050,MIS-C,acute,polyA capture,MIS-C,1.9942390524969948,2.152940844442774
+MC-203055,MIS-C,acute,polyA capture,MIS-C,1.3899909825159007,1.1275217616742592
+MC-203060,MIS-C,acute,polyA capture,MIS-C,1.5837853887858975,1.400367205492766
+MC-203061,MIS-C,acute,polyA capture,MIS-C,1.3255985059430264,1.274970838393407
+MC-203063,MIS-C,acute,polyA capture,MIS-C,1.2674793213360915,1.373231448193843
+MC-203064,MIS-C,acute,polyA capture,MIS-C,2.0432357407721042,2.0446722517929548
+MC-203046,MIS-C,acute,polyA capture,MIS-C,1.053384497342511,1.135784981926344
+MC-204026,MIS-C,acute,polyA capture,MIS-C,0.7756503083214792,0.603793443233955
+UCSD-153005,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.3100684513814659,-0.2901478911457895
+UCSD-153007,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.20673845109812117,-0.1346204271263971
+UCSD-153017,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.21884358890347574,-0.04672021296993899
+UCSD-153023,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.4044520991629719,-0.31832796454885093
+UCSD-153027,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.3028544556477853,-0.25326260555804414
+UCSD-153030,Kawasaki Disease,acute,ribosomal/globin depletion,KD,0.29054202771245535,0.3529710692071409
+UCSD-153035,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.4080121998340735,-0.2650944591561199
+UCSD-153039,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.28996981721291515,-0.10918083066758054
+UCSD-153079,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.41306330505824956,-0.32136848594401124
+UCSD-163028,Kawasaki Disease,acute,ribosomal/globin depletion,KD,0.14535388781329597,0.27188574032167845
+UCSD-3094-A,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.0995639435032437,-0.053125137525475985
+UCSD-3188,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.4451435522336497,-0.28753373032963725
+UCSD-3237-A,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.21319368131103306,-0.2046260833290864
+UCSD-3290-A,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.0838815713208048,-0.14493666200034874
+UCSD-3318,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.9859152580299452,-0.8138030329482504
+UCSD-3386-A,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.2865725900129843,-0.24600756135798868
+UCSD-3518,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.3296434375579812,-0.3008866611622915
+UCSD-3528,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.2448380230940291,-0.17731071723923328
+UCSD-3553-A,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.42026761502838267,-0.36229619710092253
+UCSD-3572,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.3604954776948648,-0.32839615742701134
+UCSD-3573,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.9820424891539218,-0.8180212445137919
+UCSD-3578,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.5172056791343314,-0.3573975634908932
+UCSD-3581,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.17958657910472936,-0.258538555442336
+UCSD-3589,Kawasaki Disease,acute,ribosomal/globin depletion,KD,0.01186006614319264,-0.012284170456835006
+UCSD-3591,Kawasaki Disease,acute,ribosomal/globin depletion,KD,0.31343679063469126,0.2503897394581968
+UCSD-3596,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.2491225126336619,-0.189628960967393
+UCSD-3598,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.07167344509627945,0.18033451384754723
+UCSD-3602,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.168978539029811,-0.15071848983542327
+UCSD-3604-A,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.05659027371000266,-0.06025425697893215
+UCSD-3607,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.0026919223055712075,-0.014639367048894103
+UCSD-3610,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.48030356187340695,-0.407810032640338
+UCSD-3612,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.45569027633164483,-0.3651991117728977
+UCSD-3615,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.3790963043788122,-0.3411561891637493
+UCSD-3620,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.5574730815578013,-0.41858243890021374
+UCSD-3625,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.3924799855015472,-0.2866281906830618
+UCSD-3627-A,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.07660358547368376,-0.16096866395701367
+UCSD-3633,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.4522674168275417,-0.23855223609197326
+UCSD-3637-A,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.04222474484884869,-0.06718934908529624
+UCSD-3639,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.30468289970806595,-0.2175308556111633
+UCSD-3641,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.22927535495282106,-0.1690921151329617
+UCSD-3645,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.3352246537936788,-0.22613430706491297
+UCSD-3659,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.45388548976649984,-0.3955654065391823
+UCSD-3662,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.4277139480518578,-0.24136113712779278
+UCSD-3665,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.4231536895461341,-0.294591047920408
+UCSD-3667,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.23215377575183557,-0.23510065170782599
+UCSD-3674-A,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.32937983744040233,-0.2407527346341618
+UCSD-3675,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.2628826439903319,-0.19476249519287742
+UCSD-3682,Kawasaki Disease,acute,ribosomal/globin depletion,KD,0.14555295921703496,0.19364999789561416
+UCSD-3693,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.1088491064482854,-0.14092497747609095
+UCSD-3696,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.30621508538003867,-0.15074050123085153
+UCSD-3698-A,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.18432262037778172,-0.17474161892938286
+UCSD-3704,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.3967219113459004,-0.34129040353631956
+UCSD-3718,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.4834506230145001,-0.11562756305113675
+UCSD-3720,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.4390100155539254,-0.33906484579898694
+UCSD-3727,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.6620071583563728,-0.5353580002906517
+UCSD-3740,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.4120623331041634,-0.3466661585424592
+UCSD-3749,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.06366545028320475,-0.13851308787757993
+UCSD-3752-A,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.40452384308617395,-0.29122795549977487
+UCSD-3753,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.16001455286201371,-0.23528623727429127
+UCSD-3755-A,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.29612525233961123,-0.12831576398438177
+UCSD-3758,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.04163966147511572,-0.025672474373305745
+UCSD-3764,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.379565705752797,-0.1428255254215706
+UCSD-3768,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.3668820162319532,-0.2810402890435466
+UCSD-3775-A,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.26179210628022276,-0.23641202448545853
+UCSD-3777,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.22578367474585695,-0.22887354072921567
+UCSD-3780-A,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.2659098503880806,-0.22456637573330449
+UCSD-3783,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.2716586332082915,-0.3122917462178745
+UCSD-3786-A,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.1536456466838549,-0.2626499598926934
+UCSD-3790-A,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.24558277882250634,-0.22602850096773447
+UCSD-3792-A,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.4380326536920302,-0.30090533589847407
+UCSD-3802,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.29888499346261693,-0.21789429195144858
+UCSD-3808-A,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.13380362521771824,-0.2071694981524854
+UCSD-3811,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.22461741530946078,-0.19259640808123676
+UCSD-3815-A,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.20447603507693737,-0.2280304036445358
+UCSD-3821,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.15833805460438063,-0.157497001185352
+UCSD-3824-A,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.47491087130224935,-0.34285938772743485
+UCSD-3826-A,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.9850892960454714,-0.8214026870586246
+UCSD-3827-A,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.321981941464359,-0.32110999760643566
+UCSD-3829-A,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.4232792557946459,-0.3261961579713642
+UCSD-3833-A,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.30867468531836556,-0.31952290629694785
+UCSD-3836,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.6039200711106528,-0.48746533657759994
+UCSD-3838,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.9811550966295942,-0.8103130576079551
+UCSD-3845,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.30020415195456096,-0.2570294862134216
+UCSD-3847,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.5760221480595358,-0.43074597595015185
+UCSD-3848-A,Kawasaki Disease,acute,ribosomal/globin depletion,KD,0.1672182756412665,0.18551282151817108
+UCSD-3853,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.44899581700466135,-0.349787365158829
+UCSD-3855,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.3865746035870449,-0.27645486588140367
+UCSD-3858,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.38711250731812874,-0.22591934145938014
+UCSD-3867,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.006611751685022038,-0.011533739088415866
+UCSD-3868-A,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.34639169699233824,-0.2938759734268984
+UCSD-3877-A,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.21417464352477575,-0.2098971038987043
+UCSD-3881,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.22833024540379934,-0.26091733653087246
+UCSD-3888,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.1930051911382787,-0.14140428851786646
+UCSD-3895,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.18958345881759023,-0.032875120020314785
+UCSD-3899,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.027998977233682873,0.08587042960724471
+UCSD-3901-A,Kawasaki Disease,acute,ribosomal/globin depletion,KD,0.18466066905313308,0.1690051172677903
+UCSD-3904-A,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.4114373556879748,-0.3840162022390057
+UCSD-3908,Kawasaki Disease,acute,ribosomal/globin depletion,KD,0.08786371138797598,-0.04791929859202567
+UCSD-3911,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.16205596736345018,-0.1549848508529376
+UCSD-3922,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.295650334290826,-0.11750635782468917
+UCSD-3929,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.9955980803275731,-0.8192031915080042
+UCSD-3931,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.27274680286450037,-0.15826388168069924
+UCSD-3935,Kawasaki Disease,acute,ribosomal/globin depletion,KD,0.11766999956366311,0.33113375872937484
+UCSD-3947,Kawasaki Disease,acute,ribosomal/globin depletion,KD,-0.21937045784394787,-0.22806855216871916
+UCSD-4476,Febrile control,acute,ribosomal/globin depletion,Febrile control,-0.3337582023558052,-0.3269976644114805
+UCSD-4492,Febrile control,acute,ribosomal/globin depletion,Febrile control,-0.1693779785595763,-0.3582785184654846
+UCSD-4511,Febrile control,acute,ribosomal/globin depletion,Febrile control,0.09507708015914122,-0.06105581565880182
+UCSD-4512,Febrile control,acute,ribosomal/globin depletion,Febrile control,0.1582364221721319,-0.1552350382008683
+UCSD-4536,Febrile control,acute,ribosomal/globin depletion,Febrile control,-0.4213148298328132,-0.3771384266067963
+UCSD-4539,Febrile control,acute,ribosomal/globin depletion,Febrile control,-0.03842080357739538,-0.24131574755200086
+UCSD-4544,Febrile control,acute,ribosomal/globin depletion,Febrile control,-0.9831802386174634,-0.8291027937017074
+UCSD-4546,Febrile control,acute,ribosomal/globin depletion,Febrile control,0.05624282535187963,-0.2241781382901036
+UCSD-4561,Febrile control,acute,ribosomal/globin depletion,Febrile control,-0.22852450830488277,-0.279706399924368
+UCSD-4567,Febrile control,acute,ribosomal/globin depletion,Febrile control,0.10433965993159347,-0.26792453470682337
+UCSD-4617,Febrile control,acute,ribosomal/globin depletion,Febrile control,-0.27783760697891013,-0.30458456558456476
+UCSD-4618,Febrile control,acute,ribosomal/globin depletion,Febrile control,-0.17669117480007043,-0.2291850648161039
+UCSD-4645,Febrile control,acute,ribosomal/globin depletion,Febrile control,0.019332890773764582,-0.10845960080766438
+UCSD-4652,Febrile control,acute,ribosomal/globin depletion,Febrile control,0.2801940251271309,-0.059926823235815184
+UCSD-4693,Febrile control,acute,ribosomal/globin depletion,Febrile control,0.23305798932940489,-0.09113289688739981
+UCSD-4709,Febrile control,acute,ribosomal/globin depletion,Febrile control,-0.1504697043473712,-0.20879151777732402
+UCSD-4719,Febrile control,acute,ribosomal/globin depletion,Febrile control,-0.3136027400605305,-0.40762598006828255
+UCSD-4737,Febrile control,acute,ribosomal/globin depletion,Febrile control,-0.02028635342052615,-0.28770694098770755
+UCSD-4746,Febrile control,acute,ribosomal/globin depletion,Febrile control,-0.18733749104716363,-0.25547831678218486
+UCSD-4755,Febrile control,acute,ribosomal/globin depletion,Febrile control,-0.0852177648685985,-0.04982819916740125
+UCSD-4760,Febrile control,acute,ribosomal/globin depletion,Febrile control,-0.06523633238945087,-0.15130351552847074
+UCSD-4775,Febrile control,acute,ribosomal/globin depletion,Febrile control,-0.23921243315216964,-0.26234574558972645
+UCSD-4780,Febrile control,acute,ribosomal/globin depletion,Febrile control,-0.2590981339132357,-0.359689587845421
+UCSD-4793,Febrile control,acute,ribosomal/globin depletion,Febrile control,-0.3266128427011426,-0.28337345493079286
+UCSD-4794,Febrile control,acute,ribosomal/globin depletion,Febrile control,-0.19187960272676158,-0.3728131170655145
+UCSD-4811,Febrile control,acute,ribosomal/globin depletion,Febrile control,-0.9486519718830471,-0.7740013670182545
+UCSD-4812,Febrile control,acute,ribosomal/globin depletion,Febrile control,-0.1387127002771072,-0.2315932886372738
+UCSD-4831,Febrile control,acute,ribosomal/globin depletion,Febrile control,-0.4520451244126446,-0.3759495599043257
+UCSD-4836,Febrile control,acute,ribosomal/globin depletion,Febrile control,-0.20896820905512697,-0.28917073857935505
+UCSD-4837,Febrile control,acute,ribosomal/globin depletion,Febrile control,-0.4110908960070069,-0.36915866378724627
+UCSD-163028-A,Kawasaki Disease,Acute,polyA capture,KD,3.008586216972824,3.305369803388408
+UCSD-3562-A,Kawasaki Disease,Acute,polyA capture,KD,1.9389831232999306,1.4965790499552447
+UCSD-163071-A,Kawasaki Disease,Acute,polyA capture,KD,2.6398059410230483,3.081848335747282
+UCSD-3534-A,Kawasaki Disease,Acute,polyA capture,KD,2.381773787634397,2.646659230622946
+UCSD-163098-A,Kawasaki Disease,Acute,polyA capture,KD,3.4402547619062878,2.7159237972348165
+UCSD-3709-A,Kawasaki Disease,Acute,polyA capture,KD,2.4740220315623187,1.8289586007277643
+UCSD-173015-A,Kawasaki Disease,Acute,polyA capture,KD,3.3222087065264803,3.8982838841977467
+UCSD-3806-A,Kawasaki Disease,Acute,polyA capture,KD,2.3839472206678254,2.4237139610735414
+UCSD-173019-A,Kawasaki Disease,Acute,polyA capture,KD,2.125974842149011,1.8767452810444605
+UCSD-153043-A,Kawasaki Disease,Acute,polyA capture,KD,1.8086065239483673,1.2737937354732083

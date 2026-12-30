@@ -1,0 +1,31 @@
+gender  Female  Male
+Sex                 
+0           91     0
+1            0   142
+                yr  day  sexcode
+aneurysm                        
+Aneurysm  3.974184  6.5      1.0
+Dilated   4.832668  6.0      1.0
+Normal    5.129283  6.0      1.0 aneurysm  Aneurysm  Dilated  Normal
+young                              
+False           12       26     102
+True             8       10      13
+     outcome subset    n     term  ...       low      high         p         q
+0        CAL    all  171       yr  ...  0.508612  0.872945  0.003219  0.043456
+1        CAL    all  171      day  ...  0.981101  1.172406  0.123531  0.407734
+2        CAL    all  171  sexcode  ...  0.794537  3.236593  0.187483  0.421838
+9        CAA    all  135       yr  ...  0.348631  0.785141  0.001760  0.043456
+10       CAA    all  135      day  ...  0.937726  1.252647  0.275923  0.435865
+11       CAA    all  135  sexcode  ...  0.616496  6.000712  0.259855  0.435865
+18  dilation    all  151       yr  ...  0.544874  1.025542  0.071289  0.384959
+19  dilation    all  151      day  ...  0.963989  1.177606  0.214343  0.435865
+20  dilation    all  151  sexcode  ...  0.681271  3.361528  0.308944  0.435865
+
+[9 rows x 9 columns]
+aneurysm  Aneurysm  Dilated  Normal
+band                               
+0-5              5        3       4
+6-11             3        7       9
+12-59           11       22      76
+60-119           0        3      21
+120+             1        1       5

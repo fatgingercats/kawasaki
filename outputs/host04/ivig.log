@@ -1,0 +1,14 @@
+cal         0   1
+resistant        
+0.0        81  29
+1.0        34  27
+       subset    n               term      beta        se         p         q
+0      pooled  171            age:cal  0.308775  0.092338  0.000826  0.007433
+1      pooled  171      resistant:age -0.150796  0.090589  0.095988  0.143981
+2  responsive  110            age:cal  0.282414  0.130467  0.030415  0.063953
+3   resistant   61            age:cal  0.365977  0.128466  0.004388  0.019747
+4   nonlinear  171            age:cal  0.258015  0.103981  0.013087  0.039262
+5   nonlinear  171      resistant:age -0.133994  0.096703  0.165861  0.186717
+6    threeway  171            age:cal  0.279563  0.132981  0.035529  0.063953
+7    threeway  171      resistant:age -0.202622  0.146269  0.165971  0.186717
+8    threeway  171  resistant:age:cal  0.074722  0.187237  0.689838  0.689838

@@ -1,0 +1,19 @@
+coronary [4604, 19014]
+observed negative threshold 401
+observed negative_or_missing threshold 565
+unknown_as_adverse negative threshold 401
+unknown_as_adverse negative_or_missing threshold 401
+valve [4876, 19532]
+observed negative threshold 0
+observed negative_or_missing threshold 0
+unknown_as_adverse negative threshold 0
+unknown_as_adverse negative_or_missing threshold 0
+ outcome              event    error   cap  den0  den1  min0  max1  floor_RR  min_RD  reversal_count
+coronary           observed negative     0  4604 19014   259   669    1.5989  0.0211             401
+coronary           observed negative 10000  4604 19014   259  1135    0.9424 -0.0034             401
+coronary unknown_as_adverse negative     0  4604 19014   259   669    1.5989  0.0211             401
+coronary unknown_as_adverse negative 10000  4604 19014   259  1299    0.8234 -0.0121             401
+   valve           observed negative     0  4876 19532     2   232    0.0345 -0.0115               0
+   valve           observed negative 10000  4876 19532     2   300    0.0267 -0.0149               0
+   valve unknown_as_adverse negative     0  4876 19532     2   232    0.0345 -0.0115               0
+   valve unknown_as_adverse negative 10000  4876 19532     2   393    0.0204 -0.0197               0

@@ -1,0 +1,18 @@
+164390 164121
+Empty DataFrame
+Columns: [hm_rsid, effect_allele, other_allele, p_value, odds_ratio]
+Index: []
+matched 132457
+            chrom          pos          pval  p_value   same
+snp                                                         
+rs4803352      19   40653288.0  5.564920e-07   0.0467   True
+rs12129787      1  161522797.0  1.134239e-06   0.0553   True
+rs7998250      13   29606890.0  3.576136e-06   0.7320  False
+rs10806425      6   90216893.0  7.501175e-06   0.1080   True
+rs2901024       2  123651098.0  1.035392e-05   0.1830   True
+rs2012450      12   25060886.0  1.521852e-05   0.4760  False
+rs2362541       2   30255587.0  2.203161e-05   0.8840  False
+rs7837761       8   80330467.0  2.309755e-05   0.0937   True
+rs582132       11   76179651.0  3.384362e-05   0.6910   True
+rs4543205       4  117899636.0  4.501072e-05   0.2190   True
+direction BinomTestResult(k=11, n=16, alternative='two-sided', statistic=0.6875, pvalue=0.210113525390625) 0.432

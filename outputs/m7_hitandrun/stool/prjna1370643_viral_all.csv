@@ -1,0 +1,4 @@
+species,kd_prev,ctrl_prev,kd_med_rpm,ctrl_med_rpm,kd_mean_rpm,ctrl_mean_rpm,p,q
+Brigitvirus brigit,0,3,0.0,0.0,0.0,4.239,0.135660318324613,0.406980954973839
+Carjivirus communis,1,1,0.0,0.0,7.531,3.149,0.8028386052791779,1.0
+Taranisvirus taranis,0,2,0.0,0.0,0.771,0.66,1.0,1.0

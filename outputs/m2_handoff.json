@@ -1,0 +1,34 @@
+{
+  "started_at_utc": "2026-12-25T05:32:01.732208+00:00",
+  "m4": {
+    "annual_rows": 60,
+    "prefecture_rows": 282,
+    "monthly": {
+      "monthly_section_mentioned": true,
+      "monthly_numeric_table_found": false,
+      "digitized_from_figure": false,
+      "evidence_label": "[U]",
+      "reason": "official reports present monthly KD only as figures; figure digitization is excluded"
+    },
+    "age_rows": 28,
+    "capture_rows": 7
+  },
+  "m2": {
+    "harvest": {
+      "n_week_files": null,
+      "reused": true
+    },
+    "panel_rows": 412512,
+    "n_diseases": 19,
+    "lag_rows": 247,
+    "contains_kawasaki": false
+  },
+  "m1": {
+    "n_result_rows": 155,
+    "n_kd_snps": 5767537,
+    "kd_source": "processed_reconstructed_cache"
+  },
+  "coloc_rows": 42,
+  "ledger_rows": 11,
+  "finished_at_utc": "2026-12-25T05:36:36.450211+00:00"
+}

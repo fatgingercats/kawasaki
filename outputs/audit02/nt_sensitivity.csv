@@ -1,0 +1,5 @@
+group,filter,rows,shared9,mean8,zero8
+KD,all,323612,20035,17.249,0.0
+KD,exclude_shared_nt,249147,1819,0.25,0.776
+NC,all,377086,17649,14.746,0.0
+NC,exclude_shared_nt,304433,1895,0.333,0.714

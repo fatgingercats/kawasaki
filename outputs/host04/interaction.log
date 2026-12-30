@@ -1,0 +1,12 @@
+interaction_paths 1629 0                                                                                           feature        r        p        q      emp     maxT
+                                      R-HSA-5620920 Cargo trafficking to the periciliary membrane 0.257976 0.000763 0.306143 0.000999 0.236763
+R-HSA-9820965 Respiratory syncytial virus (RSV) genome replication, transcription and translation 0.244576 0.001446 0.306143 0.000999 0.338661
+        R-HSA-9659787 Aberrant regulation of mitotic G1/S transition in cancer due to RB1 defects 0.240781 0.001722 0.306143 0.003996 0.374625
+                              R-HSA-9661069 Defective binding of RB1 mutants to E2F1,(E2F2, E2F3) 0.240781 0.001722 0.306143 0.003996 0.374625
+interaction_genes 20751 0 feature         r        p        q
+   PIFO -0.309125 0.000048 0.513553
+SLC25A4  0.288399 0.000157 0.513553
+ ZBTB32  0.288204 0.000159 0.513553
+  ZFP82  0.285062 0.000189 0.513553
+plasma 0.2276261051913562 coherence 0.3985825150751416
+Counter({'naive': np.int64(461)})

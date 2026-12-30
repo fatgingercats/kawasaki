@@ -1,0 +1,11 @@
+accession_id,local_path,present,bytes,catalog_n,catalog_sample_size
+GCST90013537,/Volumes/NVME/kawasaki/data/raw/m2_gwas/files/GCST90013537.h.tsv.gz,True,166051178,8456,"400 European ancestry cases, 6,101 European ancestry controls"
+GCST90014243,/Volumes/NVME/kawasaki/data/raw/m2_gwas/files/GCST90014243.h.tsv.gz,True,7506019,6190,"119 European ancestry cases, 6,071 European ancestry controls"
+GCST90018950,/Volumes/NVME/kawasaki/data/raw/m2_gwas/files/GCST90018950.h.tsv.gz,True,435550923,436491,"353,466 European ancestry individuals, 83,025 East Asian ancestry individuals"
+GCST90018961,/Volumes/NVME/kawasaki/data/raw/m2_gwas/files/GCST90018961.h.tsv.gz,True,431062995,416487,"343,621 European ancestry individuals, 72,866 East Asian ancestry individuals"
+GCST90025967,/Volumes/NVME/kawasaki/data/raw/m2_gwas/files/GCST90025967.h.tsv.gz,True,184042701,418691,"418,691 European ancestry individuals"
+GCST90652548,/Volumes/NVME/kawasaki/data/raw/m2_gwas/files/GCST90652548.h.tsv.gz,True,239862946,338977,"338,977 British ancestry individuals"
+GCST90025984,/Volumes/NVME/kawasaki/data/raw/m2_gwas/files/GCST90025984.h.tsv.gz,True,184295195,443762,"443,762 European ancestry individuals"
+GCST90025977,/Volumes/NVME/kawasaki/data/raw/m2_gwas/files/GCST90025977.h.tsv.gz,True,186001890,443782,"443,782 European ancestry individuals"
+GCST90014022,/Volumes/NVME/kawasaki/data/raw/m2_gwas/files/GCST90014022.h.tsv.gz,True,461278915,365403,"365,403 British ancestry individuals"
+GCST90081484,/Volumes/NVME/kawasaki/data/raw/m2_gwas/files/GCST90081484.h.tsv.gz,True,18619011,356352,"27,850 European ancestry cases, 328,502 European ancestry controls"

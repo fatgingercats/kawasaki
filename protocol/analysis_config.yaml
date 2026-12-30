@@ -1,0 +1,175 @@
+# Preregistered analysis configuration.
+# Locked before Milestone 1 retrieval and before any module analysis.
+# Do not change windows, FDR, inclusion rules, or negative controls after seeing results.
+
+protocol_version: "1.0"
+locked: true
+locked_at: "2026-12-25"
+timezone: "Asia/Tokyo"
+hypothesis_stance: "hypothesis_neutral_data_first"
+evidence_labels:
+  observation: "[O]"
+  causal: "[C]"
+  unidentifiable: "[U]"
+
+hard_constraints:
+  forbid_fabricated_values: true
+  forbid_simulated_fill: true
+  live_query_required_for_external_ids: true
+  persist_raw_api_responses: true
+  report_all_scan_results: true
+  negative_results_are_first_class: true
+  download_large_fastq_in_m0_m1: false
+
+statistics:
+  multiple_testing: "benjamini_hochberg_fdr"
+  fdr_threshold: 0.05
+  two_sided: true
+  mr_weak_instrument_f_min: 10
+  coloc_pp_h4_min: 0.8
+  mr_methods_required:
+    - IVW
+    - MR_Egger
+    - Weighted_Median
+    - MR_PRESSO
+    - Steiger_directionality
+  mr_robust_requires_multiple_methods: true
+
+module_1_genetic_mr:
+  primary_outcome: "Kawasaki disease GWAS"
+  ancestry_rule: "analyse East Asian and European summary statistics separately; never pool ancestries"
+  outcome_searches:
+    - "Kawasaki disease"
+    - "mucocutaneous lymph node syndrome"
+  cross_disease_searches:
+    - "multisystem inflammatory syndrome in children"
+    - "MIS-C"
+    - "IgA vasculitis"
+    - "Henoch-Schonlein purpura"
+    - "sepsis"
+    - "COVID-19"
+    - "juvenile idiopathic arthritis"
+    - "coronary artery aneurysm"
+  exposure_searches:
+    - "C-reactive protein"
+    - "interleukin-6"
+    - "interleukin-1"
+    - "TNF"
+    - "vitamin D"
+    - "LDL cholesterol"
+    - "calcium"
+    - "immune cell"
+    - "lymphocyte count"
+    - "neutrophil count"
+  negative_control_outcomes:
+    - name: "bone mineral density"
+      rationale: "adult skeletal trait with no prespecified KD immune-trigger mechanism"
+    - name: "myopia"
+      rationale: "adult/common refractive trait used as pipeline false-positive check"
+    - name: "fracture"
+      rationale: "adult trauma outcome used as residual-bias check"
+  inclusion:
+    - "public summary statistics or catalog study metadata retrieved by live API"
+    - "sample size and ancestry reported by the source"
+  exclusion:
+    - "hard-coded accessions not returned by the live query"
+    - "ancestry-mixed pooling"
+  falsification:
+    - "negative-control outcomes show widespread false-positive MR signals"
+    - "forward and reverse MR both fail instrument-strength or directionality checks"
+
+module_2_spatiotemporal_panel:
+  outcome_primary: "prefecture-level Kawasaki disease incidence or counts"
+  exposure_panel: "JIHS/IDWR weekly sentinel and notifiable infectious-disease reports"
+  lag_weeks: [0, 1, 2, 3, 4, 5, 6, 7, 8]
+  lag_months_if_weekly_kd_unavailable: [0, 1, 2, 3]
+  npi_window:
+    start: "2020-01"
+    end: "2024-12"
+  negative_control_outcomes:
+    - name: "non-infectious paediatric injury or fixed healthcare utilisation"
+      rationale: "detect care-seeking and ascertainment artefacts"
+  inclusion:
+    - "official weekly CSV or Excel with prefecture identifiers"
+    - "KD outcome series with documented case definition and denominator"
+  exclusion:
+    - "digitising unlabelled published figures into weekly counts"
+    - "treating IDWR pathogen reports as KD counts"
+  falsification:
+    - "no pathogen lead survives FDR after prefecture and season fixed effects"
+    - "negative-control outcome shows the same lag structure as KD"
+
+module_3_omics_forensics:
+  diseases:
+    - "Kawasaki disease"
+    - "MIS-C"
+  assays_in_scope:
+    - "bulk RNA-seq"
+    - "scRNA-seq"
+    - "microarray"
+  stage_3a_first: true
+  raw_fastq_download_in_m1: false
+  detection_boundary_fields:
+    - "library_selection"
+    - "polyA_vs_rRNA_depleted"
+    - "strandedness"
+    - "tissue"
+    - "day_of_illness"
+    - "pre_ivig"
+    - "matched_febrile_or_healthy_controls"
+    - "raw_fastq_public"
+  negative_controls:
+    - name: "same-batch healthy or febrile controls"
+      rationale: "contamination and background nucleic-acid gate"
+  inclusion:
+    - "records returned by live NCBI GEO/SRA queries"
+  exclusion:
+    - "accessions remembered from prior documents but absent from live NCBI responses"
+  falsification:
+    - "polyA or post-acute blood negative exogenous-read results cannot be read as absence of virus"
+
+module_4_secular_apc:
+  outcome_primary: "long-run Kawasaki disease incidence or reported case counts"
+  time_resolution_preferred: "annual or monthly official tables"
+  apc_dimensions: ["age", "period", "birth_cohort"]
+  early_life_exposures:
+    - "live births"
+    - "first-birth share"
+    - "maternal age"
+    - "caesarean or preterm rates if publicly tabulated"
+    - "vaccine introduction years from official schedules"
+  negative_control_outcomes:
+    - name: "regions or years without the prespecified policy or demographic shock"
+      rationale: "record non-aligned counterexamples"
+  inclusion:
+    - "official survey PDFs/tables or government statistics with denominators"
+  exclusion:
+    - "reconstructing missing numerators from published rates and treating them as raw counts"
+  falsification:
+    - "apparent secular rise is fully accounted for by diagnostic capture proxies"
+    - "vaccine or policy ITS effects fail to replicate in aligned regions"
+
+discovery_queries:
+  ncbi:
+    geo_kd: '("Kawasaki disease"[All Fields] OR "mucocutaneous lymph node syndrome"[All Fields]) AND GSE[ETYP]'
+    geo_misc: '("multisystem inflammatory syndrome in children"[All Fields] OR "MIS-C"[Title] OR "multisystem inflammatory syndrome"[All Fields]) AND GSE[ETYP]'
+    sra_kd: '"Kawasaki disease"[All Fields]'
+    sra_misc: '"multisystem inflammatory syndrome in children"[All Fields] OR MIS-C[All Fields]'
+    pubmed_kd_gwas: 'Kawasaki disease AND (GWAS[Title/Abstract] OR "genome-wide association"[Title/Abstract])'
+  gwas_catalog_api: "https://www.ebi.ac.uk/gwas/rest/api/v2"
+  opengwas_api: "https://api.opengwas.io/api"
+  jihs_idwr_base: "https://id-info.jihs.go.jp/surveillance/idwr"
+  jichi_kd_survey: "https://www.jichi.ac.jp/dph/research/kawasaki/"
+  estat_api_base: "https://api.e-stat.go.jp/rest/3.0/app/json"
+
+credentials_env:
+  opengwas_jwt: "OPENGWAS_JWT"
+  estat_app_id: "ESTAT_APP_ID"
+  ncbi_api_key: "NCBI_API_KEY"
+
+rate_limits:
+  ncbi_seconds_between_calls_without_key: 0.34
+  gwas_catalog_seconds_between_calls: 0.12
+  default_seconds_between_calls: 0.25
+  request_timeout_seconds: 45
+  max_retries: 3

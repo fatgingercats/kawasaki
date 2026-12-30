@@ -1,0 +1,76 @@
+version: 1.0
+round: 1
+scoring: {min: 0, max: 5, unidentifiable_allowed: true}
+
+models:
+  M1:
+    name: Ancestry dominant
+    claim: >
+      Children of Japanese or specific East Asian ancestry retain elevated KD risk
+      regardless of country of residence.
+    predictions:
+      - Hawaii Japanese incidence significantly exceeds Hawaii White incidence
+      - Overseas Japanese incidence approaches Japan nationwide incidence
+      - Japanese exceeds other East Asian ancestries in the same place
+      - Risk gap is stable across multiple study periods
+    falsifiers:
+      - Ethnic differences vanish within a shared residence environment
+      - Overseas Japanese risk falls to local White levels
+      - Japanese/White ratio unstable and consistent with ascertainment artefact
+  M2:
+    name: Current environment dominant
+    claim: Risk converges across ancestries sharing a residence environment.
+    predictions:
+      - Ethnic rate ratios in Hawaii near 1
+      - Japanese children abroad show markedly lower risk than in Japan
+      - Japan's high incidence explained mainly by local environment
+    falsifiers:
+      - Large stable within-region ancestry gradient
+  M3:
+    name: Early family environment or lifestyle dominant
+    claim: Ancestry proxies household culture, diet, childcare, microbiome, early infection.
+    predictions:
+      - East Asian children adopted early into White households show reduced risk
+      - Same-ancestry risk varies strongly with household environment
+      - Earlier adoption age moves risk toward the host-population level
+    falsifiers:
+      - Adopted children retain ancestry-typical risk irrespective of adoption age
+    round1_expectation: likely U (unidentifiable) — no public dataset expected to
+      carry both adoption exposure and KD outcome at individual level
+  M4:
+    name: Ancestry x environment multiplicative
+    claim: Ancestry sets susceptibility, environment sets exposure or trigger.
+    predictions:
+      - Japanese children elevated in every location studied
+      - Absolute Japanese incidence still differs markedly between countries
+      - Japan, Hawaii, New Zealand and Brazil Japanese rates not equal
+    falsifiers:
+      - Japanese absolute risk essentially identical across very different environments
+        (favours M1) or elevation absent in some locations (favours M2)
+  M5:
+    name: Diagnostic capture dominant
+    claim: Observed differences reflect case definition, ascertainment and access.
+    predictions:
+      - Incidence correlates with paediatric cardiology density, IVIG use, inpatient capture
+      - Low-incidence regions show high coronary-complication fraction among detected cases
+      - Different methods in the same region yield markedly different incidence
+    falsifiers:
+      - Ancestry gradient persists within a single healthcare system and single
+        ascertainment method with complete ethnicity fields
+
+work_hypothesis:
+  status: under_test_only
+  statement: >
+    KD may be triggered by a common, possibly respiratory-acquired, replicating agent
+    that is asymptomatic or mild in most hosts, with systemic vasculitis occurring in
+    children within a developmental window who carry Japanese or partial East Asian
+    ancestral susceptibility.
+  round1_scope: >
+    Round 1 tests only the ancestry, migration, family-environment and data-reliability
+    components. It does not test agent identity, transmissibility or route.
+
+evidence_tags:
+  O: direct observation reported in a source
+  I: inference by this investigation
+  H: hypothesis not yet tested
+  U: unidentifiable from public data

@@ -1,0 +1,53 @@
+
+=== TASK 3: SHARED-EPITOPE EXACT IDENTIFIABILITY BOUNDS ===
+                      study                       assay  patient_level_rate  pooled_mAb_rate  identifiable_random_draw_min  identifiable_random_draw_max                                 supp_file_availability
+     Rowley_2020_PMC7296860              IHC_strong_ICI              0.5455           0.1667                        0.0947                        0.5455       PoW_gated_at_PMC (S2/S3 PDFs); EuropePMC_timeout
+     Rowley_2020_PMC7296860            KDpeptide1_ELISA              0.2727           0.0833                        0.0256                        0.2727       PoW_gated_at_PMC (S2/S3 PDFs); EuropePMC_timeout
+    Rowley_2025_PMC12822914                 IHC_all_ICI              1.0000           0.6207                        0.5431                        0.9409 PoW_gated_at_PMC (supp_tables.docx); EuropePMC_timeout
+    Rowley_2025_PMC12822914 KDpeptide3_ELISA_all_tested              1.0000           0.5517                        0.5179                        0.9301 PoW_gated_at_PMC (supp_tables.docx); EuropePMC_timeout
+Du_Rowley_2026_PMID43109897        KDpeptide3_living_PB                 NaN              NaN                        0.7059                        1.0000                          abstract_only_no_fulltext_yet
+     Rowley_2020_PMC7296860  GST_3X_KDpep1_Serum_IgG_WB                 NaN              NaN                           NaN                           NaN                          PoW_gated_at_PMC (S5/S6 PDFs)
+
+=== TASK 4A: WAVE 28 5-AGE-BIN PROFILE (NOTE >=10y COUNTEREXAMPLE!) ===
+ age_bin  n_cal  small_pct  medium_pct  giant_pct  any_cal_pct  valve_pct  cal_to_valve_ratio
+0y (<1y)   4909       9.61        2.16       0.20        12.00       1.22                9.84
+    1-2y  12369       5.12        0.66       0.06         5.89       1.44                4.08
+    3-4y   7270       4.77        0.69       0.14         5.60       1.66                3.38
+    5-9y   4625       5.43        1.54       0.17         7.14       1.68                4.25
+   >=10y    430       3.02        3.49       1.40         7.91       2.30                3.43
+
+=== WAVE 28 ALTERNATIVE AGE-CUTOFF SENSITIVITY ===
+                                   contrast    endpoint  young_c  young_n  old_c  old_n  rr_coronary  rr_valve  ratio_cor_over_valve  ci95_low_cons  ci95_high_cons
+              Wave28: <1y vs 1-4y (primary)       small      472     4909    980  19639        1.927     0.801                 2.404          1.785           3.240
+              Wave28: <1y vs 1-4y (primary) medium_plus      116     4909    150  19639        3.094     0.801                 3.861          2.671           5.579
+              Wave28: <1y vs 1-4y (primary)       giant       10     4909     18  19639        2.223     0.801                 2.773          1.220           6.305
+              Wave28: <1y vs 1-4y (primary)     any_cal      589     4909   1135  19639        2.076     0.801                 2.591          1.930           3.478
+            Wave28: <1y vs >=1y (ALL older)       small      472     4909   1244  24694        1.909     0.779                 2.450          1.830           3.280
+            Wave28: <1y vs >=1y (ALL older) medium_plus      116     4909    250  24694        2.334     0.779                 2.996          2.111           4.250
+            Wave28: <1y vs >=1y (ALL older)       giant       10     4909     32  24694        1.572     0.779                 2.018          0.943           4.316
+            Wave28: <1y vs >=1y (ALL older)     any_cal      589     4909   1499  24694        1.977     0.779                 2.537          1.902           3.384
+Wave28: 0-2y vs >=3y (nearest to <2 vs >=2)       small     1105    17278    611  12325        1.290     0.816                 1.581          1.281           1.951
+Wave28: 0-2y vs >=3y (nearest to <2 vs >=2) medium_plus      206    17278    160  12325        0.918     0.816                 1.125          0.852           1.485
+Wave28: 0-2y vs >=3y (nearest to <2 vs >=2)       giant       18    17278     24  12325        0.535     0.816                 0.655          0.346           1.242
+Wave28: 0-2y vs >=3y (nearest to <2 vs >=2)     any_cal     1317    17278    771  12325        1.218     0.816                 1.493          1.215           1.834
+
+=== TASK 4B: 5-ATLAS DONOR ROSTER (n=43 donors, shared_ids=[]) ===
+Healthy postnatal <1y donors across ALL 5 heart atlases: 0
+
+=== WITHIN-CELL-TYPE AGE vs INTERACTION & EXCLUDE-CHD SENSITIVITY ===
+ gene  hill_VSMC_only_diff  hill_VSMC_only_p  hill_Endo_only_diff hill_inf_VSMC_nz  norm_VSMC_only_diff  norm_VSMC_only_p sim_fetal_4_14y_adult_VSMC fetal_vs_adult_excluding_all_CHD
+  ELN                 3.33            0.0075                -0.11              4/4                 3.81            0.0004          11.78->6.73->7.32                       REPLICATED
+FBLN5                 2.66            0.1240                -0.53              3/4                 5.04            0.0034           5.55->4.75->1.90                       REPLICATED
+ SKIL                 1.70            0.0002                 0.41              4/4                 1.21            0.0047           5.94->5.52->5.79                       REPLICATED
+PROCR                -1.32            0.0070                 2.51              0/4                -2.62            0.0000           3.87->5.08->6.07                       REPLICATED
+ NT5E                -0.79            0.0741                 1.91              0/4                -1.27            0.0124           2.35->0.59->0.00                       REPLICATED
+ NOX4                 0.57            0.6536                -2.74              1/4                -0.01            0.9930           5.43->2.79->0.00    NOT_SIGNIFICANT_IN_VSMC_ALONE
+ NGFR                 2.24            0.0163                -0.91              4/4                 1.41            0.0095           4.20->3.32->1.64                       REPLICATED
+  NGF                 2.32            0.0071                -0.98              4/4                -1.14            0.0661           6.98->7.27->7.73    NOT_SIGNIFICANT_IN_VSMC_ALONE
+ NTF3                 0.54            0.0959                -1.98              4/4                -0.55            0.2752           7.37->7.10->7.62    NOT_SIGNIFICANT_IN_VSMC_ALONE
+NTRK2                 1.62            0.0185                -1.08              4/4                -0.77            0.1015           8.19->7.68->8.25    NOT_SIGNIFICANT_IN_VSMC_ALONE
+PSMB9                -1.66            0.0007                -0.27              0/4                -3.24            0.0004           1.97->1.74->2.75                       REPLICATED
+ISG15                -1.77            0.0023                 0.15              0/4                -1.42            0.1417           3.66->2.03->4.13    NOT_SIGNIFICANT_IN_VSMC_ALONE
+  MX1                -1.91            0.0056                 0.07              0/4                -2.73            0.0003           1.70->3.03->2.13                       REPLICATED
+NLRC5                 0.71            0.4032                 0.28              4/4                -2.08            0.0014           3.17->5.09->5.63                       REPLICATED
+CIITA                -0.69            0.0441                -2.30              0/4                -0.55            0.1298           0.20->0.00->0.00    NOT_SIGNIFICANT_IN_VSMC_ALONE

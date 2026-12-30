@@ -1,0 +1,27 @@
+col_0         False  True 
+phase                     
+Acute            25    146
+Convalescent     83     87
+col_0      False  True 
+phenotype              
+Mild          52     94
+Moderate       6      3
+OFI           43    121
+Severe         7     15
+(233, 233) 20751 [0.78564478 0.93244446 0.95866522 0.99065756] 1.0
+aneurysm   Aneurysm  Dilated  Normal
+phenotype                           
+Mild              6       12      38
+Moderate          2        0       0
+OFI               8       16      54
+Severe            0        2       8
+subset_original 1629 0                                                                            feature         r        p       q      emp     maxT
+                                      R-HSA-6804757 Regulation of TP53 Degradation -0.265985 0.001323 0.99881 0.001999 0.325337
+                       R-HSA-6806003 Regulation of TP53 Expression and Degradation -0.253994 0.002206 0.99881 0.001999 0.435782
+                                                 R-HSA-210991 Basigin interactions -0.245681 0.003100 0.99881 0.004498 0.519740
+R-HSA-983231 Factors involved in megakaryocyte development and platelet production -0.233021 0.005099 0.99881 0.005497 0.669165
+subset_reprocessed 1629 0                                                     feature         r        p        q      emp     maxT
+               R-HSA-6804757 Regulation of TP53 Degradation -0.275876 0.000853 0.666957 0.001499 0.279360
+R-HSA-6806003 Regulation of TP53 Expression and Degradation -0.270053 0.001107 0.666957 0.001999 0.324838
+           R-HSA-9758274 Regulation of NF-kappa B signaling -0.267692 0.001228 0.666957 0.002499 0.342329
+          R-HSA-209543 p75NTR recruits signalling complexes -0.238212 0.004171 0.903401 0.004998 0.698151

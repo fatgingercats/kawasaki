@@ -1,0 +1,115 @@
+# Addendum locked before prefecture-year TWFE, age rebound ratios,
+# Milestone 3 matrix analysis, and the Milestone 4 evidence matrix.
+# The Milestone 0 analysis_config.yaml lock remains unchanged.
+# Do not edit windows, FDR, inclusion rules, or negative controls after seeing results.
+
+addendum_version: "1.0"
+locked: true
+locked_at: "2026-12-25"
+parent_protocol: "protocol/analysis_config.yaml"
+hypothesis_stance: "hypothesis_neutral_data_first"
+evidence_labels:
+  observation: "[O]"
+  causal: "[C]"
+  unidentifiable: "[U]"
+
+statistics:
+  multiple_testing: "benjamini_hochberg_fdr"
+  fdr_threshold: 0.05
+  two_sided: true
+
+module_2b_prefecture_year_panel:
+  years: [2019, 2020, 2021, 2022, 2023, 2024]
+  n_prefectures: 47
+  join_key: "prefecture_code"
+  outcome_primary: "incidence_0_4_per_100k"
+  outcome_sensitivity: "cases_total"
+  exposure_primary: "annual_sum_of_weekly_idwr_reports"
+  exposure_sensitivity_2020: "mean_weekly_reports"
+  dash_rule: "In a harvested prefecture-week row, IDWR '-' is stored as missing by the current parser and is recoded to 0 reports before annual aggregation. A missing prefecture-week file is not imputed."
+  week_count_note: "2020 has 53 epidemiological weeks; annual sums and weekly means are both retained."
+  covid_rule: "COVID-19 sentinel rows in the harvested teiten panel begin at 2023 week 19. 2019-2022 prefecture COVID series are unidentifiable from this panel. 2023 annual COVID sums cover weeks 19-52 only."
+  twfe:
+    model: "OLS with prefecture fixed effects and year fixed effects"
+    se: "clustered by prefecture"
+    specification: "one pathogen per model"
+    exposure_scale: "coefficient per 1000 annual reports"
+    fdr_family: "19 pathogen coefficients in the primary incidence model"
+  first_difference:
+    drop: "prefecture relative change 2020 versus 2019"
+    rebound: "prefecture relative change of mean(2023, 2024) versus 2022"
+    rebound_sensitivity: "prefecture relative change of mean(2023, 2024) versus 2019"
+    association: "Spearman correlation across 47 prefectures"
+    fdr_family: "separate BH correction within drop, within rebound, and within rebound sensitivity"
+  age_rebound:
+    source: "outputs/tables/m4_japan_age_incidence_2021_2024.csv"
+    age_groups: ["0歳", "1歳", "2歳", "3歳", "4歳", "5-9歳"]
+    ratio: "mean(incidence_2023, incidence_2024) / mean(incidence_2021, incidence_2022)"
+    gradient: "Spearman correlation between age-group order and rebound ratio"
+    baseline_note: "2019 age-specific incidence is absent from the extracted numeric table; 2021-2022 is the available baseline and is not a pre-2020 baseline."
+  weekly_lag_status: "weekly and monthly KD lag scans remain unidentifiable; annual TWFE does not replace lag 0-8 weeks"
+  negative_control: "non-infectious paediatric injury or fixed healthcare utilisation remains unavailable"
+  national_count_discrepancy: "prefecture case sums may differ from the national annual table; differences are recorded and not backfilled"
+  falsification:
+    - "no pathogen TWFE coefficient survives FDR"
+    - "first-difference associations are absent or reverse after FDR"
+    - "negative-control outcome is unavailable, so care-seeking bias remains untested"
+
+module_3_processed_matrices:
+  stage: "metadata audit first, then public processed matrices; no large FASTQ"
+  live_query_required: true
+  inclusion:
+    - "Homo sapiens"
+    - "title or summary contains Kawasaki disease, mucocutaneous lymph node syndrome, MIS-C, or multisystem inflammatory syndrome in children"
+    - "expression assay: microarray, bulk RNA-seq, or single-cell RNA-seq"
+  exclusion:
+    - "non-human records"
+    - "records lacking the locked disease terms"
+    - "methylation-only or non-expression assays"
+    - "superseries that duplicate component series already analysed"
+    - "accessions absent from live NCBI responses"
+  priority_accessions_must_be_live_verified:
+    - "GSE255555"
+    - "GSE73461"
+    - "GSE73463"
+  processed_download_max_bytes: 250000000
+  analyte_rule: "microarray or cellular RNA, plasma cell-free RNA, and single-cell matrices are scored separately and are not pooled into one expression matrix"
+  gene_set_source: "Reactome Homo sapiens GMT, downloaded live and hashed before scoring"
+  gene_set_axes:
+    ifn_type_i: "Interferon alpha/beta signaling"
+    ifn_type_ii: "Interferon gamma signaling"
+    ifn_type_iii: "Interferon lambda signaling"
+    rig_mda5: "DDX58/IFIH1-mediated induction of interferon-alpha/beta"
+    cgas_sting: "STING mediated induction of host immune responses"
+    fcg_receptor: "FCGR activation"
+    complement: "Complement cascade"
+    il1: "Interleukin-1 signaling"
+    neutrophil: "Neutrophil degranulation"
+    endothelial_calcium: "VEGFR2 mediated vascular permeability"
+  gene_set_match_rule: "exact case-insensitive Reactome pathway name; if absent, the shortest human pathway name containing the locked phrase; if none, the axis is unidentifiable"
+  score_rule: "within-cohort gene z-score across samples, then mean of available genes in the locked set; disease labels are not used"
+  min_genes_for_score: 5
+  subtype_rule: "within-cohort k-means on pathway scores, k from 2 to 4 chosen by maximum silhouette; labels used only after clustering"
+  comparison_tests: "two-sided Mann-Whitney within cohort and contrast; BH-FDR within cohort"
+  contrasts:
+    - "KD_vs_healthy"
+    - "KD_vs_viral"
+    - "KD_vs_bacterial"
+    - "KD_vs_MIS-C"
+    - "MIS-C_vs_healthy"
+    - "MIS-C_vs_viral"
+    - "MIS-C_vs_bacterial"
+  label_rule: "assign a sample label only from explicit GEO characteristic or title tokens; ambiguous samples stay unlabeled and are excluded from supervised contrasts"
+  fastq_exogenous_herv: "deferred; recorded as unidentifiable in this round"
+  falsification:
+    - "polyA or post-acute blood absence of exogenous reads is not interpreted"
+    - "a pathway difference that appears only after label-aware batch correction is not treated as primary"
+
+module_4_matrix:
+  required_questions:
+    - "observed phenomenon and effect size with sample size and uncertainty"
+    - "causal design class"
+    - "failures to replicate or counterexamples"
+    - "negative-control status"
+    - "decisive next test if the clue were to be upgraded"
+  forbid_story_before_matrix: true

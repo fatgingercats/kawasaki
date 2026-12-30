@@ -1,0 +1,192 @@
+gsm,title,src,disease,disease stage,cdna prep
+GSM5392571,"MIS-C patient, whole blood [MC-203040]",Whole blood,MIS-C,acute,polyA capture
+GSM5392572,"MIS-C patient, whole blood [MC-203041]",Whole blood,MIS-C,acute,polyA capture
+GSM5392573,"MIS-C patient, whole blood [MC-203050]",Whole blood,MIS-C,acute,polyA capture
+GSM5392574,"MIS-C patient, whole blood [MC-203055]",Whole blood,MIS-C,acute,polyA capture
+GSM5392575,"MIS-C patient, whole blood [MC-203060]",Whole blood,MIS-C,acute,polyA capture
+GSM5392576,"MIS-C patient, whole blood [MC-203061]",Whole blood,MIS-C,acute,polyA capture
+GSM5392577,"MIS-C patient, whole blood [MC-203063]",Whole blood,MIS-C,acute,polyA capture
+GSM5392578,"MIS-C patient, whole blood [MC-203064]",Whole blood,MIS-C,acute,polyA capture
+GSM5392579,"MIS-C patient, whole blood [MC-203046]",Whole blood,MIS-C,acute,polyA capture
+GSM5392580,"MIS-C patient, whole blood [MC-204026]",Whole blood,MIS-C,acute,polyA capture
+GSM5392581,"KD patient, whole blood [UCSD-153005]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392582,"KD patient, whole blood [UCSD-153007]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392583,"KD patient, whole blood [UCSD-153017]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392584,"KD patient, whole blood [UCSD-153023]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392585,"KD patient, whole blood [UCSD-153027]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392586,"KD patient, whole blood [UCSD-153030]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392587,"KD patient, whole blood [UCSD-153035]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392588,"KD patient, whole blood [UCSD-153039]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392589,"KD patient, whole blood [UCSD-153079]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392590,"KD patient, whole blood [UCSD-163028]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392591,"KD patient, whole blood [UCSD-3094-A]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392592,"KD patient, whole blood [UCSD-3094-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392593,"KD patient, whole blood [UCSD-3188]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392594,"KD patient, whole blood [UCSD-3237-A]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392595,"KD patient, whole blood [UCSD-3237-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392596,"KD patient, whole blood [UCSD-3290-A]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392597,"KD patient, whole blood [UCSD-3290-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392598,"KD patient, whole blood [UCSD-3291-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392599,"KD patient, whole blood [UCSD-3318]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392600,"KD patient, whole blood [UCSD-3386-A]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392601,"KD patient, whole blood [UCSD-3386-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392602,"KD patient, whole blood [UCSD-3518]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392603,"KD patient, whole blood [UCSD-3528]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392604,"KD patient, whole blood [UCSD-3553-A]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392605,"KD patient, whole blood [UCSD-3553-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392606,"KD patient, whole blood [UCSD-3572]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392607,"KD patient, whole blood [UCSD-3573]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392608,"KD patient, whole blood [UCSD-3578]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392609,"KD patient, whole blood [UCSD-3581]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392610,"KD patient, whole blood [UCSD-3589]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392611,"KD patient, whole blood [UCSD-3591]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392612,"KD patient, whole blood [UCSD-3596]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392613,"KD patient, whole blood [UCSD-3598]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392614,"KD patient, whole blood [UCSD-3602]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392615,"KD patient, whole blood [UCSD-3604-A]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392616,"KD patient, whole blood [UCSD-3604-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392617,"KD patient, whole blood [UCSD-3607]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392618,"KD patient, whole blood [UCSD-3610]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392619,"KD patient, whole blood [UCSD-3612]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392620,"KD patient, whole blood [UCSD-3615]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392621,"KD patient, whole blood [UCSD-3620]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392622,"KD patient, whole blood [UCSD-3625]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392623,"KD patient, whole blood [UCSD-3627-A]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392624,"KD patient, whole blood [UCSD-3627-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392625,"KD patient, whole blood [UCSD-3633]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392626,"KD patient, whole blood [UCSD-3637-A]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392627,"KD patient, whole blood [UCSD-3637-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392628,"KD patient, whole blood [UCSD-3639]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392629,"KD patient, whole blood [UCSD-3641]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392630,"KD patient, whole blood [UCSD-3645]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392631,"KD patient, whole blood [UCSD-3659]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392632,"KD patient, whole blood [UCSD-3662]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392633,"KD patient, whole blood [UCSD-3665]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392634,"KD patient, whole blood [UCSD-3667]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392635,"KD patient, whole blood [UCSD-3674-A]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392636,"KD patient, whole blood [UCSD-3674-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392637,"KD patient, whole blood [UCSD-3675]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392638,"KD patient, whole blood [UCSD-3682]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392639,"KD patient, whole blood [UCSD-3693]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392640,"KD patient, whole blood [UCSD-3696]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392641,"KD patient, whole blood [UCSD-3698-A]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392642,"KD patient, whole blood [UCSD-3698-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392643,"KD patient, whole blood [UCSD-3704]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392644,"KD patient, whole blood [UCSD-3718]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392645,"KD patient, whole blood [UCSD-3720]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392646,"KD patient, whole blood [UCSD-3727]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392647,"KD patient, whole blood [UCSD-3740]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392648,"KD patient, whole blood [UCSD-3749]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392649,"KD patient, whole blood [UCSD-3752-A]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392650,"KD patient, whole blood [UCSD-3752-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392651,"KD patient, whole blood [UCSD-3753]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392652,"KD patient, whole blood [UCSD-3755-A]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392653,"KD patient, whole blood [UCSD-3755-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392654,"KD patient, whole blood [UCSD-3757-C]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392655,"KD patient, whole blood [UCSD-3758]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392656,"KD patient, whole blood [UCSD-3764]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392657,"KD patient, whole blood [UCSD-3768]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392658,"KD patient, whole blood [UCSD-3775-A]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392659,"KD patient, whole blood [UCSD-3775-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392660,"KD patient, whole blood [UCSD-3777]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392661,"KD patient, whole blood [UCSD-3780-A]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392662,"KD patient, whole blood [UCSD-3780-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392663,"KD patient, whole blood [UCSD-3783]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392664,"KD patient, whole blood [UCSD-3786-A]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392665,"KD patient, whole blood [UCSD-3786-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392666,"KD patient, whole blood [UCSD-3790-A]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392667,"KD patient, whole blood [UCSD-3790-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392668,"KD patient, whole blood [UCSD-3792-A]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392669,"KD patient, whole blood [UCSD-3792-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392670,"KD patient, whole blood [UCSD-3802]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392671,"KD patient, whole blood [UCSD-3808-A]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392672,"KD patient, whole blood [UCSD-3808-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392673,"KD patient, whole blood [UCSD-3811]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392674,"KD patient, whole blood [UCSD-3815-A]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392675,"KD patient, whole blood [UCSD-3815-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392676,"KD patient, whole blood [UCSD-3821]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392677,"KD patient, whole blood [UCSD-3824-A]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392678,"KD patient, whole blood [UCSD-3824-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392679,"KD patient, whole blood [UCSD-3826-A]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392680,"KD patient, whole blood [UCSD-3826-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392681,"KD patient, whole blood [UCSD-3827-A]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392682,"KD patient, whole blood [UCSD-3827-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392683,"KD patient, whole blood [UCSD-3829-A]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392684,"KD patient, whole blood [UCSD-3829-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392685,"KD patient, whole blood [UCSD-3833-A]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392686,"KD patient, whole blood [UCSD-3833-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392687,"KD patient, whole blood [UCSD-3836]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392688,"KD patient, whole blood [UCSD-3838]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392689,"KD patient, whole blood [UCSD-3845]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392690,"KD patient, whole blood [UCSD-3847]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392691,"KD patient, whole blood [UCSD-3848-A]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392692,"KD patient, whole blood [UCSD-3848-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392693,"KD patient, whole blood [UCSD-3853]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392694,"KD patient, whole blood [UCSD-3855]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392695,"KD patient, whole blood [UCSD-3856-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392696,"KD patient, whole blood [UCSD-3858]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392697,"KD patient, whole blood [UCSD-3867]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392698,"KD patient, whole blood [UCSD-3868-A]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392699,"KD patient, whole blood [UCSD-3868-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392700,"KD patient, whole blood [UCSD-3877-A]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392701,"KD patient, whole blood [UCSD-3877-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392702,"KD patient, whole blood [UCSD-3881]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392703,"KD patient, whole blood [UCSD-3888]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392704,"KD patient, whole blood [UCSD-3895]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392705,"KD patient, whole blood [UCSD-3899]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392706,"KD patient, whole blood [UCSD-3901-A]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392707,"KD patient, whole blood [UCSD-3901-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392708,"KD patient, whole blood [UCSD-3904-A]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392709,"KD patient, whole blood [UCSD-3904-C]",Whole blood,Kawasaki Disease,convalescent,ribosomal/globin depletion
+GSM5392710,"KD patient, whole blood [UCSD-3908]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392711,"KD patient, whole blood [UCSD-3911]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392712,"KD patient, whole blood [UCSD-3922]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392713,"KD patient, whole blood [UCSD-3929]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392714,"KD patient, whole blood [UCSD-3931]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392715,"KD patient, whole blood [UCSD-3935]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392716,"KD patient, whole blood [UCSD-3947]",Whole blood,Kawasaki Disease,acute,ribosomal/globin depletion
+GSM5392717,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4476]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392718,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4492]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392719,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4511]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392720,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4512]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392721,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4536]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392722,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4539]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392723,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4544]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392724,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4546]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392725,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4561]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392726,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4567]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392727,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4617]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392728,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4618]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392729,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4645]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392730,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4652]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392731,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4693]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392732,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4709]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392733,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4719]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392734,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4737]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392735,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4746]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392736,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4755]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392737,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4760]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392738,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4775]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392739,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4780]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392740,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4793]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392741,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4794]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392742,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4811]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392743,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4812]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392744,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4831]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392745,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4836]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392746,"Febrile control (none-Kawasaki disease) patient, whole blood [UCSD-4837]",Whole blood,Febrile control,acute,ribosomal/globin depletion
+GSM5392747,"KD patient, whole blood [UCSD-163028-A]",Whole blood,Kawasaki Disease,Acute,polyA capture
+GSM5392748,"KD patient, whole blood [UCSD-3562-A]",Whole blood,Kawasaki Disease,Acute,polyA capture
+GSM5392749,"KD patient, whole blood [UCSD-163071-A]",Whole blood,Kawasaki Disease,Acute,polyA capture
+GSM5392750,"KD patient, whole blood [UCSD-3534-A]",Whole blood,Kawasaki Disease,Acute,polyA capture
+GSM5392751,"KD patient, whole blood [UCSD-163098-A]",Whole blood,Kawasaki Disease,Acute,polyA capture
+GSM5392752,"KD patient, whole blood [UCSD-3709-A]",Whole blood,Kawasaki Disease,Acute,polyA capture
+GSM5392753,"KD patient, whole blood [UCSD-173015-A]",Whole blood,Kawasaki Disease,Acute,polyA capture
+GSM5392754,"KD patient, whole blood [UCSD-3806-A]",Whole blood,Kawasaki Disease,Acute,polyA capture
+GSM5392755,"KD patient, whole blood [UCSD-173019-A]",Whole blood,Kawasaki Disease,Acute,polyA capture
+GSM5392756,"KD patient, whole blood [UCSD-153043-A]",Whole blood,Kawasaki Disease,Acute,polyA capture
+GSM5392757,"KD patient, whole blood [UCSD-3562-SA]",Whole blood,Kawasaki Disease,Subacute,polyA capture
+GSM5392758,"KD patient, whole blood [UCSD-3534-SA]",Whole blood,Kawasaki Disease,Subacute,polyA capture
+GSM5392759,"KD patient, whole blood [UCSD-3709-SA]",Whole blood,Kawasaki Disease,Subacute,polyA capture
+GSM5392760,"KD patient, whole blood [UCSD-3806-SA]",Whole blood,Kawasaki Disease,Subacute,polyA capture
+GSM5392761,"KD patient, whole blood [UCSD-153043-SA]",Whole blood,Kawasaki Disease,Subacute,polyA capture

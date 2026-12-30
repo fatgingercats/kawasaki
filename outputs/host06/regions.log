@@ -1,0 +1,42 @@
+        left          right  start  end   mean1   mean2  ratio  years_above  years
+     Okinawa         Kinki6   2003 2024 162.300 277.839  0.584            0     22
+     Okinawa         Kinki6   2003 2010 106.012 204.642  0.518            0      8
+     Okinawa         Kinki6   2011 2019 183.989 321.217  0.573            0      9
+     Okinawa         Kinki6   2020 2022 188.667 269.900  0.699            0      3
+     Okinawa         Kinki6   2023 2024 250.300 387.342  0.646            0      2
+     Okinawa         Kinki7   2003 2024 162.300 273.203  0.594            0     22
+     Okinawa         Kinki7   2003 2010 106.012 204.121  0.519            0      8
+     Okinawa         Kinki7   2011 2019 183.989 314.452  0.585            0      9
+     Okinawa         Kinki7   2020 2022 188.667 261.633  0.721            0      3
+     Okinawa         Kinki7   2023 2024 250.300 381.264  0.656            0      2
+     Okinawa       mainland   2003 2024 162.300 255.381  0.636            0     22
+     Okinawa       mainland   2003 2010 106.012 187.289  0.566            0      8
+     Okinawa       mainland   2011 2019 183.989 297.579  0.618            0      9
+     Okinawa       mainland   2020 2022 188.667 245.271  0.769            0      3
+     Okinawa       mainland   2023 2024 250.300 353.023  0.709            0      2
+      Tohoku         Kinki6   2003 2024 229.385 277.839  0.826            0     22
+      Tohoku         Kinki6   2003 2010 171.096 204.642  0.836            0      8
+      Tohoku         Kinki6   2011 2019 270.120 321.217  0.841            0      9
+      Tohoku         Kinki6   2020 2022 204.967 269.900  0.759            0      3
+      Tohoku         Kinki6   2023 2024 315.858 387.342  0.815            0      2
+six_high_JAS other_mainland   2003 2024 225.160 260.031  0.866            0     22
+six_high_JAS other_mainland   2003 2010 159.540 191.558  0.833            0      8
+six_high_JAS other_mainland   2011 2019 263.057 302.890  0.868            0      9
+six_high_JAS other_mainland   2020 2022 213.494 250.160  0.853            0      3
+six_high_JAS other_mainland   2023 2024 334.600 355.858  0.940            0      2
+Okinawa rank count    22.000000
+mean      3.727273
+std       3.149933
+min       1.000000
+25%       1.250000
+50%       3.000000
+75%       5.250000
+max      12.000000
+Name: Okinawa_rank_low_first, dtype: float64
+   code        mean  drop_ratio
+0     2  245.927273    0.849924
+1     3  152.586364    0.921717
+2     5  222.459091    0.867975
+3     7  251.363636    0.845743
+4    32  235.668182    0.857815
+5    46  242.954545    0.852211

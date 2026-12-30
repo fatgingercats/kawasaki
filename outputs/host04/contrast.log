@@ -1,0 +1,24 @@
+    wave         phase     coronary  ...  lower95  p_upper    holm
+0     26  presentation  medium_plus  ...   0.9185   0.1193  0.8349
+1     26  presentation        small  ...   0.9978   0.0519  0.4618
+2     26         acute  medium_plus  ...   1.0664   0.0153  0.1835
+3     26         acute        small  ...   1.1270   0.0018  0.0251
+4     26         month  medium_plus  ...   1.0497   0.0299  0.3290
+5     26         month        small  ...   1.6895   0.0000  0.0001
+6     27  presentation  medium_plus  ...   1.1936   0.0070  0.0911
+7     27  presentation        small  ...   1.3358   0.0001  0.0023
+8     27         acute  medium_plus  ...   1.7971   0.0000  0.0000
+9     27         acute        small  ...   1.5521   0.0000  0.0000
+10    27         month  medium_plus  ...   0.9969   0.0513  0.4618
+11    27         month        small  ...   1.8109   0.0000  0.0002
+12    28  presentation  medium_plus  ...   0.1999   1.0000  1.0000
+13    28  presentation        small  ...   0.6814   0.9458  1.0000
+14    28  presentation          any  ...   0.7017   0.8405  1.0000
+15    28         acute  medium_plus  ...   1.0226   0.0376  0.3764
+16    28         acute        small  ...   1.2195   0.0011  0.0164
+17    28         acute          any  ...   1.3510   0.0001  0.0013
+18    28         month  medium_plus  ...   0.1397   1.0000  1.0000
+19    28         month        small  ...   0.3082   1.0000  1.0000
+20    28         month          any  ...   0.3742   1.0000  1.0000
+
+[21 rows x 9 columns]

@@ -1,0 +1,28 @@
+_grp,donor_id,age_yr,age_bin,cell_type,n_cells
+SAMN15889151|endothelial cell,SAMN15889151,14.0,child_4_14y,endothelial cell,518
+SAMN15889151|fibroblast,SAMN15889151,14.0,child_4_14y,fibroblast,773
+SAMN15889151|smooth muscle cell,SAMN15889151,14.0,child_4_14y,smooth muscle cell,47
+SAMN15889152|endothelial cell,SAMN15889152,10.0,child_4_14y,endothelial cell,455
+SAMN15889152|fibroblast,SAMN15889152,10.0,child_4_14y,fibroblast,1628
+SAMN15889152|smooth muscle cell,SAMN15889152,10.0,child_4_14y,smooth muscle cell,28
+SAMN15889153|endothelial cell,SAMN15889153,4.0,child_4_14y,endothelial cell,506
+SAMN15889153|fibroblast,SAMN15889153,4.0,child_4_14y,fibroblast,1592
+SAMN15889153|smooth muscle cell,SAMN15889153,4.0,child_4_14y,smooth muscle cell,59
+SAMN15889154|endothelial cell,SAMN15889154,-0.11538461538461536,fetal,endothelial cell,519
+SAMN15889154|fibroblast,SAMN15889154,-0.11538461538461536,fetal,fibroblast,1191
+SAMN15889154|smooth muscle cell,SAMN15889154,-0.11538461538461536,fetal,smooth muscle cell,134
+SAMN15889155|endothelial cell,SAMN15889155,-0.13461538461538464,fetal,endothelial cell,485
+SAMN15889155|fibroblast,SAMN15889155,-0.13461538461538464,fetal,fibroblast,752
+SAMN15889155|smooth muscle cell,SAMN15889155,-0.13461538461538464,fetal,smooth muscle cell,20
+SAMN15889156|endothelial cell,SAMN15889156,-0.13461538461538464,fetal,endothelial cell,550
+SAMN15889156|fibroblast,SAMN15889156,-0.13461538461538464,fetal,fibroblast,1029
+SAMN15889156|smooth muscle cell,SAMN15889156,-0.13461538461538464,fetal,smooth muscle cell,54
+SAMN15889157|endothelial cell,SAMN15889157,42.0,adult,endothelial cell,160
+SAMN15889157|fibroblast,SAMN15889157,42.0,adult,fibroblast,464
+SAMN15889157|smooth muscle cell,SAMN15889157,42.0,adult,smooth muscle cell,13
+SAMN15889158|endothelial cell,SAMN15889158,41.0,adult,endothelial cell,458
+SAMN15889158|fibroblast,SAMN15889158,41.0,adult,fibroblast,1145
+SAMN15889158|smooth muscle cell,SAMN15889158,41.0,adult,smooth muscle cell,48
+SAMN15889159|endothelial cell,SAMN15889159,35.0,adult,endothelial cell,595
+SAMN15889159|fibroblast,SAMN15889159,35.0,adult,fibroblast,973
+SAMN15889159|smooth muscle cell,SAMN15889159,35.0,adult,smooth muscle cell,22

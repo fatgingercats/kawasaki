@@ -1,0 +1,44 @@
+atlas,donor_id,age_desc,is_postnatal_infant_lt1y,is_chd_or_diseased,disease_background,tissue_origin,n_VSMC,n_Endo,n_ArtEC,n_EC_all,n_Fib,shared_donor_across_atlases
+Hill_2022_pediatric_heart,13-198,11.00y (child_3_17y),False,True,congenital heart disease,myocardium_ventricle_chd_surgery (NOT isolated epicardial RCA),600,366,704,5556,2453,False
+Hill_2022_pediatric_heart,13-235,11.00y (child_3_17y),False,True,congenital heart disease,myocardium_ventricle_chd_surgery (NOT isolated epicardial RCA),262,71,427,2037,1872,False
+Hill_2022_pediatric_heart,3B62D,3.00y (child_3_17y),False,True,congenital heart disease,myocardium_ventricle_chd_surgery (NOT isolated epicardial RCA),0,0,144,572,670,False
+Hill_2022_pediatric_heart,FC3CB,9.00y (child_3_17y),False,True,congenital heart disease,myocardium_ventricle_chd_surgery (NOT isolated epicardial RCA),0,14,153,431,1082,False
+Hill_2022_pediatric_heart,P26,0.25y (infant_<1y),True,True,tetralogy of fallot,myocardium_ventricle_chd_surgery (NOT isolated epicardial RCA),20,13,36,106,432,False
+Hill_2022_pediatric_heart,P28,0.67y (infant_<1y),True,True,tetralogy of fallot,myocardium_ventricle_chd_surgery (NOT isolated epicardial RCA),47,35,226,647,744,False
+Hill_2022_pediatric_heart,P33,0.58y (infant_<1y),True,True,tetralogy of fallot,myocardium_ventricle_chd_surgery (NOT isolated epicardial RCA),76,78,259,954,849,False
+Hill_2022_pediatric_heart,P36,17.00y (child_3_17y),False,True,dilated cardiomyopathy,myocardium_ventricle_chd_surgery (NOT isolated epicardial RCA),285,201,2772,5387,3126,False
+Hill_2022_pediatric_heart,P40,4.00y (child_3_17y),False,True,hypoplastic left heart syndrome,myocardium_ventricle_chd_surgery (NOT isolated epicardial RCA),340,96,1129,5097,1898,False
+Hill_2022_pediatric_heart,P64,3.00y (child_3_17y),False,True,hypoplastic left heart syndrome,myocardium_ventricle_chd_surgery (NOT isolated epicardial RCA),87,86,518,2658,1617,False
+Hill_2022_pediatric_heart,P75,16.00y (child_3_17y),False,True,dilated cardiomyopathy,myocardium_ventricle_chd_surgery (NOT isolated epicardial RCA),341,82,1243,5033,3192,False
+Hill_2022_pediatric_heart,P8,0.17y (infant_<1y),True,True,hypoplastic left heart syndrome,myocardium_ventricle_chd_surgery (NOT isolated epicardial RCA),72,35,525,1112,1158,False
+Hill_2022_pediatric_heart,P86,11.00y (child_3_17y),False,True,hypertrophic cardiomyopathy,myocardium_ventricle_chd_surgery (NOT isolated epicardial RCA),274,351,1548,6083,1941,False
+Integrated_Fetal_Adult_Normal,BRC2251,developing_normal,False,False,healthy_normal,normal_whole_heart_or_myocardium (NOT isolated epicardial RCA),737,292,94,369,0,False
+Integrated_Fetal_Adult_Normal,BRC2252,developing_normal,False,False,healthy_normal,normal_whole_heart_or_myocardium (NOT isolated epicardial RCA),186,234,24,153,0,False
+Integrated_Fetal_Adult_Normal,BRC2256,developing_normal,False,False,healthy_normal,normal_whole_heart_or_myocardium (NOT isolated epicardial RCA),699,255,345,566,0,False
+Integrated_Fetal_Adult_Normal,BRC2260,developing_normal,False,False,healthy_normal,normal_whole_heart_or_myocardium (NOT isolated epicardial RCA),664,216,252,964,0,False
+Integrated_Fetal_Adult_Normal,BRC2262,developing_normal,False,False,healthy_normal,normal_whole_heart_or_myocardium (NOT isolated epicardial RCA),206,341,64,250,0,False
+Integrated_Fetal_Adult_Normal,BRC2263,developing_normal,False,False,healthy_normal,normal_whole_heart_or_myocardium (NOT isolated epicardial RCA),489,213,112,343,0,False
+Integrated_Fetal_Adult_Normal,D2,adult_normal,False,False,healthy_normal,normal_whole_heart_or_myocardium (NOT isolated epicardial RCA),121,118,61,641,0,False
+Integrated_Fetal_Adult_Normal,D3,adult_normal,False,False,healthy_normal,normal_whole_heart_or_myocardium (NOT isolated epicardial RCA),265,139,103,790,0,False
+Integrated_Fetal_Adult_Normal,D4,adult_normal,False,False,healthy_normal,normal_whole_heart_or_myocardium (NOT isolated epicardial RCA),244,106,103,853,0,False
+Integrated_Fetal_Adult_Normal,D5,adult_normal,False,False,healthy_normal,normal_whole_heart_or_myocardium (NOT isolated epicardial RCA),256,130,128,794,0,False
+Integrated_Fetal_Adult_Normal,D6,adult_normal,False,False,healthy_normal,normal_whole_heart_or_myocardium (NOT isolated epicardial RCA),280,136,128,876,0,False
+Integrated_Fetal_Adult_Normal,D7,adult_normal,False,False,healthy_normal,normal_whole_heart_or_myocardium (NOT isolated epicardial RCA),220,127,111,825,0,False
+Integrated_Fetal_Adult_Normal,alexsc,developing_normal,False,False,healthy_normal,normal_whole_heart_or_myocardium (NOT isolated epicardial RCA),39,116,12,67,0,False
+Sim_2021_Normal_Maturation,SAMN15889151,14.00y (child_4_14y),False,False,healthy_normal,normal_left_ventricle_myocardium (no endocardial compartment),47,0,0,518,773,False
+Sim_2021_Normal_Maturation,SAMN15889152,10.00y (child_4_14y),False,False,healthy_normal,normal_left_ventricle_myocardium (no endocardial compartment),28,0,0,455,1628,False
+Sim_2021_Normal_Maturation,SAMN15889153,4.00y (child_4_14y),False,False,healthy_normal,normal_left_ventricle_myocardium (no endocardial compartment),59,0,0,506,1592,False
+Sim_2021_Normal_Maturation,SAMN15889154,-0.12y (fetal),False,False,healthy_normal,normal_left_ventricle_myocardium (no endocardial compartment),134,0,0,519,1191,False
+Sim_2021_Normal_Maturation,SAMN15889155,-0.13y (fetal),False,False,healthy_normal,normal_left_ventricle_myocardium (no endocardial compartment),20,0,0,485,752,False
+Sim_2021_Normal_Maturation,SAMN15889156,-0.13y (fetal),False,False,healthy_normal,normal_left_ventricle_myocardium (no endocardial compartment),54,0,0,550,1029,False
+Sim_2021_Normal_Maturation,SAMN15889157,42.00y (adult),False,False,healthy_normal,normal_left_ventricle_myocardium (no endocardial compartment),13,0,0,160,464,False
+Sim_2021_Normal_Maturation,SAMN15889158,41.00y (adult),False,False,healthy_normal,normal_left_ventricle_myocardium (no endocardial compartment),48,0,0,458,1145,False
+Sim_2021_Normal_Maturation,SAMN15889159,35.00y (adult),False,False,healthy_normal,normal_left_ventricle_myocardium (no endocardial compartment),22,0,0,595,973,False
+Valve_OFT_Normal,12W_1,dev_oft,False,False,healthy_normal,fetal_OFT_or_adult_aortic_valve (NOT coronary VSMC),0,1794,0,1794,0,False
+Valve_OFT_Normal,12W_2,dev_oft,False,False,healthy_normal,fetal_OFT_or_adult_aortic_valve (NOT coronary VSMC),0,1521,0,1521,0,False
+Valve_OFT_Normal,AV1,adult_valve,False,False,healthy_normal,fetal_OFT_or_adult_aortic_valve (NOT coronary VSMC),0,314,0,314,1629,False
+Valve_OFT_Normal,AV2,adult_valve,False,False,healthy_normal,fetal_OFT_or_adult_aortic_valve (NOT coronary VSMC),0,46,0,46,220,False
+Valve_OFT_Normal,AV3,adult_valve,False,False,healthy_normal,fetal_OFT_or_adult_aortic_valve (NOT coronary VSMC),0,121,0,121,1435,False
+Valve_OFT_Normal,pooled_CS16-17_1,dev_oft,False,False,healthy_normal,fetal_OFT_or_adult_aortic_valve (NOT coronary VSMC),0,834,0,834,0,False
+Valve_OFT_Normal,pooled_CS16-17_2,dev_oft,False,False,healthy_normal,fetal_OFT_or_adult_aortic_valve (NOT coronary VSMC),0,738,0,738,0,False
+Spatial_RCA_Adult,Spatial_RCA_pooled_adult,adult,False,False,adult_donor_RCA,"epicardial_right_coronary_artery_spatial_spots (12,744 spots; NO infant RCA)",-1,0,-1,-1,-1,False

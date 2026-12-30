@@ -1,0 +1,10 @@
+depleted 1613 1                                                                                       feature         r        p        q      emp     maxT
+          R-HSA-9942503 Differentiation of naive CD4+ T cells to T helper 1 cells (Th1 cells)  0.865975 0.000030 0.048430 0.000155 0.023776
+    R-HSA-8877330 RUNX1 and FOXP3 control the development of regulatory T lymphocytes (Tregs)  0.830677 0.000125 0.101197 0.000777 0.079720
+                R-HSA-6803207 TP53 Regulates Transcription of Caspase Activators and Caspases  0.808726 0.000262 0.133496 0.000311 0.140171
+R-HSA-163841 Gamma carboxylation, hypusinylation, hydroxylation, and arylsulfatase activation -0.791980 0.000433 0.133496 0.000155 0.202797
+residual 1613 0                                                                      feature         r        p        q      emp     maxT
+                              R-HSA-196757 Metabolism of folate and pterines -0.877365 0.000038 0.054379 0.001000 0.029990
+                                              R-HSA-167044 Signalling to RAS -0.864102 0.000067 0.054379 0.000666 0.050317
+                                       R-HSA-9969896 Lanosterol biosynthesis -0.813853 0.000397 0.196921 0.001333 0.192602
+R-HSA-2046104 alpha-linolenic (omega3) and linoleic (omega6) acid metabolism -0.798854 0.000610 0.196921 0.001999 0.249917

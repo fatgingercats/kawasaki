@@ -1,0 +1,19 @@
+             atlas  omit3                                                feature   delta      p   holm   maxT
+          hill2022  False                  R-HSA-1566948 Elastic fibre formation -0.1615 0.8152 1.0000 1.0000
+          hill2022  False R-HSA-2129379 Molecules associated with elastic fibres  0.2267 0.7455 1.0000 1.0000
+          hill2022  False                   R-HSA-5173105 O-linked glycosylation -0.5688 0.3697 1.0000 1.0000
+          hill2022   True                  R-HSA-1566948 Elastic fibre formation -0.7718 0.2394 1.0000 1.0000
+          hill2022   True R-HSA-2129379 Molecules associated with elastic fibres -0.4458 0.5000 1.0000 1.0000
+          hill2022   True                   R-HSA-5173105 O-linked glycosylation -0.5688 0.3697 1.0000 1.0000
+fetal_adult_normal  False                  R-HSA-1566948 Elastic fibre formation  1.7166 0.0012 1.0000 0.0245
+fetal_adult_normal  False R-HSA-2129379 Molecules associated with elastic fibres  1.7357 0.0012 1.0000 0.0181
+fetal_adult_normal  False                   R-HSA-5173105 O-linked glycosylation  1.4386 0.0029 1.0000 0.5845
+fetal_adult_normal   True                  R-HSA-1566948 Elastic fibre formation  1.7122 0.0012 1.0000 0.0251
+fetal_adult_normal   True R-HSA-2129379 Molecules associated with elastic fibres  1.7180 0.0006 0.9522 0.0245
+fetal_adult_normal   True                   R-HSA-5173105 O-linked glycosylation  1.4386 0.0029 1.0000 0.5845
+atlas               omit3
+fetal_adult_normal  False    23
+                    True     23
+hill2022            False     1
+                    True      1
+dtype: int64

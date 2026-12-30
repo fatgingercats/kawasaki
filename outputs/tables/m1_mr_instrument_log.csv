@@ -1,0 +1,8 @@
+exposure,exposure_id,n_gws_f10,n_clumped,clump_method,ancestry
+C-reactive protein,GCST90018950,33497,223,distance_1Mb_no_ancestry_LD_panel,mixed_European_EastAsian_file
+LDL cholesterol,GCST90018961,29641,175,distance_1Mb_no_ancestry_LD_panel,mixed_European_EastAsian_file
+vitamin D,GCST90025967,1225,85,distance_1Mb_no_ancestry_LD_panel,European
+vitamin D levels,GCST90652548,11136,86,distance_1Mb_no_ancestry_LD_panel,European_British
+lymphocyte count,GCST90025984,8932,469,distance_1Mb_no_ancestry_LD_panel,European
+neutrophil count,GCST90025977,6896,401,distance_1Mb_no_ancestry_LD_panel,European
+Kawasaki disease,GCST90013537,10,2,distance_1Mb_no_ancestry_LD_panel,

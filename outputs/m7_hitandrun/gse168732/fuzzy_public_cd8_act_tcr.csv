@@ -1,0 +1,2 @@
+v_gene,cdr3_len,n_kd_pre_donors,donors,total_cells,n_unique_cdr3,cdr3_examples,in_HC_fuzzy1
+TRBV3-1*01,12,2,"P1,P3",2,2,CASSQDSHEQYF;CASSQDSYEQYF,False

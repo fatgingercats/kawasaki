@@ -1,0 +1,688 @@
+{
+  "mapping": {
+    "anchors_checked": 17,
+    "anchors_matched": 17,
+    "status": "pass"
+  },
+  "wave26_table": {
+    "n_checks": 95,
+    "n_passed": 95,
+    "status": "pass"
+  },
+  "wave27_table": {
+    "n_checks": 64,
+    "status": "pass_with_recorded_discrepancy"
+  },
+  "wave27_checks": [
+    {
+      "check": "wave27_sex_sum_総数_both",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_総数_2021",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_総数_2022",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_0-2か月_both",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_0-2か月_2021",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_0-2か月_2022",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_3-5か月_both",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_3-5か月_2021",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_3-5か月_2022",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_6-8か月_both",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_6-8か月_2021",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_6-8か月_2022",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_9-11か月_both",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_9-11か月_2021",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_9-11か月_2022",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_12-14か月_both",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_12-14か月_2021",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_12-14か月_2022",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_15-17か月_both",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_15-17か月_2021",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_15-17か月_2022",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_18-20か月_both",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_18-20か月_2021",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_18-20か月_2022",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_21-23か月_both",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_21-23か月_2021",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_21-23か月_2022",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_24-29か月_both",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_24-29か月_2021",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_24-29か月_2022",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_30-35か月_both",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_30-35か月_2021",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_30-35か月_2022",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_36-41か月_both",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_36-41か月_2021",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_36-41か月_2022",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_42-47か月_both",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_42-47か月_2021",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_42-47か月_2022",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_4歳_both",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_4歳_2021",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_4歳_2022",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_5歳_both",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_5歳_2021",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_5歳_2022",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_6歳_both",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_6歳_2021",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_6歳_2022",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_7歳_both",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_7歳_2021",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_7歳_2022",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_8歳_both",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_8歳_2021",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_8歳_2022",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_9歳_both",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_9歳_2021",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_9歳_2022",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_10歳以上_both",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_10歳以上_2021",
+      "passed": true
+    },
+    {
+      "check": "wave27_sex_sum_10歳以上_2022",
+      "passed": true
+    },
+    {
+      "check": "wave27_cases_2021",
+      "passed": true
+    },
+    {
+      "check": "wave27_cases_2022",
+      "passed": true
+    },
+    {
+      "check": "wave27_cases_both",
+      "passed": true
+    },
+    {
+      "check": "wave27_2021_9_11_narrative_vs_table",
+      "passed": false,
+      "observed": 445.8,
+      "expected_narrative": 445.2
+    }
+  ],
+  "wave26_checks": [
+    {
+      "check": "sex_sum_総数_both",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_総数_2019",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_総数_2020",
+      "passed": true
+    },
+    {
+      "check": "year_sum_総数",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_0-2か月_both",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_0-2か月_2019",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_0-2か月_2020",
+      "passed": true
+    },
+    {
+      "check": "year_sum_0-2か月",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_3-5か月_both",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_3-5か月_2019",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_3-5か月_2020",
+      "passed": true
+    },
+    {
+      "check": "year_sum_3-5か月",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_6-8か月_both",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_6-8か月_2019",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_6-8か月_2020",
+      "passed": true
+    },
+    {
+      "check": "year_sum_6-8か月",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_9-11か月_both",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_9-11か月_2019",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_9-11か月_2020",
+      "passed": true
+    },
+    {
+      "check": "year_sum_9-11か月",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_12-14か月_both",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_12-14か月_2019",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_12-14か月_2020",
+      "passed": true
+    },
+    {
+      "check": "year_sum_12-14か月",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_15-17か月_both",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_15-17か月_2019",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_15-17か月_2020",
+      "passed": true
+    },
+    {
+      "check": "year_sum_15-17か月",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_18-20か月_both",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_18-20か月_2019",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_18-20か月_2020",
+      "passed": true
+    },
+    {
+      "check": "year_sum_18-20か月",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_21-23か月_both",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_21-23か月_2019",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_21-23か月_2020",
+      "passed": true
+    },
+    {
+      "check": "year_sum_21-23か月",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_24-29か月_both",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_24-29か月_2019",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_24-29か月_2020",
+      "passed": true
+    },
+    {
+      "check": "year_sum_24-29か月",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_30-35か月_both",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_30-35か月_2019",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_30-35か月_2020",
+      "passed": true
+    },
+    {
+      "check": "year_sum_30-35か月",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_36-41か月_both",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_36-41か月_2019",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_36-41か月_2020",
+      "passed": true
+    },
+    {
+      "check": "year_sum_36-41か月",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_42-47か月_both",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_42-47か月_2019",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_42-47か月_2020",
+      "passed": true
+    },
+    {
+      "check": "year_sum_42-47か月",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_4歳_both",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_4歳_2019",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_4歳_2020",
+      "passed": true
+    },
+    {
+      "check": "year_sum_4歳",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_5歳_both",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_5歳_2019",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_5歳_2020",
+      "passed": true
+    },
+    {
+      "check": "year_sum_5歳",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_6歳_both",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_6歳_2019",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_6歳_2020",
+      "passed": true
+    },
+    {
+      "check": "year_sum_6歳",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_7歳_both",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_7歳_2019",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_7歳_2020",
+      "passed": true
+    },
+    {
+      "check": "year_sum_7歳",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_8歳_both",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_8歳_2019",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_8歳_2020",
+      "passed": true
+    },
+    {
+      "check": "year_sum_8歳",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_9歳_both",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_9歳_2019",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_9歳_2020",
+      "passed": true
+    },
+    {
+      "check": "year_sum_9歳",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_10歳以上_both",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_10歳以上_2019",
+      "passed": true
+    },
+    {
+      "check": "sex_sum_10歳以上_2020",
+      "passed": true
+    },
+    {
+      "check": "year_sum_10歳以上",
+      "passed": true
+    },
+    {
+      "check": "bin_case_sum_both",
+      "passed": true,
+      "observed": 28520.0,
+      "expected": 28520.0
+    },
+    {
+      "check": "bin_case_sum_2019",
+      "passed": true,
+      "observed": 17347.0,
+      "expected": 17347.0
+    },
+    {
+      "check": "bin_case_sum_2020",
+      "passed": true,
+      "observed": 11173.0,
+      "expected": 11173.0
+    },
+    {
+      "check": "total_cases_2019",
+      "passed": true,
+      "observed": 17347.0,
+      "expected": 17347
+    },
+    {
+      "check": "total_incidence_2019",
+      "passed": true,
+      "observed": 370.8,
+      "expected": 370.8
+    },
+    {
+      "check": "total_male_2019",
+      "passed": true,
+      "observed": 9830.0,
+      "expected": 9830
+    },
+    {
+      "check": "total_female_2019",
+      "passed": true,
+      "observed": 7517.0,
+      "expected": 7517
+    },
+    {
+      "check": "total_cases_2020",
+      "passed": true,
+      "observed": 11173.0,
+      "expected": 11173
+    },
+    {
+      "check": "total_incidence_2020",
+      "passed": true,
+      "observed": 238.8,
+      "expected": 238.8
+    },
+    {
+      "check": "total_male_2020",
+      "passed": true,
+      "observed": 6406.0,
+      "expected": 6406
+    },
+    {
+      "check": "total_female_2020",
+      "passed": true,
+      "observed": 4767.0,
+      "expected": 4767
+    },
+    {
+      "check": "total_cases_both",
+      "passed": true,
+      "observed": 28520.0,
+      "expected": 28520
+    },
+    {
+      "check": "total_incidence_both",
+      "passed": true,
+      "observed": 304.8,
+      "expected": 304.8
+    },
+    {
+      "check": "incidence_2019",
+      "passed": true,
+      "observed": 600.5,
+      "expected": 600.5
+    },
+    {
+      "check": "incidence_2020",
+      "passed": true,
+      "observed": 388.5,
+      "expected": 388.5
+    }
+  ]
+}

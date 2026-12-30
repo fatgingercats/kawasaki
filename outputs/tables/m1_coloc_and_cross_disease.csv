@@ -1,0 +1,169 @@
+exposure,exposure_id,outcome,outcome_id,lead_snp,locus_role,chrom,pos,ancestry_note,n_overlap,pp_h4,status,evidence_label,coloc_summary,stderr,n_exposure,n_kd,kd_case_fraction,maf_fallback
+C-reactive protein,GCST90018950,Kawasaki disease,GCST90013537,rs6686289,exposure_gws_lead,1,65646084,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,2253,0.0506000013339058,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+   0.0000    0.7600    0.0000    0.1890    0.0506 
+[1] ""PP abf for shared variant: 5.06%""
+2250,0,0.760170404098303,0,0.189229594567885,0.0506000013339058",,436491,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+C-reactive protein,GCST90018950,Kawasaki disease,GCST90013537,rs1920792,exposure_gws_lead,12,120966781,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,2649,0.0327615118239633,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+   0.0000    0.8330    0.0000    0.1340    0.0328 
+[1] ""PP abf for shared variant: 3.28%""
+2644,0,0.833230955828786,0,0.134007532347149,0.0327615118239633",,436491,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+C-reactive protein,GCST90018950,Kawasaki disease,GCST90013537,rs12721051,exposure_gws_lead,19,44918903,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,2014,0.0430825585117987,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+   0.0000    0.8460    0.0000    0.1110    0.0431 
+[1] ""PP abf for shared variant: 4.31%""
+2014,0,0.845823027226229,0,0.111094414262018,0.0430825585117987",,436491,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+C-reactive protein,GCST90018950,Kawasaki disease,GCST90013537,rs1260326,exposure_gws_lead,2,27508073,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,957,0.0440891371613006,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+2.33e-176  9.06e-01 1.28e-177  4.97e-02  4.41e-02 
+[1] ""PP abf for shared variant: 4.41%""
+954,2.32609148848856e-176,0.906196347091867,1.27724049728505e-177,0.0497145157468471,0.0440891371613006",,436491,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+C-reactive protein,GCST90018950,Kawasaki disease,GCST90013537,rs17616063,exposure_gws_lead,16,51402971,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,1898,0.028104455107943,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.23e-46  8.65e-01  4.01e-47  1.07e-01  2.81e-02 
+[1] ""PP abf for shared variant: 2.81%""
+1898,3.23017940567757e-46,0.864633592991305,4.00824272019916e-47,0.107261951900758,0.028104455107943",,436491,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+C-reactive protein,GCST90018950,Kawasaki disease,GCST90013537,rs3745213,kd_gws_lead,19,40742104,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,2082,0.00128601678997691,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 5.51e-06  7.16e-04  7.62e-03  9.90e-01  1.29e-03 
+[1] ""PP abf for shared variant: 0.129%""
+2081,5.5135465740388e-06,0.000716234988131355,0.00762382393913819,0.99036841073618,0.00128601678997691",,436491,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+C-reactive protein,GCST90018950,Kawasaki disease,GCST90013537,rs6671847,kd_gws_lead,1,161509020,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,1972,0.00373109905923731,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.001080  0.000092  0.917000  0.078400  0.003730 
+[1] ""PP abf for shared variant: 0.373%""
+1969,0.00107592426219712,9.20207895415664e-05,0.9167017528459,0.0783992030431236,0.00373109905923731",,436491,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+LDL cholesterol,GCST90018961,Kawasaki disease,GCST90013537,rs112422902,exposure_gws_lead,19,44865946,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,2024,0.0891031127054278,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+   0.0000    0.8030    0.0000    0.1080    0.0891 
+[1] ""PP abf for shared variant: 8.91%""
+2024,0,0.802963032819205,0,0.107933854475091,0.0891031127054278",,416487,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+LDL cholesterol,GCST90018961,Kawasaki disease,GCST90013537,rs583104,exposure_gws_lead,1,109278685,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,1960,0.0315618820189834,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+   0.0000    0.8560    0.0000    0.1130    0.0316 
+[1] ""PP abf for shared variant: 3.16%""
+1959,0,0.85552885942119,0,0.112909258559864,0.0315618820189834",,416487,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+LDL cholesterol,GCST90018961,Kawasaki disease,GCST90013537,rs1367117,exposure_gws_lead,2,21041028,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,1998,0.0355247668600944,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+4.81e-238  8.26e-01 8.06e-239  1.38e-01  3.55e-02 
+[1] ""PP abf for shared variant: 3.55%""
+1996,4.80821341269711e-238,0.825991951758714,8.06337132236601e-239,0.138483281381141,0.0355247668600944",,416487,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+LDL cholesterol,GCST90018961,Kawasaki disease,GCST90013537,rs12916,exposure_gws_lead,5,75360714,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,1822,0.0288874784724731,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+2.32e-173  8.53e-01 3.19e-174  1.18e-01  2.89e-02 
+[1] ""PP abf for shared variant: 2.89%""
+1818,2.31546271564831e-173,0.853402320175837,3.19451287998046e-174,0.117710201351713,0.0288874784724731",,416487,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+LDL cholesterol,GCST90018961,Kawasaki disease,GCST90013537,rs28601761,exposure_gws_lead,8,125487789,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,1676,0.0251994573795657,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.79e-120  8.75e-01 2.05e-121  1.00e-01  2.52e-02 
+[1] ""PP abf for shared variant: 2.52%""
+1674,1.78525517454816e-120,0.874632591436547,2.04509118900755e-121,0.100167951183872,0.0251994573795657",,416487,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+LDL cholesterol,GCST90018961,Kawasaki disease,GCST90013537,rs3745213,kd_gws_lead,19,40742104,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,2082,0.00590580309412026,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.000120  0.000599  0.166000  0.828000  0.005910 
+[1] ""PP abf for shared variant: 0.591%""
+2081,0.000119757197463734,0.000598656062640069,0.165593557005054,0.827782226640721,0.00590580309412026",,416487,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+LDL cholesterol,GCST90018961,Kawasaki disease,GCST90013537,rs6671847,kd_gws_lead,1,161509020,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,1972,0.0143975642355117,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.000980  0.000176  0.835000  0.150000  0.014400 
+[1] ""PP abf for shared variant: 1.44%""
+1969,0.000979835811960219,0.000175617290309309,0.83483311779854,0.149613864863678,0.0143975642355117",,416487,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+vitamin D,GCST90025967,Kawasaki disease,GCST90013537,rs2852853,exposure_gws_lead,11,71439171,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,105,0.0510177655235848,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.00000   0.94200   0.00000   0.00707   0.05100 
+[1] ""PP abf for shared variant: 5.1%""
+105,0,0.941916710570946,0,0.00706552390551003,0.0510177655235848",,418691,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+vitamin D,GCST90025967,Kawasaki disease,GCST90013537,rs62302167,exposure_gws_lead,4,71773565,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,79,0.155266092559001,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.00000   0.84000   0.00000   0.00491   0.15500 
+[1] ""PP abf for shared variant: 15.5%""
+79,0,0.839819586631499,0,0.00491432080936214,0.155266092559001",,418691,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+vitamin D,GCST90025967,Kawasaki disease,GCST90013537,rs296361,exposure_gws_lead,19,47886106,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,271,0.0357479941599033,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.09e-113  9.42e-01 2.62e-115  2.25e-02  3.57e-02 
+[1] ""PP abf for shared variant: 3.57%""
+271,1.09389598661857e-113,0.941764822884155,2.61612487263529e-115,0.0224871829559424,0.0357479941599033",,418691,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+vitamin D,GCST90025967,Kawasaki disease,GCST90013537,rs558269137,exposure_gws_lead,1,152312600,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,203,0.0362479538891609,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.15e-35  9.53e-01  1.31e-37  1.08e-02  3.62e-02 
+[1] ""PP abf for shared variant: 3.62%""
+199,1.15369492444655e-35,0.952938280095665,1.31357993563055e-37,0.0108137660151717,0.0362479538891609",,418691,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+vitamin D,GCST90025967,Kawasaki disease,GCST90013537,rs10859995,exposure_gws_lead,12,95981904,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,266,0.0290639195625324,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 8.30e-72  9.45e-01  2.31e-73  2.63e-02  2.91e-02 
+[1] ""PP abf for shared variant: 2.91%""
+266,8.29629586651175e-72,0.94461206384449,2.31452636795976e-73,0.0263240165929837,0.0290639195625324",,418691,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+vitamin D,GCST90025967,Kawasaki disease,GCST90013537,rs3745213,kd_gws_lead,19,40742104,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,349,0.00213440181004479,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 8.94e-04  2.17e-06  9.95e-01  2.41e-03  2.13e-03 
+[1] ""PP abf for shared variant: 0.213%""
+347,0.000893825656332648,2.16782365983204e-06,0.994559602224071,0.00241000248589201,0.00213440181004479",,418691,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+vitamin D,GCST90025967,Kawasaki disease,GCST90013537,rs6671847,kd_gws_lead,1,161509020,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,278,0.00428036166328187,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.13e-02  2.39e-05  9.82e-01  2.06e-03  4.28e-03 
+[1] ""PP abf for shared variant: 0.428%""
+277,0.0113479964635916,2.38556374083458e-05,0.982287113081072,0.00206067315464548,0.00428036166328187",,418691,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+vitamin D levels,GCST90652548,Kawasaki disease,GCST90013537,rs11546509,exposure_gws_lead,11,71451739,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,1521,0.0448945646648111,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+   0.0000    0.8540    0.0000    0.1010    0.0449 
+[1] ""PP abf for shared variant: 4.49%""
+1521,0,0.854061977318822,0,0.101043458016412,0.0448945646648111",,338977,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+vitamin D levels,GCST90652548,Kawasaki disease,GCST90013537,rs842872,exposure_gws_lead,4,71829342,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,1595,0.14438829995535,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+   0.0000    0.7680    0.0000    0.0874    0.1440 
+[1] ""PP abf for shared variant: 14.4%""
+1595,0,0.768220000397776,0,0.0873916996470655,0.14438829995535",,338977,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+vitamin D levels,GCST90652548,Kawasaki disease,GCST90013537,rs212100,exposure_gws_lead,19,47873738,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,2008,0.0320696222710628,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.44e-93  8.42e-01  2.15e-94  1.26e-01  3.21e-02 
+[1] ""PP abf for shared variant: 3.21%""
+2004,1.4387435776728e-93,0.842285467147776,2.14674187293402e-94,0.12564491058115,0.0320696222710628",,338977,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+vitamin D levels,GCST90652548,Kawasaki disease,GCST90013537,rs10859995,exposure_gws_lead,12,95981904,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,2287,0.0240826583626802,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.83e-70  7.76e-01  7.26e-71  1.99e-01  2.41e-02 
+[1] ""PP abf for shared variant: 2.41%""
+2286,2.82669039635514e-70,0.776457266352861,7.26221490759649e-71,0.199460075284447,0.0240826583626802",,338977,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+vitamin D levels,GCST90652548,Kawasaki disease,GCST90013537,rs12123821,exposure_gws_lead,1,152206676,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,1532,0.0605965537582189,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 9.31e-37  8.69e-01  7.54e-38  7.04e-02  6.06e-02 
+[1] ""PP abf for shared variant: 6.06%""
+1532,9.30771200534884e-37,0.869033132005393,7.54344811222997e-38,0.0703703142363923,0.0605965537582189",,338977,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+vitamin D levels,GCST90652548,Kawasaki disease,GCST90013537,rs3745213,kd_gws_lead,19,40742104,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,1809,0.00241453325412228,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 7.01e-04  2.03e-05  9.69e-01  2.81e-02  2.41e-03 
+[1] ""PP abf for shared variant: 0.241%""
+1809,0.000700928589160482,2.03315547876872e-05,0.968766013478311,0.0280981931236179,0.00241453325412228",,338977,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+vitamin D levels,GCST90652548,Kawasaki disease,GCST90013537,rs6671847,kd_gws_lead,1,161509020,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,1766,0.027657200281168,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.10e-03  5.92e-05  9.22e-01  4.96e-02  2.77e-02 
+[1] ""PP abf for shared variant: 2.77%""
+1765,0.00110004592766929,5.92310131339986e-05,0.921589023155868,0.0495944996221608,0.027657200281168",,338977,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+lymphocyte count,GCST90025984,Kawasaki disease,GCST90013537,rs2290669,exposure_gws_lead,19,16384963,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,210,0.0292846465462989,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+3.73e-302  9.52e-01 7.27e-304  1.85e-02  2.93e-02 
+[1] ""PP abf for shared variant: 2.93%""
+210,3.72738882124683e-302,0.952167076125227,7.27244184008165e-304,0.0185482773284484,0.0292846465462989",,443762,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+lymphocyte count,GCST90025984,Kawasaki disease,GCST90013537,rs3184504,exposure_gws_lead,12,111446804,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,42,0.179604815277439,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 6.30e-85  8.08e-01  9.56e-87  1.21e-02  1.80e-01 
+[1] ""PP abf for shared variant: 18%""
+42,6.29580678354393e-85,0.808304957439842,9.55684997901978e-87,0.0120902272827178,0.179604815277439",,443762,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+lymphocyte count,GCST90025984,Kawasaki disease,GCST90013537,rs13133642,exposure_gws_lead,4,38364469,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,243,0.0818863781892693,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+9.62e-185  8.97e-01 2.28e-186  2.12e-02  8.19e-02 
+[1] ""PP abf for shared variant: 8.19%""
+242,9.61866410383446e-185,0.896939288138208,2.27949030094704e-186,0.0211743336725178,0.0818863781892693",,443762,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+lymphocyte count,GCST90025984,Kawasaki disease,GCST90013537,rs2285459,exposure_gws_lead,16,30484091,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,83,0.0288965488244483,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.95e-140  9.62e-01 1.94e-142  9.54e-03  2.89e-02 
+[1] ""PP abf for shared variant: 2.89%""
+83,1.95145765405479e-140,0.961560369465551,1.9426040039544e-142,0.00954308171002434,0.0288965488244483",,443762,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+lymphocyte count,GCST90025984,Kawasaki disease,GCST90013537,rs13092573,exposure_gws_lead,3,46947071,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,212,0.0956321889553367,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.24e-113  8.79e-01 3.55e-115  2.50e-02  9.56e-02 
+[1] ""PP abf for shared variant: 9.56%""
+212,1.24372612991765e-113,0.879377014416689,3.54803986395418e-115,0.0249907966279909,0.0956321889553367",,443762,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+lymphocyte count,GCST90025984,Kawasaki disease,GCST90013537,rs3745213,kd_gws_lead,19,40742104,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,349,4.71554191976945e-05,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.28e-10  8.98e-04  1.42e-07  9.99e-01  4.72e-05 
+[1] ""PP abf for shared variant: 0.00472%""
+347,1.2761013261079e-10,0.000897865633584718,1.41991765206071e-07,0.999054836827842,4.71554191976945e-05",,443762,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+lymphocyte count,GCST90025984,Kawasaki disease,GCST90013537,rs6671847,kd_gws_lead,1,161509020,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,278,0.000547003411620901,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.77e-16  1.14e-02  1.53e-14  9.88e-01  5.47e-04 
+[1] ""PP abf for shared variant: 0.0547%""
+277,1.77228894419766e-16,0.0114144469828577,1.5341003992439e-14,0.988038549605505,0.000547003411620901",,443762,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+neutrophil count,GCST90025977,Kawasaki disease,GCST90013537,rs9914973,exposure_gws_lead,17,39966455,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,199,0.032242314474337,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+   0.0000    0.9490    0.0000    0.0189    0.0322 
+[1] ""PP abf for shared variant: 3.22%""
+197,0,0.948827965893151,0,0.0189297196324937,0.032242314474337",,443782,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+neutrophil count,GCST90025977,Kawasaki disease,GCST90013537,rs546829,exposure_gws_lead,4,74090655,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,85,0.0482730947574321,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+4.02e-238  9.47e-01 2.15e-240  5.02e-03  4.83e-02 
+[1] ""PP abf for shared variant: 4.83%""
+85,4.01918637902784e-238,0.946706230177581,2.15199253475852e-240,0.00502067506495438,0.0482730947574321",,443782,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+neutrophil count,GCST90025977,Kawasaki disease,GCST90013537,rs445,exposure_gws_lead,7,92779056,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,95,0.0322241992333554,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.78e-41  9.62e-01  1.67e-43  5.75e-03  3.22e-02 
+[1] ""PP abf for shared variant: 3.22%""
+95,2.77523340897124e-41,0.96202972191191,1.66690688627144e-43,0.00574607885473289,0.0322241992333554",,443782,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+neutrophil count,GCST90025977,Kawasaki disease,GCST90013537,rs4760,exposure_gws_lead,19,43648948,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,269,0.0481781639488169,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+2.88e-124  9.38e-01 4.36e-126  1.41e-02  4.82e-02 
+[1] ""PP abf for shared variant: 4.82%""
+269,2.88128528745386e-124,0.937675035283976,4.36182924904561e-126,0.0141468007671933,0.0481781639488169",,443782,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+neutrophil count,GCST90025977,Kawasaki disease,GCST90013537,rs11775560,exposure_gws_lead,8,60747604,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,132,0.0455080255952835,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.98e-122  9.44e-01 2.19e-124  1.04e-02  4.55e-02 
+[1] ""PP abf for shared variant: 4.55%""
+132,1.98284873038734e-122,0.944116196230589,2.18869607285961e-124,0.0103757781741308,0.0455080255952835",,443782,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+neutrophil count,GCST90025977,Kawasaki disease,GCST90013537,rs3745213,kd_gws_lead,19,40742104,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,349,0.000377789225953034,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.34e-05  8.64e-04  3.72e-02  9.62e-01  3.78e-04 
+[1] ""PP abf for shared variant: 0.0378%""
+347,3.33998168174192e-05,0.000864169362496164,0.0371639684908829,0.961560673103851,0.000377789225953034",,443782,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing
+neutrophil count,GCST90025977,Kawasaki disease,GCST90013537,rs6671847,kd_gws_lead,1,161509020,KD outcome is European; CRP/LDL exposure files are mixed European+East Asian and are not ancestry-matched,278,0.000568506984067331,estimated,[O],"PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.15e-13  1.14e-02  9.95e-12  9.88e-01  5.69e-04 
+[1] ""PP abf for shared variant: 0.0569%""
+277,1.14964753505611e-13,0.011414201642739,9.95139504928629e-12,0.988017291363126,0.000568506984067331",,443782,8456,0.08822138126773889,KD EAF absent; coloc MAF fallback 0.2 used only when EAF missing

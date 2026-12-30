@@ -1,0 +1,5 @@
+contig,len,sseqid,pident,alen,evalue,bitscore,stitle,kd_pos,kd_sum,ctrl_pos,ctrl_sum,p_mwu
+k59_8,386,NP_040712.1,99.0,101,2.71e-71,213.0,NP_040712.1 major spike protein [Escherichia phage phiX174],12,43,3,8,0.8465341534161154
+k59_21,345,YP_004940188.1,51.8,85,1.31e-19,84.7,YP_004940188.1 membrane protein S9 [Saimiriine betaherpesvirus 4],14,60671,3,10951,0.6764705882352942
+k59_23,501,NP_040703.1,100.0,166,4.76e-121,353.0,NP_040703.1 DNA replication initiation [Escherichia phage phiX174],13,38,2,4,0.22470168701754745
+k59_22,308,NP_040708.1,99.0,102,8.45e-70,207.0,NP_040708.1 head morphogenesis [Escherichia phage phiX174],11,19,1,1,0.0984061254928585

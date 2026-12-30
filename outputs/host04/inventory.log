@@ -1,0 +1,7 @@
+42
+   series platform  samples  age_hint  coronary_hint                                                            fields
+GSE210094 GPL24676       16     False           True                            cell line|cell type|genotype|treatment
+GSE237851 GPL24676       24     False           True                                                         cell type
+GSE254657 GPL20301        9     False           True                                    cell type|tissue|disease state
+ GSE63881 GPL10558      341      True           True patient_id|phase|phenotype|doi|aneurysm|ivig|age_month|Sex|tissue
+ GSE64486 GPL11154       15     False           True                                                    tissue|disease

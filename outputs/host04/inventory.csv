@@ -1,0 +1,43 @@
+series,platform,samples,age_hint,coronary_hint,fields
+GSE109351,GPL17586,9,False,False,disease state|cell type
+GSE152450,GPL24676,1,True,False,age|cell type
+GSE15297,GPL8328,41,False,False,source|tissue|disease state
+GSE164120,GPL23126,6,False,False,diagnosis|tissue|cell type|cell marker
+GSE166489,GPL24676,54,False,False,disease state|disease subtype|cell type
+GSE167028,GPL24676,32,True,False,disease group|age group|cell type
+GSE167029,GPL24676,27,True,False,cell type|disease group|age group|batch
+GSE167030,GPL24676,59,True,False,cell type|disease group|age group|disease group|age group|cell type|batch
+GSE16797,GPL570,34,False,False,tissue|patient|treatment|time
+GSE168732,GPL18573,15,False,False,tissue|cell type|treatment|disease state
+GSE171052,GPL24676,5,False,False,patient #|tissue|clinical group|collection time|dexamethasone status|collection time|library preparation|library preparation
+GSE178388,GPL24676,39,True,False,"subject id|diagnosis|tissue|age range (years)|gender|ethnicity|comorbidities|immnosuppressive|timepoint (t0 =before treatment, t#>0= sample take"
+GSE17975,GPL1291,3,False,False,cell type|disease state|cell type|disease state
+GSE179992,GPL24676,25,False,False,disease state|tissue
+GSE183716,GPL18573,8,False,False,diagnosis|timepoint|cell type|donor id
+GSE184330,GPL24676,16,True,False,disease|age tier|family code|gender composition|osition
+GSE18606,GPL6480,48,True,False,age|sex|treatment_category|tissue|tissue
+GSE200743,GPL20301,5,False,False,cell type|tissue|disease state
+GSE210094,GPL24676,16,False,True,cell line|cell type|genotype|treatment
+GSE213192,GPL24676,26,False,False,tissue|condition|cell type|cell type (sorted)|individual
+GSE217370,GPL18573,48,False,False,cell type|disease state
+GSE222215,GPL21185,7,False,False,disease state|tissue|cell type
+GSE225220,GPL24676,217,False,False,tissue|diagnosis|time
+GSE225221,GPL21697,132,False,False,tissue|diagnosis|timepoint
+GSE225222,GPL21697,67,False,False,tissue|diagnosis|time|treatment
+GSE236833,GPL24676,18,False,False,cell line|cell type|genotype|treatment
+GSE237851,GPL24676,24,False,True,cell type
+GSE254179,GPL30173,52,False,False,cell type|adt|hto|hto
+GSE254657,GPL20301,9,False,True,cell type|tissue|disease state
+GSE255555,GPL18573,370,False,False,tissue|diagnosis|site
+GSE325833,GPL24676,24,False,False,disease|cell type
+GSE345987,GPL24676,10,False,False,tissue|disease|cell type|treatment
+GSE48498,GPL570,28,False,False,nationality|disease state|individual|treatment|cell type
+GSE63881,GPL10558,341,True,True,patient_id|phase|phenotype|doi|aneurysm|ivig|age_month|Sex|tissue
+GSE64486,GPL11154,15,False,True,tissue|disease
+GSE68004,GPL10558,162,True,False,age (mos.)|gender|race|final condition|tissue
+GSE73461,GPL10558,459,False,False,category|dataset|gender
+GSE73462,GPL6947,147,False,False,category|dataset|gender
+GSE73463,GPL10558,233,False,False,category|dataset|gender
+GSE73577,GPL4133,38,True,False,gender|age (y_m)|state|ivig treatment|gender|age (y)|state|ivig treatment
+GSE9863,GPL6271,65,False,False,Simple annotation|Disease State|Measurement|Individual|Simple annotation|Disease State|Measurement|Individual
+GSE9864,GPL6270,64,False,False,Simple annotation|Measurement|Individual|Phenotype|Simple annotation|Measurement|Individual|Phenotype

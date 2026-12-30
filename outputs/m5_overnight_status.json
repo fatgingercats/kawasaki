@@ -1,0 +1,28 @@
+{
+  "started_at": "2026-12-26T13:41:14Z",
+  "status": "running",
+  "current_cohort": "GSE178491",
+  "active_compute_run": "GSE178491:SRR14863975",
+  "cohorts": {
+    "SRP229553": {
+      "total": 14,
+      "completed": 14,
+      "failed": 0,
+      "pending": 0
+    },
+    "SRP594059": {
+      "total": 22,
+      "completed": 22,
+      "failed": 0,
+      "pending": 0
+    },
+    "GSE178491": {
+      "total": 30,
+      "completed": 12,
+      "failed": 0,
+      "pending": 18
+    }
+  },
+  "updated_at": "2026-12-26T15:36:33Z",
+  "disk_gb": 43.02
+}

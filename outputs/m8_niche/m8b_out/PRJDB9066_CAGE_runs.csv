@@ -1,0 +1,18 @@
+run,label,group,status,mode,n_qc,n_unmapped
+DRR330589,responser post-1,KD_post,ok,se,468634,13924
+DRR330595,non-responder post-1,KD_post,ok,se,997330,26754
+DRR330603,CAL-pre,KD_pre,ok,se,997217,51620
+DRR330594,non-responder pre-1,KD_pre,cached,cached,-1,56457
+DRR330598,non-responder pre-3,KD_pre,ok,se,997194,36033
+DRR330590,responder pre-2,KD_pre,ok,se,997656,37888
+DRR330591,responser post-2,KD_post,ok,se,997622,40550
+DRR330592,responder pre-3,KD_pre,ok,se,997501,37078
+DRR330597,non-responder post-2,KD_post,ok,se,997416,35762
+DRR330593,responser post-3,KD_post,cached,cached,-1,66128
+DRR330596,non-responder pre-2,KD_pre,cached,cached,-1,60310
+DRR330599,non-responder post-3,KD_post,cached,cached,-1,50663
+DRR330601,healthy-2,Ctrl_Healthy,cached,cached,-1,61453
+DRR330604,CAL-post,KD_post,cached,cached,-1,62817
+DRR330588,responder pre-1,KD_pre,ok,se,997731,44886
+DRR330600,healthy-1,Ctrl_Healthy,ok,se,997655,42530
+DRR330602,healthy-3,Ctrl_Healthy,ok,se,997553,41879

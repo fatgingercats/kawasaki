@@ -1,0 +1,25 @@
+restriction               target bound  first  repeat  difference
+       free acute_after_negative   max    688     117    0.069555
+       free acute_after_negative   min   1970      36   -0.043152
+       free month_after_negative   max      0      39    0.031605
+       free month_after_negative   min    566       0   -0.020780
+       free    present_and_month   max     43      39         NaN
+       free    present_and_month   min     95       0         NaN
+     nested acute_after_negative   max    688      58    0.021743
+     nested acute_after_negative   min   1129      36   -0.012276
+     nested month_after_negative   max      0      39    0.031605
+     nested month_after_negative   min    566       0   -0.020780
+     nested    present_and_month   max    192      39         NaN
+     nested    present_and_month   min    200       0         NaN
+     strict acute_after_negative   max    688      44    0.010398
+     strict acute_after_negative   min    906      36   -0.004089
+     strict month_after_negative   max      0      39    0.031605
+     strict month_after_negative   min    566       0   -0.020780
+     strict    present_and_month   max    425      39         NaN
+     strict    present_and_month   min    431       0         NaN
+   hypothetical_rate  expected  upper_if_RR1      RR80
+0              0.005     8.885      1.939602  1.972219
+1              0.010    17.770      1.595628  1.677653
+2              0.020    35.540      1.389210  1.472814
+3              0.030    53.310      1.306090  1.382606
+4              0.050    88.850      1.227161  1.292040

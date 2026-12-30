@@ -1,0 +1,6 @@
+model,term,estimate,se,pval,evidence_label,notes
+segmented_OLS_annual_incidence_2000_2024,intercept,123.17571428571425,8.337034271426747,2.138622476384092e-49,[O],annual national series only; not a prefecture staggered design; COVID/NPI co-occurs with other 2020 changes
+segmented_OLS_annual_incidence_2000_2024,pre_slope,12.48992481203007,0.750201810597008,3.0897227613316563e-62,[O],annual national series only; not a prefecture staggered design; COVID/NPI co-occurs with other 2020 changes
+segmented_OLS_annual_incidence_2000_2024,level_change_2020,-149.43421052631578,17.473422545912218,1.2088376118503508e-17,[O],annual national series only; not a prefecture staggered design; COVID/NPI co-occurs with other 2020 changes
+segmented_OLS_annual_incidence_2000_2024,slope_change_after_2020,27.490075187970017,6.163536815177993,8.19161711743368e-06,[O],annual national series only; not a prefecture staggered design; COVID/NPI co-occurs with other 2020 changes
+annual_count_contrast,pct_change_2020_vs_2019,-35.59116850175823,,,[O],cases 2019=17347; 2020=11173; 2024=14809

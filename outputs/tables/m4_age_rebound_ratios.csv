@@ -1,0 +1,8 @@
+age_group,incidence_2021,incidence_2022,incidence_2023,incidence_2024,baseline_mean_2021_2022,later_mean_2023_2024,rebound_ratio,status,evidence_label,pval,notes
+0歳,299.4,279.9,335.8,352.9,289.65,344.35,1.1888486103918523,estimated,[O],,
+1歳,415.2,344.8,456.5,478.9,380.0,467.7,1.2307894736842104,estimated,[O],,
+2歳,283.4,241.7,345.0,331.0,262.54999999999995,338.0,1.2873738335555134,estimated,[O],,
+3歳,155.4,150.0,278.8,250.7,152.7,264.75,1.7337917485265226,estimated,[O],,
+4歳,89.4,88.1,180.1,180.8,88.75,180.45,2.033239436619718,estimated,[O],,
+5-9歳,20.0,23.6,46.4,53.3,21.8,49.849999999999994,2.286697247706422,estimated,[O],,
+gradient_spearman,,,,,,,1.0,estimated,[O],0.0,"Spearman correlation between age-group order 0,1,2,3,4,5-9 and rebound ratio; 2019 age baseline absent"

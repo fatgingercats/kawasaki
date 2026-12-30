@@ -1,0 +1,15 @@
+             old_late  infant_max_early  infant_min_late  old_early
+unknown_old                                                        
+0                   9                83               19          5
+1                   8                85               17          5
+               endpoint       RR       lo       hi            p         holm
+      acute_medium_only 1.615511 0.949348 2.749125 8.855495e-02 1.771099e-01
+acute_5plus_medium_plus 0.837170 0.642566 1.090711 1.917609e-01 1.917609e-01
+        acute_5plus_any 0.600147 0.529822 0.679807 3.763146e-16 1.881573e-15
+ Taiwan_table_5plus_any 1.368667 1.082628 1.730281 1.141538e-02 3.424615e-02
+    classified_severity 3.130832 2.294712 4.271606 2.869360e-07 1.147744e-06
+age x small/medium/giant (np.float64(96.52006562752909), np.float64(2.191849580381689e-17), 8)
+age x small/medium_plus (np.float64(72.3001582759234), np.float64(7.416173017852263e-15), 4)
+first unadjusted p>=.05 with 4 reclassified
+verified archived counts for waves 26,27
+Both counterexamples verified

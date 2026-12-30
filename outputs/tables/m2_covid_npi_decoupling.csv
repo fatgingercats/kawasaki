@@ -1,0 +1,40 @@
+series,transmission_class,baseline_mean_2018_2019,value_2020,pct_change_2020_vs_baseline,value_2023,value_2024,evidence_label,notes
+COVID-19,droplet_aerosol,,,,1366545.0,1587761.0,[U],insufficient overlapping years for the preregistered NPI window
+インフルエンザ,droplet_aerosol,1881817.0,561847.0,-70.14337738472976,2306143.0,1908614.0,[O],IDWR national annual sum of weekly reports; NPI window 2020-01 to 2024-12; not a causal estimate
+クラミジア肺炎,droplet_aerosol,119.0,55.0,-53.78151260504202,26.0,57.0,[O],IDWR national annual sum of weekly reports; NPI window 2020-01 to 2024-12; not a causal estimate
+ヘルパンギーナ,faecal_oral_contact,97198.0,25202.0,-74.07148295232412,193970.0,74450.0,[O],IDWR national annual sum of weekly reports; NPI window 2020-01 to 2024-12; not a causal estimate
+マイコプラズマ肺炎,droplet_aerosol,5686.0,3418.0,-39.88744284206824,1059.0,22057.0,[O],IDWR national annual sum of weekly reports; NPI window 2020-01 to 2024-12; not a causal estimate
+伝染性紅斑,droplet_contact,78351.5,18208.0,-76.76113411995942,2238.0,32253.0,[O],IDWR national annual sum of weekly reports; NPI window 2020-01 to 2024-12; not a causal estimate
+咽頭結膜熱,droplet_contact,74427.5,34973.0,-53.010647945987714,177719.0,99297.0,[O],IDWR national annual sum of weekly reports; NPI window 2020-01 to 2024-12; not a causal estimate
+急性出血性結膜炎,contact,449.5,181.0,-59.733036707452726,431.0,732.0,[O],IDWR national annual sum of weekly reports; NPI window 2020-01 to 2024-12; not a causal estimate
+感染性胃腸炎,faecal_oral,825631.5,418276.0,-49.33865774258855,762932.0,656168.0,[O],IDWR national annual sum of weekly reports; NPI window 2020-01 to 2024-12; not a causal estimate
+感染性胃腸炎（ロタウイルス）,faecal_oral,3879.0,251.0,-93.52926011858726,153.0,334.0,[O],IDWR national annual sum of weekly reports; NPI window 2020-01 to 2024-12; not a causal estimate
+手足口病,faecal_oral_contact,260644.0,18319.0,-92.97163947760163,99772.0,660931.0,[O],IDWR national annual sum of weekly reports; NPI window 2020-01 to 2024-12; not a causal estimate
+水痘,droplet_contact,56438.5,31638.0,-43.942521505709756,16401.0,28446.0,[O],IDWR national annual sum of weekly reports; NPI window 2020-01 to 2024-12; not a causal estimate
+流行性耳下腺炎,droplet_contact,19360.0,8016.0,-58.595041322314046,6970.0,6404.0,[O],IDWR national annual sum of weekly reports; NPI window 2020-01 to 2024-12; not a causal estimate
+流行性角結膜炎,contact,26637.5,8991.0,-66.24683247301736,18054.0,20213.0,[O],IDWR national annual sum of weekly reports; NPI window 2020-01 to 2024-12; not a causal estimate
+無菌性髄膜炎,other_or_unknown,776.5,443.0,-42.94913071474566,687.0,755.0,[O],IDWR national annual sum of weekly reports; NPI window 2020-01 to 2024-12; not a causal estimate
+突発性発しん,other_or_unknown,67503.0,65219.0,-3.38355332355599,40685.0,41189.0,[O],IDWR national annual sum of weekly reports; NPI window 2020-01 to 2024-12; not a causal estimate
+細菌性髄膜炎,other_or_unknown,479.5,405.0,-15.53701772679875,401.0,529.0,[O],IDWR national annual sum of weekly reports; NPI window 2020-01 to 2024-12; not a causal estimate
+Ａ群溶血性レンサ球菌咽頭炎,droplet_contact,355402.0,199696.0,-43.811233476457645,265584.0,494959.0,[O],IDWR national annual sum of weekly reports; NPI window 2020-01 to 2024-12; not a causal estimate
+ＲＳウイルス感染症,droplet_contact,129456.0,18025.0,-86.07635026572736,145127.0,122420.0,[O],IDWR national annual sum of weekly reports; NPI window 2020-01 to 2024-12; not a causal estimate
+Kawasaki_disease_national_survey,outcome,17355.5,11173.0,-35.622713260925934,15032.0,14809.0,[O],Jichi nationwide survey annual counts; ascertainment differs from IDWR sentinel reports
+spearman_annual_KD_vs_COVID-19,droplet_aerosol,,,,,2.0,[O],value_2020=spearman rho; pct_change=raw p; value_2023=BH FDR q; value_2024=n years; ecological annual correlation only
+spearman_annual_KD_vs_インフルエンザ,droplet_aerosol,,0.6071428571428572,0.14823116148116158,0.1778773937773939,7.0,[O],value_2020=spearman rho; pct_change=raw p; value_2023=BH FDR q; value_2024=n years; ecological annual correlation only
+spearman_annual_KD_vs_クラミジア肺炎,droplet_aerosol,,0.6071428571428572,0.14823116148116158,0.1778773937773939,7.0,[O],value_2020=spearman rho; pct_change=raw p; value_2023=BH FDR q; value_2024=n years; ecological annual correlation only
+spearman_annual_KD_vs_ヘルパンギーナ,faecal_oral_contact,,0.7857142857142859,0.03623846267982714,0.13045846564737767,7.0,[O],value_2020=spearman rho; pct_change=raw p; value_2023=BH FDR q; value_2024=n years; ecological annual correlation only
+spearman_annual_KD_vs_マイコプラズマ肺炎,droplet_aerosol,,0.6071428571428572,0.14823116148116158,0.1778773937773939,7.0,[O],value_2020=spearman rho; pct_change=raw p; value_2023=BH FDR q; value_2024=n years; ecological annual correlation only
+spearman_annual_KD_vs_伝染性紅斑,droplet_contact,,0.7857142857142859,0.03623846267982714,0.13045846564737767,7.0,[O],value_2020=spearman rho; pct_change=raw p; value_2023=BH FDR q; value_2024=n years; ecological annual correlation only
+spearman_annual_KD_vs_咽頭結膜熱,droplet_contact,,0.642857142857143,0.11939237342741099,0.1778773937773939,7.0,[O],value_2020=spearman rho; pct_change=raw p; value_2023=BH FDR q; value_2024=n years; ecological annual correlation only
+spearman_annual_KD_vs_急性出血性結膜炎,contact,,0.6071428571428572,0.14823116148116158,0.1778773937773939,7.0,[O],value_2020=spearman rho; pct_change=raw p; value_2023=BH FDR q; value_2024=n years; ecological annual correlation only
+spearman_annual_KD_vs_感染性胃腸炎,faecal_oral,,0.8928571428571429,0.006807187408935391,0.040843124453612344,7.0,[O],value_2020=spearman rho; pct_change=raw p; value_2023=BH FDR q; value_2024=n years; ecological annual correlation only
+spearman_annual_KD_vs_感染性胃腸炎（ロタウイルス）,faecal_oral,,0.7142857142857144,0.07134356146753763,0.1778773937773939,7.0,[O],value_2020=spearman rho; pct_change=raw p; value_2023=BH FDR q; value_2024=n years; ecological annual correlation only
+spearman_annual_KD_vs_手足口病,faecal_oral_contact,,0.28571428571428575,0.5345092286010408,0.5659509479305138,7.0,[O],value_2020=spearman rho; pct_change=raw p; value_2023=BH FDR q; value_2024=n years; ecological annual correlation only
+spearman_annual_KD_vs_水痘,droplet_contact,,0.642857142857143,0.11939237342741099,0.1778773937773939,7.0,[O],value_2020=spearman rho; pct_change=raw p; value_2023=BH FDR q; value_2024=n years; ecological annual correlation only
+spearman_annual_KD_vs_流行性耳下腺炎,droplet_contact,,0.6785714285714287,0.0937502539598313,0.1778773937773939,7.0,[O],value_2020=spearman rho; pct_change=raw p; value_2023=BH FDR q; value_2024=n years; ecological annual correlation only
+spearman_annual_KD_vs_流行性角結膜炎,contact,,0.9285714285714288,0.002519472403794688,0.040843124453612344,7.0,[O],value_2020=spearman rho; pct_change=raw p; value_2023=BH FDR q; value_2024=n years; ecological annual correlation only
+spearman_annual_KD_vs_無菌性髄膜炎,other_or_unknown,,0.8928571428571429,0.006807187408935391,0.040843124453612344,7.0,[O],value_2020=spearman rho; pct_change=raw p; value_2023=BH FDR q; value_2024=n years; ecological annual correlation only
+spearman_annual_KD_vs_突発性発しん,other_or_unknown,,0.25,0.5887244480896834,0.5887244480896834,7.0,[O],value_2020=spearman rho; pct_change=raw p; value_2023=BH FDR q; value_2024=n years; ecological annual correlation only
+spearman_annual_KD_vs_細菌性髄膜炎,other_or_unknown,,0.642857142857143,0.11939237342741099,0.1778773937773939,7.0,[O],value_2020=spearman rho; pct_change=raw p; value_2023=BH FDR q; value_2024=n years; ecological annual correlation only
+spearman_annual_KD_vs_Ａ群溶血性レンサ球菌咽頭炎,droplet_contact,,0.7500000000000002,0.05218140045705777,0.1565442013711733,7.0,[O],value_2020=spearman rho; pct_change=raw p; value_2023=BH FDR q; value_2024=n years; ecological annual correlation only
+spearman_annual_KD_vs_ＲＳウイルス感染症,droplet_contact,,0.3571428571428572,0.43161135203832796,0.48556277104311896,7.0,[O],value_2020=spearman rho; pct_change=raw p; value_2023=BH FDR q; value_2024=n years; ecological annual correlation only

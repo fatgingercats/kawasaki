@@ -1,0 +1,22 @@
+B ['MS4A1', 'CD79A', 'CD79B', 'CD19', 'CD22']
+plasma ['MZB1', 'JCHAIN', 'XBP1', 'SDC1', 'TNFRSF17']
+T ['CD3D', 'CD3E', 'CD2', 'CD247']
+myeloid ['LYZ', 'CD14', 'CSF1R', 'AIF1', 'TYROBP']
+neutrophil ['S100A8', 'S100A9', 'FCGR3B', 'CEACAM8', 'CSF3R']
+endothelium ['VWF', 'CDH5', 'PECAM1', 'KDR', 'EMCN']
+muscle ['MYH11', 'ACTA2', 'TAGLN', 'CNN1', 'SMTN']
+matrix ['COL1A1', 'COL3A1', 'COL1A2', 'DCN', 'LUM']
+platelet ['PF4', 'PPBP', 'GP9', 'ITGA2B', 'GP1BA']
+    endpoint     feature    effect         p         q
+33     acute         BLK  0.094342  0.032779  0.758759
+39     acute        CD40  0.049859  0.057454  0.758759
+11     delta     myeloid -0.071822  0.086612  0.758759
+31  recovery      FCGR2A  0.142555  0.099554  0.758759
+42     acute     FAM167A  0.089992  0.126291  0.758759
+0      acute           B  0.038754  0.170223  0.758759
+9      acute     myeloid -0.040864  0.179887  0.758759
+36     acute       CASP3  0.037778  0.208027  0.758759
+14     delta  neutrophil -0.049169  0.211479  0.758759
+43  recovery     FAM167A  0.080167  0.234675  0.758759
+6      acute           T -0.032619  0.251799  0.758759
+29     delta       ITPKC  0.042296  0.259637  0.758759

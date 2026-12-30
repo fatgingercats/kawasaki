@@ -1,0 +1,102 @@
+_grp,donor_id,age_yr,age_bin,disease,sex,comp,n_cells
+13-198|arterial_EC_sub,13-198,11.0,child_3_17y,congenital heart disease,male,arterial_EC_sub,704
+13-198|endocardial cell,13-198,11.0,child_3_17y,congenital heart disease,male,endocardial cell,366
+13-198|endothelial cell,13-198,11.0,child_3_17y,congenital heart disease,male,endothelial cell,4852
+13-198|fibroblast of cardiac tissue,13-198,11.0,child_3_17y,congenital heart disease,male,fibroblast of cardiac tissue,2453
+13-198|macrophage,13-198,11.0,child_3_17y,congenital heart disease,male,macrophage,1554
+13-198|pericyte,13-198,11.0,child_3_17y,congenital heart disease,male,pericyte,3010
+13-198|vascular associated smooth muscle cell,13-198,11.0,child_3_17y,congenital heart disease,male,vascular associated smooth muscle cell,600
+13-235|arterial_EC_sub,13-235,11.0,child_3_17y,congenital heart disease,female,arterial_EC_sub,427
+13-235|endocardial cell,13-235,11.0,child_3_17y,congenital heart disease,female,endocardial cell,71
+13-235|endothelial cell,13-235,11.0,child_3_17y,congenital heart disease,female,endothelial cell,1610
+13-235|fibroblast of cardiac tissue,13-235,11.0,child_3_17y,congenital heart disease,female,fibroblast of cardiac tissue,1872
+13-235|macrophage,13-235,11.0,child_3_17y,congenital heart disease,female,macrophage,633
+13-235|pericyte,13-235,11.0,child_3_17y,congenital heart disease,female,pericyte,1214
+13-235|vascular associated smooth muscle cell,13-235,11.0,child_3_17y,congenital heart disease,female,vascular associated smooth muscle cell,262
+3B62D|arterial_EC_sub,3B62D,3.0,child_3_17y,congenital heart disease,female,arterial_EC_sub,144
+3B62D|endothelial cell,3B62D,3.0,child_3_17y,congenital heart disease,female,endothelial cell,428
+3B62D|fibroblast of cardiac tissue,3B62D,3.0,child_3_17y,congenital heart disease,female,fibroblast of cardiac tissue,670
+3B62D|macrophage,3B62D,3.0,child_3_17y,congenital heart disease,female,macrophage,332
+3B62D|pericyte,3B62D,3.0,child_3_17y,congenital heart disease,female,pericyte,64
+FC3CB|arterial_EC_sub,FC3CB,9.0,child_3_17y,congenital heart disease,female,arterial_EC_sub,153
+FC3CB|endocardial cell,FC3CB,9.0,child_3_17y,congenital heart disease,female,endocardial cell,14
+FC3CB|endothelial cell,FC3CB,9.0,child_3_17y,congenital heart disease,female,endothelial cell,278
+FC3CB|fibroblast of cardiac tissue,FC3CB,9.0,child_3_17y,congenital heart disease,female,fibroblast of cardiac tissue,1082
+FC3CB|macrophage,FC3CB,9.0,child_3_17y,congenital heart disease,female,macrophage,1060
+FC3CB|pericyte,FC3CB,9.0,child_3_17y,congenital heart disease,female,pericyte,40
+P26|arterial_EC_sub,P26,0.25,infant_<1y,tetralogy of fallot,male,arterial_EC_sub,36
+P26|endocardial cell,P26,0.25,infant_<1y,tetralogy of fallot,male,endocardial cell,13
+P26|endothelial cell,P26,0.25,infant_<1y,tetralogy of fallot,male,endothelial cell,70
+P26|fibroblast of cardiac tissue,P26,0.25,infant_<1y,tetralogy of fallot,male,fibroblast of cardiac tissue,432
+P26|macrophage,P26,0.25,infant_<1y,tetralogy of fallot,male,macrophage,37
+P26|pericyte,P26,0.25,infant_<1y,tetralogy of fallot,male,pericyte,170
+P26|vascular associated smooth muscle cell,P26,0.25,infant_<1y,tetralogy of fallot,male,vascular associated smooth muscle cell,20
+P28|arterial_EC_sub,P28,0.6666666666666666,infant_<1y,tetralogy of fallot,female,arterial_EC_sub,226
+P28|endocardial cell,P28,0.6666666666666666,infant_<1y,tetralogy of fallot,female,endocardial cell,35
+P28|endothelial cell,P28,0.6666666666666666,infant_<1y,tetralogy of fallot,female,endothelial cell,421
+P28|fibroblast of cardiac tissue,P28,0.6666666666666666,infant_<1y,tetralogy of fallot,female,fibroblast of cardiac tissue,744
+P28|macrophage,P28,0.6666666666666666,infant_<1y,tetralogy of fallot,female,macrophage,173
+P28|pericyte,P28,0.6666666666666666,infant_<1y,tetralogy of fallot,female,pericyte,366
+P28|vascular associated smooth muscle cell,P28,0.6666666666666666,infant_<1y,tetralogy of fallot,female,vascular associated smooth muscle cell,47
+P33|arterial_EC_sub,P33,0.5833333333333334,infant_<1y,tetralogy of fallot,female,arterial_EC_sub,259
+P33|endocardial cell,P33,0.5833333333333334,infant_<1y,tetralogy of fallot,female,endocardial cell,78
+P33|endothelial cell,P33,0.5833333333333334,infant_<1y,tetralogy of fallot,female,endothelial cell,695
+P33|fibroblast of cardiac tissue,P33,0.5833333333333334,infant_<1y,tetralogy of fallot,female,fibroblast of cardiac tissue,849
+P33|macrophage,P33,0.5833333333333334,infant_<1y,tetralogy of fallot,female,macrophage,144
+P33|pericyte,P33,0.5833333333333334,infant_<1y,tetralogy of fallot,female,pericyte,508
+P33|vascular associated smooth muscle cell,P33,0.5833333333333334,infant_<1y,tetralogy of fallot,female,vascular associated smooth muscle cell,76
+P36|arterial_EC_sub,P36,17.0,child_3_17y,dilated cardiomyopathy,male,arterial_EC_sub,2772
+P36|endocardial cell,P36,17.0,child_3_17y,dilated cardiomyopathy,male,endocardial cell,201
+P36|endothelial cell,P36,17.0,child_3_17y,dilated cardiomyopathy,male,endothelial cell,2615
+P36|fibroblast of cardiac tissue,P36,17.0,child_3_17y,dilated cardiomyopathy,male,fibroblast of cardiac tissue,3126
+P36|macrophage,P36,17.0,child_3_17y,dilated cardiomyopathy,male,macrophage,672
+P36|pericyte,P36,17.0,child_3_17y,dilated cardiomyopathy,male,pericyte,1120
+P36|vascular associated smooth muscle cell,P36,17.0,child_3_17y,dilated cardiomyopathy,male,vascular associated smooth muscle cell,285
+P40|arterial_EC_sub,P40,4.0,child_3_17y,hypoplastic left heart syndrome,male,arterial_EC_sub,1129
+P40|endocardial cell,P40,4.0,child_3_17y,hypoplastic left heart syndrome,male,endocardial cell,96
+P40|endothelial cell,P40,4.0,child_3_17y,hypoplastic left heart syndrome,male,endothelial cell,3968
+P40|fibroblast of cardiac tissue,P40,4.0,child_3_17y,hypoplastic left heart syndrome,male,fibroblast of cardiac tissue,1898
+P40|macrophage,P40,4.0,child_3_17y,hypoplastic left heart syndrome,male,macrophage,398
+P40|pericyte,P40,4.0,child_3_17y,hypoplastic left heart syndrome,male,pericyte,1467
+P40|vascular associated smooth muscle cell,P40,4.0,child_3_17y,hypoplastic left heart syndrome,male,vascular associated smooth muscle cell,340
+P64|arterial_EC_sub,P64,3.0,child_3_17y,hypoplastic left heart syndrome,male,arterial_EC_sub,518
+P64|endocardial cell,P64,3.0,child_3_17y,hypoplastic left heart syndrome,male,endocardial cell,86
+P64|endothelial cell,P64,3.0,child_3_17y,hypoplastic left heart syndrome,male,endothelial cell,2140
+P64|fibroblast of cardiac tissue,P64,3.0,child_3_17y,hypoplastic left heart syndrome,male,fibroblast of cardiac tissue,1617
+P64|macrophage,P64,3.0,child_3_17y,hypoplastic left heart syndrome,male,macrophage,539
+P64|pericyte,P64,3.0,child_3_17y,hypoplastic left heart syndrome,male,pericyte,785
+P64|vascular associated smooth muscle cell,P64,3.0,child_3_17y,hypoplastic left heart syndrome,male,vascular associated smooth muscle cell,87
+P75|arterial_EC_sub,P75,16.0,child_3_17y,dilated cardiomyopathy,male,arterial_EC_sub,1243
+P75|endocardial cell,P75,16.0,child_3_17y,dilated cardiomyopathy,male,endocardial cell,82
+P75|endothelial cell,P75,16.0,child_3_17y,dilated cardiomyopathy,male,endothelial cell,3790
+P75|fibroblast of cardiac tissue,P75,16.0,child_3_17y,dilated cardiomyopathy,male,fibroblast of cardiac tissue,3192
+P75|macrophage,P75,16.0,child_3_17y,dilated cardiomyopathy,male,macrophage,801
+P75|pericyte,P75,16.0,child_3_17y,dilated cardiomyopathy,male,pericyte,1588
+P75|vascular associated smooth muscle cell,P75,16.0,child_3_17y,dilated cardiomyopathy,male,vascular associated smooth muscle cell,341
+P86|arterial_EC_sub,P86,11.0,child_3_17y,hypertrophic cardiomyopathy,female,arterial_EC_sub,1548
+P86|endocardial cell,P86,11.0,child_3_17y,hypertrophic cardiomyopathy,female,endocardial cell,351
+P86|endothelial cell,P86,11.0,child_3_17y,hypertrophic cardiomyopathy,female,endothelial cell,4535
+P86|fibroblast of cardiac tissue,P86,11.0,child_3_17y,hypertrophic cardiomyopathy,female,fibroblast of cardiac tissue,1941
+P86|macrophage,P86,11.0,child_3_17y,hypertrophic cardiomyopathy,female,macrophage,477
+P86|pericyte,P86,11.0,child_3_17y,hypertrophic cardiomyopathy,female,pericyte,1573
+P86|vascular associated smooth muscle cell,P86,11.0,child_3_17y,hypertrophic cardiomyopathy,female,vascular associated smooth muscle cell,274
+P8|arterial_EC_sub,P8,0.16666666666666666,infant_<1y,hypoplastic left heart syndrome,male,arterial_EC_sub,525
+P8|endocardial cell,P8,0.16666666666666666,infant_<1y,hypoplastic left heart syndrome,male,endocardial cell,35
+P8|endothelial cell,P8,0.16666666666666666,infant_<1y,hypoplastic left heart syndrome,male,endothelial cell,587
+P8|fibroblast of cardiac tissue,P8,0.16666666666666666,infant_<1y,hypoplastic left heart syndrome,male,fibroblast of cardiac tissue,1158
+P8|macrophage,P8,0.16666666666666666,infant_<1y,hypoplastic left heart syndrome,male,macrophage,190
+P8|pericyte,P8,0.16666666666666666,infant_<1y,hypoplastic left heart syndrome,male,pericyte,132
+P8|vascular associated smooth muscle cell,P8,0.16666666666666666,infant_<1y,hypoplastic left heart syndrome,male,vascular associated smooth muscle cell,72
+13-198|all_vascular_EC,13-198,11.0,child_3_17y,congenital heart disease,male,all_vascular_EC,5556
+13-235|all_vascular_EC,13-235,11.0,child_3_17y,congenital heart disease,female,all_vascular_EC,2037
+3B62D|all_vascular_EC,3B62D,3.0,child_3_17y,congenital heart disease,female,all_vascular_EC,572
+FC3CB|all_vascular_EC,FC3CB,9.0,child_3_17y,congenital heart disease,female,all_vascular_EC,431
+P26|all_vascular_EC,P26,0.25,infant_<1y,tetralogy of fallot,male,all_vascular_EC,106
+P28|all_vascular_EC,P28,0.6666666666666666,infant_<1y,tetralogy of fallot,female,all_vascular_EC,647
+P33|all_vascular_EC,P33,0.5833333333333334,infant_<1y,tetralogy of fallot,female,all_vascular_EC,954
+P36|all_vascular_EC,P36,17.0,child_3_17y,dilated cardiomyopathy,male,all_vascular_EC,5387
+P40|all_vascular_EC,P40,4.0,child_3_17y,hypoplastic left heart syndrome,male,all_vascular_EC,5097
+P64|all_vascular_EC,P64,3.0,child_3_17y,hypoplastic left heart syndrome,male,all_vascular_EC,2658
+P75|all_vascular_EC,P75,16.0,child_3_17y,dilated cardiomyopathy,male,all_vascular_EC,5033
+P86|all_vascular_EC,P86,11.0,child_3_17y,hypertrophic cardiomyopathy,female,all_vascular_EC,6083
+P8|all_vascular_EC,P8,0.16666666666666666,infant_<1y,hypoplastic left heart syndrome,male,all_vascular_EC,1112

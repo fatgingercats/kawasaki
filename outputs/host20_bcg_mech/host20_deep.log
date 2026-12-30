@@ -1,0 +1,126 @@
+
+=== EMPIRICAL HUMAN BCG-TRAINED IMMUNITY SIGNATURES (GSE262098, n=3 paired human donors) ===
+        contrast  n_up_lfc1.5_3of3  n_dn_lfc1.5_3of3                                                            top10_up                                                              top10_dn
+  BCG_d1_vs_RPMI               315               389               IL1B,IL1A,CSF3,CA12,IL6,CCL20,CXCL5,CXCL1,PTGES,CXCL8       FN1,SIGLEC1,GAL3ST4,TLR7,CADM1,TNFRSF11A,FABP4,TMT1A,GPR34,RGMA
+  BCG_d6_vs_RPMI                71                64 CXCL8,CXCL5,SLC7A11,TNFAIP6,LAMP3,CCR7,SGPP2,CLEC4E,SLC1A2,SERPINA1           TIMP3,FABP4,FN1,ADAMTS15,MMP8,GJB6,COL22A1,MMP7,PADI2,CHIT1
+BCG_d6_vs_LPS_d6               171                80          MKI67,RRM2,IGFN1,G0S2,CHIT1,MYEOV,FAIM2,LAMB3,RMI2,CYP27B1     HS3ST2,TMEM37,FUCA1,DLL1,TLR7,SERPINB2,GPRC5B,SELENOP,LGMN,FBLIM1
+BCG_d1_vs_LPS_d1                94                40    ALDH1A2,GLDN,CD36,CD52,FN1,LINC01010,FBP1,LINC02345,SLCO2B1,CSF1 SERPINB7,ADGRE1,CEMIP,SLAMF1,ETV3L,C2CD4B,IL2RA,PTGS2,C1QTNF1,TNFRSF8
+
+Loading GSE73461, GSE68004, GSE63881...
+
+=== PART A: EMPIRICAL HUMAN BCG-TRAINED IMMUNITY SIGNATURES IN KD vs BACTERIAL & VIRAL FEVERS ===
+
+  [KD_vs_DefBacterial] (GSE73461)
+          signature  n_genes  auroc  beta_raw    p_raw  beta_cellAdj  p_cellAdj  q_cellAdj
+  BCG_d1_vs_RPMI_UP       95  0.470    -0.024 0.589205        -0.038   0.359111   0.510736
+  BCG_d6_vs_RPMI_UP       68  0.372    -0.112 0.069917        -0.052   0.250944   0.400621
+BCG_d6_vs_LPS_d6_UP       91  0.335    -0.174 0.002832        -0.092   0.072432   0.185426
+BCG_d1_vs_LPS_d1_UP       90  0.327    -0.172 0.003440        -0.047   0.256648   0.400621
+
+  [KD_vs_GAS] (GSE68004)
+          signature  n_genes  auroc  beta_raw    p_raw  beta_cellAdj  p_cellAdj  q_cellAdj
+  BCG_d1_vs_RPMI_UP       95  0.598     0.068 0.027623         0.047   0.186083   0.360589
+  BCG_d6_vs_RPMI_UP       68  0.575     0.052 0.312551         0.043   0.381798   0.513362
+BCG_d6_vs_LPS_d6_UP       91  0.357    -0.114 0.117981        -0.049   0.427478   0.537050
+BCG_d1_vs_LPS_d1_UP       90  0.309    -0.132 0.023706        -0.045   0.373734   0.513362
+
+  [KD_vs_DefViral] (GSE73461)
+          signature  n_genes  auroc  beta_raw    p_raw  beta_cellAdj  p_cellAdj  q_cellAdj
+  BCG_d1_vs_RPMI_UP       95  0.695     0.155 0.000023         0.088   0.008655   0.027695
+  BCG_d6_vs_RPMI_UP       68  0.585     0.074 0.153605         0.049   0.197197   0.360589
+BCG_d6_vs_LPS_d6_UP       91  0.434    -0.099 0.037199         0.054   0.108816   0.229644
+BCG_d1_vs_LPS_d1_UP       90  0.380    -0.146 0.000887        -0.006   0.819680   0.846121
+
+  [KD_vs_HAdV] (GSE68004)
+          signature  n_genes  auroc  beta_raw    p_raw  beta_cellAdj  p_cellAdj  q_cellAdj
+  BCG_d1_vs_RPMI_UP       95  0.752     0.149 0.000120        -0.011   0.736036   0.800404
+  BCG_d6_vs_RPMI_UP       68  0.527     0.039 0.558371        -0.106   0.087407   0.215155
+BCG_d6_vs_LPS_d6_UP       91  0.153    -0.320 0.000007        -0.171   0.001961   0.007244
+BCG_d1_vs_LPS_d1_UP       90  0.210    -0.261 0.000020        -0.078   0.119244   0.238487
+
+  [KD_vs_Healthy] (GSE73461)
+          signature  n_genes  auroc  beta_raw        p_raw  beta_cellAdj  p_cellAdj  q_cellAdj
+  BCG_d1_vs_RPMI_UP       95  0.789     0.253 8.400444e-09         0.007   0.871614   0.871614
+  BCG_d6_vs_RPMI_UP       68  0.693     0.213 2.752181e-04        -0.053   0.249252   0.400621
+BCG_d6_vs_LPS_d6_UP       91  0.645     0.129 2.287494e-02         0.204   0.000291   0.002331
+BCG_d1_vs_LPS_d1_UP       90  0.434    -0.066 2.319848e-01         0.054   0.247463   0.400621
+  BCG_d1_vs_RPMI_UP       95  0.876     0.219 1.421185e-17         0.054   0.101820   0.229644
+  BCG_d6_vs_RPMI_UP       68  0.837     0.257 3.978843e-16         0.069   0.091523   0.216943
+BCG_d6_vs_LPS_d6_UP       91  0.670     0.104 4.632359e-04         0.175   0.000250   0.002286
+BCG_d1_vs_LPS_d1_UP       90  0.282    -0.122 1.138790e-04        -0.012   0.763568   0.801121
+
+=== PART A2: EMPIRICAL HUMAN BCG-TRAINED SIGNATURES IN KD CORONARY ARTERY WALL (GSE64486) ===
+            bcg_sig                      coronary_set  sig_n  cor_n  overlap  odds_ratio     p_fisher                                                            overlap_genes
+  BCG_d1_vs_RPMI_UP     GSE64486_Raw_UP(lfc>1,p<0.05)     92   1366       10        2.41 1.354668e-02             BCL2A1,GBP5,IL12B,IL24,IL2RA,NT5E,RHOH,SERPINB9,SH2D2A,TRAF1
+  BCG_d1_vs_RPMI_UP GSE64486_LeukAdj_UP(b>0.8,p<0.05)     92    846        2        0.72 7.671512e-01                                                                GBP5,RHOH
+  BCG_d6_vs_RPMI_UP     GSE64486_Raw_UP(lfc>1,p<0.05)     69   1366       22        9.33 6.632213e-13   ADAMDEC1,BIRC3,CCR2,CD74,CIITA,CLEC4E,CSF2RB,CXCR4,FCN1,IL7R,IRF4,JAK3
+  BCG_d6_vs_RPMI_UP GSE64486_LeukAdj_UP(b>0.8,p<0.05)     69    846        5        2.54 5.610970e-02                                            ADAMDEC1,CCR2,CD74,CIITA,RHOH
+BCG_d6_vs_LPS_d6_UP     GSE64486_Raw_UP(lfc>1,p<0.05)     91   1366        7        1.64 1.520076e-01                             CENPF,GBP2,KIF11,P2RX5,PDCD1LG2,RASGRP1,RMI2
+BCG_d6_vs_LPS_d6_UP GSE64486_LeukAdj_UP(b>0.8,p<0.05)     91    846        1        0.36 9.377184e-01                                                                  RASGRP1
+BCG_d1_vs_LPS_d1_UP     GSE64486_Raw_UP(lfc>1,p<0.05)     90   1366       24        7.25 4.615508e-12 APCDD1L,C1QC,CASS4,CD52,CD84,CLEC12A,CMKLR1,COL22A1,CRABP2,EVL,FCN1,FGL2
+BCG_d1_vs_LPS_d1_UP GSE64486_LeukAdj_UP(b>0.8,p<0.05)     90    846        0        0.00 1.000000e+00                                                                         
+
+=== PART B: UNBIASED GENOME-WIDE SCREEN (20762 shared genes!) ===
+  Common genes tested: 20762
+  RAW KD > ALL 4 (DefBac, DefVir, GAS, HAdV) at max_p<0.05: UP = 51
+  CELL-ADJ KD > ALL 4 (DefBac, DefVir, GAS, HAdV) at max_p<0.05: UP = 12, DN = 9
+
+  === CELL-ADJUSTED KD-SPECIFIC UP (ALL 4 FEVERS p<0.05) ===
+          r_73_Bac  r_73_Vir  r_68_GAS  r_68_HAdV  max_p_adj  cor_lfc   cor_p  age_rho_63881  in_BCG_d6_UP  in_BCG_vs_LPS_UP
+BAMBI       0.2406    0.2669    0.3181     0.3215     0.0066   -1.212  0.1061         -0.000         False             False
+ATP6V0E2    0.3446    0.2405    0.2303     0.2185     0.0251   -0.175  0.7047         -0.386         False             False
+AFAP1L2     0.2122    0.2615    0.2562     0.3580     0.0171    0.139  0.6493         -0.418         False             False
+BEX3        0.2109    0.3576    0.2163     0.4003     0.0282      NaN     NaN         -0.116         False             False
+EPHX2       0.3092    0.2126    0.2085     0.2858     0.0345   -0.232  0.7154         -0.465         False             False
+HIST1H3H    0.4016    0.2232    0.2036     0.2096     0.0392    0.796  0.0929          0.186         False             False
+CETP        0.2035    0.5484    0.2319     0.4172     0.0223    0.216  0.4981          0.082         False             False
+TSC22D1     0.3334    0.1987    0.2779     0.3056     0.0098    0.591  0.1476         -0.031         False              True
+ACRBP       0.3139    0.2345    0.1979     0.4479     0.0451    1.258  0.0176          0.099         False             False
+FAM212A     0.1944    0.2306    0.2021     0.2614     0.0406    0.349  0.5951         -0.255         False             False
+C1orf198    0.2414    0.1860    0.2009     0.3823     0.0419    0.069  0.8717         -0.070         False             False
+FBLN2       0.1994    0.1821    0.2666     0.2797     0.0252   -0.723  0.3428         -0.494         False             False
+
+  === CELL-ADJUSTED KD-SPECIFIC DOWN (ALL 4 FEVERS p<0.05) ===
+        r_73_Bac  r_73_Vir  r_68_GAS  r_68_HAdV  max_p_adj  cor_lfc   cor_p  age_rho_63881  in_BCG_d6_UP  in_BCG_vs_LPS_UP
+NUDT1    -0.3090   -0.2200   -0.3513    -0.4424     0.0042   -0.386  0.2431         -0.198         False             False
+GLMP     -0.2885   -0.2556   -0.2110    -0.3020     0.0324      NaN     NaN          0.055         False             False
+CXCR3    -0.2077   -0.2087   -0.3247    -0.4484     0.0196    1.428  0.0256         -0.183         False             False
+CD163    -0.4756   -0.3423   -0.2111    -0.2070     0.0341    0.904  0.2549          0.059         False             False
+TIMM23   -0.2716   -0.2017   -0.2391    -0.3353     0.0150   -0.310  0.1231         -0.240         False             False
+SELK     -0.3376   -0.2461   -0.2424    -0.1939     0.0474   -1.069  0.0766          0.043         False             False
+IDH2     -0.3236   -0.1854   -0.4050    -0.4063     0.0161   -1.539  0.0234         -0.222         False             False
+RNF26    -0.2961   -0.1674   -0.2041    -0.2161     0.0387   -0.206  0.5449         -0.366         False             False
+TBL2     -0.3644   -0.1557   -0.2668    -0.3284     0.0438   -0.172  0.3597         -0.264         False             False
+
+  === RAW (UNADJUSTED) KD-SPECIFIC UP (TOP 20) ===
+            d_73_Bac  d_73_Vir  d_68_GAS  d_68_HAdV  max_p_raw  cor_lfc   cor_p  age_rho_63881  in_BCG_d6_UP  in_BCG_vs_LPS_UP
+PROK2         0.6143    0.9880    0.8717     0.9652     0.0014    0.172  0.8256          0.369         False             False
+STK38L        0.6716    0.6445    0.6085     0.8414     0.0284    0.708  0.1033          0.257         False             False
+HIST2H2AA3    0.5962    0.5746    0.9214     1.2104     0.0009    0.943  0.0678          0.259         False             False
+HIST1H3H      0.8731    0.7599    0.5679     0.7886     0.0336    0.796  0.0929          0.186         False             False
+TSC22D1       0.7026    0.5675    0.6199     0.8838     0.0059    0.591  0.1476         -0.031         False              True
+ADM           0.5568    1.0605    0.7970     1.1540     0.0032    0.603  0.4976          0.358         False             False
+BCL6          0.5412    1.1865    0.7734     1.2665     0.0028   -0.549  0.2336          0.355         False             False
+BAMBI         0.5386    0.6563    0.8029     0.7535     0.0036   -1.212  0.1061         -0.000         False             False
+TGFA          0.5358    0.9724    0.7377     0.9496     0.0037    0.659  0.2192          0.272         False             False
+CSAD          0.6347    0.8895    0.5249     0.9504     0.0035    0.002  0.9950          0.328         False             False
+HIST1H2BC     0.5850    0.5247    0.7063     0.5173     0.0391    0.532  0.1581          0.358         False             False
+IRF1          0.8909    0.5141    0.6087     0.7080     0.0222    0.298  0.4263          0.318         False             False
+NAMPT         0.4838    1.1483    0.8368     1.1464     0.0099   -0.364  0.6039          0.335          True             False
+HIST2H2AC     0.4720    0.5894    0.9426     1.1631     0.0094   -0.318  0.5746          0.254         False             False
+OSM           0.4715    0.8482    0.8560     0.7503     0.0093    1.593  0.0751          0.149         False             False
+STX11         0.4688    0.5436    0.7142     1.0065     0.0117   -0.119  0.7529          0.160         False             False
+TIFA          0.4678    0.6481    0.5973     0.5518     0.0071    0.529  0.2491          0.009         False             False
+HIST1H2BE     0.5297    0.4588    0.7527     0.4772     0.0430    0.869  0.0396          0.257         False             False
+RNF149        0.4559    0.9148    0.6751     1.3093     0.0189    1.222  0.0218          0.416         False             False
+SLC22A4       0.4558    0.8843    0.6520     0.9949     0.0160   -0.833  0.1010          0.272         False             False
+
+=== PART C: FISHER OVERLAP (EMPIRICAL BCG SIGNATURES vs UNBIASED KD-SPECIFIC GENES) ===
+  KD_RAW_UP_ALL4     (n=  51) ∩ BCG_d1_vs_RPMI_UP    (n= 95) -> k= 2, OR= 9.05, p=0.02284 | ['NAMPT', 'OSM']
+  KD_RAW_UP_ALL4     (n=  51) ∩ BCG_d6_vs_RPMI_UP    (n= 68) -> k= 3, OR=19.85, p=0.0006253 | ['MXD1', 'NAMPT', 'PSTPIP2']
+  KD_RAW_UP_ALL4     (n=  51) ∩ BCG_d6_vs_LPS_d6_UP  (n= 91) -> k= 1, OR= 4.58, p=0.2009 | ['TSC22D1']
+  KD_RAW_UP_ALL4     (n=  51) ∩ BCG_d1_vs_LPS_d1_UP  (n= 90) -> k= 0, OR= 0.00, p=1 | []
+  KD_CELLADJ_UP_ALL4 (n=  12) ∩ BCG_d1_vs_RPMI_UP    (n= 95) -> k= 0, OR= 0.00, p=1 | []
+  KD_CELLADJ_UP_ALL4 (n=  12) ∩ BCG_d6_vs_RPMI_UP    (n= 68) -> k= 0, OR= 0.00, p=1 | []
+  KD_CELLADJ_UP_ALL4 (n=  12) ∩ BCG_d6_vs_LPS_d6_UP  (n= 91) -> k= 1, OR=20.87, p=0.05136 | ['TSC22D1']
+  KD_CELLADJ_UP_ALL4 (n=  12) ∩ BCG_d1_vs_LPS_d1_UP  (n= 90) -> k= 0, OR= 0.00, p=1 | []

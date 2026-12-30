@@ -1,0 +1,70 @@
+5 5 11 69 RR 3.6363636363636362 (np.float64(1.5890316212932856), np.float64(8.32150872183757)) SignificanceResult(statistic=np.float64(6.2727272727272725), pvalue=np.float64(0.01404640392630478))
+15 46 5 105 RR 5.40983606557377 (np.float64(2.066123779667955), np.float64(14.164846532614837)) SignificanceResult(statistic=np.float64(6.8478260869565215), pvalue=np.float64(0.00024223167385205475))
+12 49 24 86 RR 0.9016393442622951 (np.float64(0.48586090712426244), np.float64(1.6732227170395144)) SignificanceResult(statistic=np.float64(0.8775510204081632), pvalue=np.float64(0.8456509967409103))
+15 12 5 24 RR 3.2222222222222223 (np.float64(1.3556061719811703), np.float64(7.659094701677805)) SignificanceResult(statistic=np.float64(6.0), pvalue=np.float64(0.00478909685166219))
+McNemar 0.210113525390625
+concordance sensitivity
+0 0.01404640392630478
+1 0.07298318502672063
+2 0.37472732214230725
+3 1.0
+4 0.6838508932180204
+5 0.19856463577622915
+cross aneurysm  Aneurysm  Dilated  Normal
+r                                  
+0                5       24      81
+1               15       12      34
+overlap 47
+     subset           outcome   n  cases     OR    lo      hi     p
+        all             aneur 135     20  6.809 2.166  21.409 0.001
+        all          dilation 151     36  1.011 0.405   2.523 0.981
+        all aneur_vs_dilation  56     20  5.804 1.563  21.543 0.009
+        all     aneur_vs_rest 171     20  6.433 2.147  19.273 0.001
+exclude_old             aneur 101     15  9.680 2.511  37.313 0.001
+exclude_old          dilation 109     23  1.493 0.499   4.468 0.474
+exclude_old aneur_vs_dilation  38     15  6.657 1.274  34.793 0.025
+exclude_old     aneur_vs_rest 124     15  8.720 2.372  32.056 0.001
+      >=12m             aneur 114     12  3.446 0.919  12.922 0.067
+      >=12m          dilation 128     26  0.740 0.242   2.263 0.598
+      >=12m aneur_vs_dilation  38     12  6.909 1.085  43.981 0.041
+      >=12m     aneur_vs_rest 140     12  3.981 1.080  14.669 0.038
+     day4_8             aneur  89     12  7.411 1.957  28.055 0.003
+     day4_8          dilation 104     27  0.813 0.247   2.680 0.734
+     day4_8 aneur_vs_dilation  39     12 40.679 2.746 602.541 0.007
+     day4_8     aneur_vs_rest 116     12  8.131 2.255  29.310 0.001
+ module                          genes  phase   n term     beta      se       p       q
+      B    MS4A1,CD79A,CD79B,CD19,CD22  acute 171    r -0.30775 0.10884 0.00469 0.18513
+ plasma MZB1,JCHAIN,XBP1,SDC1,TNFRSF17 change 170    r -0.46714 0.17278 0.00686 0.18513
+      T            CD3D,CD3E,CD2,CD247  acute 171    r -0.31931 0.14800 0.03097 0.45824
+      T            CD3D,CD3E,CD2,CD247 change 170    r -0.28166 0.13955 0.04356 0.45824
+myeloid     LYZ,CD14,CSF1R,AIF1,TYROBP  acute 171    r  0.21679 0.11103 0.05086 0.45824
+ plasma MZB1,JCHAIN,XBP1,SDC1,TNFRSF17  acute 171    r -0.27809 0.14245 0.05092 0.45824
+cross aneurysm  Aneurysm  Dilated  Normal
+r                                  
+0                5       24      81
+1               11        6      19
+overlap 39
+     subset           outcome   n  cases     OR    lo      hi     p
+        all             aneur 116     16  9.409 2.763  32.048 0.000
+        all          dilation 130     30  1.089 0.388   3.056 0.871
+        all aneur_vs_dilation  46     16 10.331 2.082  51.255 0.004
+        all     aneur_vs_rest 146     16  9.260 2.894  29.632 0.000
+exclude_old             aneur  90     13 11.794 2.877  48.350 0.001
+exclude_old          dilation  94     17  1.289 0.366   4.540 0.693
+exclude_old aneur_vs_dilation  30     13  9.156 1.499  55.935 0.016
+exclude_old     aneur_vs_rest 107     13 11.470 2.983  44.101 0.000
+      >=12m             aneur  97      9  5.257 1.330  20.779 0.018
+      >=12m          dilation 108     20  0.808 0.226   2.881 0.742
+      >=12m aneur_vs_dilation  29      9 10.266 1.203  87.634 0.033
+      >=12m     aneur_vs_rest 117      9  6.033 1.535  23.713 0.010
+     day4_8             aneur  89     12  7.411 1.957  28.055 0.003
+     day4_8          dilation 104     27  0.813 0.247   2.680 0.734
+     day4_8 aneur_vs_dilation  39     12 40.679 2.746 602.541 0.007
+     day4_8     aneur_vs_rest 116     12  8.131 2.255  29.310 0.001
+ module                          genes  phase   n term     beta      se       p       q
+      B    MS4A1,CD79A,CD79B,CD19,CD22  acute 146    r -0.36184 0.12206 0.00303 0.16370
+myeloid     LYZ,CD14,CSF1R,AIF1,TYROBP  acute 146    r  0.30681 0.11874 0.00977 0.26386
+      T            CD3D,CD3E,CD2,CD247  acute 146    r -0.41121 0.17363 0.01787 0.32167
+ plasma MZB1,JCHAIN,XBP1,SDC1,TNFRSF17 change 145    r -0.44275 0.21627 0.04064 0.51201
+      B    MS4A1,CD79A,CD79B,CD19,CD22 change 145    r -0.29647 0.14985 0.04787 0.51201
+      T            CD3D,CD3E,CD2,CD247 change 145    r -0.31491 0.16538 0.05689 0.51201

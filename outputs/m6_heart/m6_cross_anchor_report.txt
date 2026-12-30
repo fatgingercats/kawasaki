@@ -1,0 +1,309 @@
+/Volumes/NVME/kawasaki/.venv/lib/python3.12/site-packages/scipy/stats/_axis_nan_policy.py:644: RuntimeWarning: Precision loss occurred in moment calculation due to catastrophic cancellation. This occurs when the data are nearly identical. Results may be unreliable.
+  res = hypotest_fun_out(*samples, axis=axis, **kwds)
+================ 1. CROSS-ATLAS REPLICATION (HILL2022 <1y vs NORMAL HEARTS) ================
+  VSMC_minus_Endo_interaction     : N=12532, Spearman r=+0.063 (p=1.96e-12) | p<0.01 concordant UP= 24, DN=  9, OPP= 42 | Fisher(p<.05) UP p=1.86e-05, DN p=9.24e-03
+  ArtEC_minus_Endo_interaction    : N=12532, Spearman r=+0.023 (p=9.15e-03) | p<0.01 concordant UP= 11, DN=  2, OPP= 13 | Fisher(p<.05) UP p=8.88e-03, DN p=4.75e-01
+  VascEC_minus_Endo_interaction   : N=12532, Spearman r=+0.017 (p=5.03e-02) | p<0.01 concordant UP= 15, DN=  1, OPP= 16 | Fisher(p<.05) UP p=2.65e-03, DN p=2.79e-01
+  VSMC_age                        : N=11107, Spearman r=-0.046 (p=1.10e-06) | p<0.01 concordant UP= 39, DN= 27, OPP= 77 | Fisher(p<.05) UP p=9.99e-01, DN p=7.58e-02
+  ArtEC_age                       : N=11339, Spearman r=-0.076 (p=5.68e-16) | p<0.01 concordant UP= 27, DN=  2, OPP=122 | Fisher(p<.05) UP p=1.00e+00, DN p=3.05e-01
+  VSMC_hill_vs_sim2021            : N=11805, Spearman r=+0.010 (p=2.63e-01) | p<0.01 concordant UP= 19, DN=  2, OPP= 18 | Fisher(p<.05) UP p=3.53e-02, DN p=9.34e-01
+  EC_hill_vs_sim2021              : N=12926, Spearman r=+0.024 (p=6.84e-03) | p<0.01 concordant UP=117, DN=  2, OPP=140 | Fisher(p<.05) UP p=6.43e-01, DN p=6.97e-06
+
+  Top 20 REPLICATED (p<0.01 both, same dir) in VSMC_minus_Endo_interaction (total=33):
+    gene  hill_lfc   hill_p   hill_q  norm_lfc       norm_p   norm_q
+   PROCR    -3.830 0.000005 0.025120    -4.248 2.212569e-07 0.000393
+     ELN     3.444 0.000046 0.049503     3.010 3.219239e-05 0.003495
+   ITGA8    -2.010 0.003356 0.289190    -4.314 9.578438e-07 0.000738
+  ANKUB1     0.968 0.000546 0.141763     2.098 1.067870e-05 0.001898
+    SKIL     1.295 0.000010 0.025120     0.853 2.704634e-03 0.036706
+   ARL4D    -3.438 0.000475 0.131269    -2.244 8.075226e-05 0.005524
+   SKAP2     2.735 0.003159 0.289190     3.134 1.539862e-05 0.002330
+  PLAAT3    -3.598 0.001405 0.200047    -2.285 7.840700e-05 0.005495
+   TTYH1     3.770 0.000366 0.119614     3.075 6.321486e-04 0.016557
+   PTPRT     4.856 0.001091 0.180191     2.110 2.590166e-04 0.009940
+    DPYD     2.303 0.001335 0.200047     2.432 2.892455e-04 0.010467
+    NT5E    -2.700 0.004177 0.316147    -2.395 1.267010e-04 0.006983
+KCNQ1OT1     2.707 0.000094 0.059216     1.865 5.858142e-03 0.055175
+  IFITM2    -2.791 0.000985 0.176608    -1.653 6.100878e-04 0.016244
+  DIPK2A     1.568 0.009795 0.443209     2.315 7.697711e-05 0.005474
+HLA-DPA1     2.336 0.002818 0.268775     3.258 7.789049e-04 0.018758
+    ABL1     0.780 0.000584 0.144169     1.718 5.415315e-03 0.053284
+   GPM6A     2.811 0.001774 0.226476     4.667 1.848898e-03 0.029612
+   MLLT1     1.713 0.002220 0.242563     0.800 2.663942e-03 0.036434
+  CYFIP2    -2.368 0.001365 0.200047    -2.605 4.841452e-03 0.049771
+
+  Top 20 REPLICATED (p<0.01 both, same dir) in ArtEC_minus_Endo_interaction (total=13):
+   gene  hill_lfc   hill_p   hill_q  norm_lfc   norm_p   norm_q
+   NOX4     4.054 0.000528 0.248764     2.791 0.000957 0.051582
+    CFH     1.679 0.005235 0.498189     3.676 0.000233 0.025510
+   GPC1    -3.108 0.000272 0.178518    -2.883 0.007339 0.129374
+   UACA     0.867 0.005329 0.498189     1.575 0.000385 0.032782
+ MYCBP2     0.747 0.004373 0.498189     1.929 0.000803 0.046258
+FILIP1L     0.817 0.009289 0.549820     1.359 0.000543 0.038073
+ EFEMP1     2.627 0.001354 0.353946     3.388 0.007559 0.131320
+ DIAPH2     1.133 0.004875 0.498189     2.790 0.002819 0.085706
+    OMD     2.064 0.005224 0.498189     4.266 0.002871 0.086134
+ ENDOD1    -1.390 0.007857 0.544643    -1.769 0.002466 0.080192
+IGF2BP2     1.378 0.006992 0.527293     3.103 0.003004 0.088076
+ EGFLAM     3.332 0.004038 0.498189     3.599 0.007662 0.131765
+  ALPK1     0.607 0.008337 0.547229     2.788 0.003932 0.099451
+
+  Top 20 REPLICATED (p<0.01 both, same dir) in VSMC_age (total=66):
+     gene  hill_lfc   hill_p   hill_q  norm_lfc       norm_p   norm_q
+   HNRNPC     1.255 0.000416 0.033454     1.292 1.561135e-06 0.000205
+       F8    -2.082 0.002559 0.082024    -2.676 8.809928e-07 0.000152
+  PPP2R2B    -3.045 0.005384 0.107244    -3.824 9.356827e-07 0.000158
+     JPT1     2.267 0.000894 0.049756     2.530 6.273014e-06 0.000463
+     PALM     1.409 0.004023 0.096428     2.433 2.298174e-06 0.000241
+     ANK1    -4.706 0.000056 0.016547    -2.950 1.740579e-04 0.003679
+    TTYH1     2.205 0.002394 0.079331     3.699 4.487667e-06 0.000378
+   DIPK2A     1.938 0.000570 0.038509     3.556 2.834032e-05 0.001239
+TNFAIP8L3    -3.781 0.000095 0.019219    -3.439 2.537687e-04 0.004659
+    WFDC3    -2.542 0.000642 0.041161    -2.391 7.421854e-05 0.002191
+      AK5    -1.868 0.003088 0.088546    -2.415 1.849810e-05 0.000960
+LINC01611    -2.383 0.001223 0.058427    -2.444 1.545157e-04 0.003446
+   COL9A1     2.955 0.002344 0.078902     2.582 9.900573e-05 0.002655
+    PSMB9    -1.658 0.000714 0.043549    -3.235 3.562258e-04 0.005903
+    AP3S1     1.762 0.001897 0.072291     1.103 2.059470e-04 0.004109
+     COIL     1.926 0.006783 0.120921     1.210 6.381252e-05 0.001968
+     RIC3    -4.292 0.008319 0.134680    -3.619 6.736819e-05 0.002042
+     ASPA    -1.758 0.006494 0.118262    -2.431 8.886139e-05 0.002486
+     SKIL     1.703 0.000167 0.025496     1.213 4.706107e-03 0.028352
+   PLAAT3    -2.738 0.009999 0.148619    -3.475 1.013404e-04 0.002682
+
+  Top 20 REPLICATED (p<0.01 both, same dir) in ArtEC_age (total=29):
+     gene  hill_lfc   hill_p   hill_q  norm_lfc   norm_p   norm_q
+   S100A1    -2.462 0.000129 0.038109    -4.154 0.000003 0.000457
+LINC00863     0.871 0.003593 0.096556     2.962 0.000001 0.000331
+    WASF2     1.000 0.000085 0.035695     0.914 0.000053 0.002743
+     DPYD    -1.956 0.000213 0.038774    -4.660 0.000046 0.002561
+     MEG3     4.471 0.000053 0.035116     6.680 0.000250 0.007768
+      WLS     1.676 0.002107 0.076530     1.528 0.000011 0.001146
+    TGFB1     0.645 0.006323 0.124371     1.615 0.000005 0.000751
+    ITGA5     1.338 0.002198 0.076859     1.390 0.000018 0.001515
+    PARVA     0.883 0.002677 0.083340     0.794 0.000017 0.001479
+  IGF2BP2     2.720 0.000147 0.038109     3.792 0.001926 0.024895
+   PABPC1     0.854 0.002426 0.080457     0.813 0.000189 0.006483
+   COL5A1     1.321 0.004088 0.102569     4.375 0.000122 0.004972
+     TIE1     1.259 0.000063 0.035116     0.749 0.009131 0.060293
+   GALNT7     0.962 0.003517 0.095341     1.724 0.000227 0.007276
+    DHRS3     2.049 0.000349 0.043554     1.285 0.002753 0.030460
+     NINL     1.923 0.004008 0.101917     3.714 0.000262 0.008015
+   COL3A1     2.094 0.008781 0.142300     4.092 0.000127 0.005076
+   MYCBP2     0.860 0.001989 0.075265     0.995 0.000743 0.014968
+     FBN1     1.418 0.005441 0.116474     2.813 0.000301 0.008813
+    PRDX4     0.946 0.000329 0.043554     1.250 0.005117 0.042971
+
+================ 2. GSE64486 ACTUAL KD CORONARY ARTERY WALL DE & CROSS-ANCHORING ================
+GSE64486 sample titles & batches:
+     col           title  is_kd prefix  leuk_score  vsmc_score
+ X8502X3 KD1 - untreated      1  X8502       0.526      -0.426
+X10229X2 KD2 - untreated      1  X1022       0.719      -0.362
+X10229X1 KD3 - untreated      1  X1022      -0.410       1.178
+ X9374X3 KD4 - untreated      1  X9374       0.352       0.121
+ X8898X1   KD5 - treated      1  X8898       0.680      -0.898
+ X8898X2   KD6 - treated      1  X8898       1.166       0.485
+ X8502X4   KD7 - treated      1  X8502       0.366      -0.710
+X10229X3   KD8 - treated      1  X1022       0.523      -0.273
+ X8898X8              C1      0  X8898       0.422      -0.495
+ X8898X5              C2      0  X8898      -0.798       0.781
+ X8502X2              C3      0  X8502      -0.870      -0.260
+ X8502X1              C4      0  X8502      -0.748      -0.020
+ X8898X3              C5      0  X8898      -0.490       1.256
+ X8898X4              C6      0  X8898      -0.355      -0.902
+ X8898X7              C7      0  X8898      -1.083       0.524
+  Leukocyte score KD vs Ctrl: MWU p=0.00373
+  VSMC score      KD vs Ctrl: MWU p=0.5358
+  GSE64486 DE summary: total=28202, q<0.05=173, p<0.01=1433, leuk-adj p<0.05=2274
+
+  [Genome-wide Spearman & Fisher cross-anchor: M6 Developmental Heart vs GSE64486 KD Coronary Wall]
+           dataset                                                    test  n_genes  r_kd_raw     p_kd_raw  r_kd_leukAdj  p_kd_leukAdj  r_kd_batchAdj  p_kd_batchAdj  OR_M6up_KDup  p_M6up_KDup  OR_M6up_KDdn  p_M6up_KDdn
+fetal_adult_normal                        baseline_paired__VSMC_minus_Endo    12309   -0.1495 2.049508e-62        0.0232  1.010214e-02        -0.1669   1.409174e-77          0.68     0.001936          1.24 1.856335e-02
+fetal_adult_normal                       baseline_paired__ArtEC_minus_Endo    12309   -0.0229 1.111873e-02       -0.1142  5.522970e-37         0.0025   7.807549e-01          1.25     0.049470          1.09 3.886941e-01
+fetal_adult_normal               interaction_dev_vs_adult__VSMC_minus_Endo    12309    0.1419 2.138824e-56        0.0772  1.004899e-17         0.1171   7.969226e-39          1.49     0.000043          0.67 7.992428e-05
+fetal_adult_normal              interaction_dev_vs_adult__ArtEC_minus_Endo    12309    0.0821 7.523561e-20        0.0455  4.500841e-07         0.0713   2.409622e-15          1.22     0.212236          0.79 1.367265e-01
+fetal_adult_normal                                      dev_vs_adult__VSMC    12207    0.0595 4.620850e-11       -0.0574  2.254109e-10         0.0699   1.050251e-14          1.40     0.000391          0.71 1.569959e-04
+fetal_adult_normal                               dev_vs_adult__arterial_EC    11932    0.0033 7.163758e-01       -0.0836  5.923740e-20         0.0283   2.026459e-03          1.07     0.632403          0.90 4.176855e-01
+fetal_adult_normal                            dev_vs_adult__endocardial_EC    12479   -0.0626 2.561181e-12       -0.1066  7.029437e-33        -0.0317   3.937533e-04          1.02     0.847093          0.88 2.551694e-01
+          hill2022            interaction_infant_vs_child__VSMC_minus_Endo    12231    0.0580 1.417714e-10        0.0090  3.175003e-01         0.0457   4.263121e-07          1.90     0.023285          0.73 4.408578e-01
+          hill2022           interaction_infant_vs_child__ArtEC_minus_Endo    12231    0.1030 3.406659e-30        0.0410  5.678698e-06         0.0878   2.231076e-22          1.56     0.076943          0.75 3.630348e-01
+          hill2022 infant_vs_child__vascular associated smooth muscle cell    10534    0.0689 1.469360e-12        0.0158  1.049909e-01         0.0578   2.847512e-09          1.02     0.852348          0.53 4.395860e-04
+          hill2022                        infant_vs_child__arterial_EC_sub    11040    0.0866 8.003874e-20        0.0436  4.655516e-06         0.0778   2.600234e-16          1.29     0.047870          0.77 3.716541e-02
+    sim2021_normal                  fetal_vs_postnatal__smooth muscle cell    12195    0.0518 1.065955e-08        0.0844  9.795523e-21         0.0213   1.884442e-02          2.10     0.000006          0.51 9.709711e-04
+    sim2021_normal                    fetal_vs_postnatal__endothelial cell    13085   -0.0119 1.741683e-01        0.0639  2.467660e-13        -0.0397   5.473503e-06          1.38     0.000294          0.62 1.253990e-07
+  valve_oft_normal                          dev_vs_adult__endothelial cell    12996   -0.0210 1.666814e-02        0.1397  1.141900e-57        -0.0650   1.155424e-13          0.89     0.328234          0.76 1.359288e-02
+
+  [Enrichment of REPLICATED (Hill+Normal p<0.01) M6 genes in GSE64486 KD Coronary Wall:]
+    VSMC_minus_Endo_interaction  REP_YOUNG_UP  (n= 22): KD_UP n= 6 OR=4.18 (p=7.39e-03) | KD_DN n= 2 OR=0.71 (p=1.00e+00) | LeukAdj UP p=5.27e-01 DN p=1.00e+00
+      Overlap genes (kd_p<0.05): SKIL(kdLFC=+0.78,p=0.0303,lkB=+0.75), ANKUB1(kdLFC=+0.76,p=0.0154,lkB=+0.21), ABL1(kdLFC=-1.12,p=0.00425,lkB=-1.54), RAD51B(kdLFC=+1.32,p=0.00677,lkB=+1.08), MLLT1(kdLFC=-0.87,p=0.00654,lkB=-0.83), HLA-DPA1(kdLFC=+4.07,p=0.000138,lkB=+3.26), SKAP2(kdLFC=+1.71,p=0.0109,lkB=-0.26), TNS3(kdLFC=+0.98,p=0.0141,lkB=+0.75)
+    VSMC_minus_Endo_interaction  REP_YOUNG_DN  (n=  8): KD_UP n= 1 OR=1.59 (p=4.99e-01) | KD_DN n= 0 OR=0.00 (p=6.07e-01) | LeukAdj UP p=1.00e+00 DN p=1.00e+00
+      Overlap genes (kd_p<0.05): NT5E(kdLFC=+1.49,p=0.011,lkB=+0.75)
+    ArtEC_minus_Endo_interaction REP_YOUNG_UP  (n= 11): KD_UP n= 3 OR=4.17 (p=5.62e-02) | KD_DN n= 1 OR=0.71 (p=1.00e+00) | LeukAdj UP p=4.99e-03 DN p=1.00e+00
+      Overlap genes (kd_p<0.05): NOX4(kdLFC=+1.74,p=0.000913,lkB=+2.53), OMD(kdLFC=+1.06,p=0.0478,lkB=+1.74), UACA(kdLFC=+0.97,p=0.00401,lkB=+1.41), IGF2BP2(kdLFC=-1.11,p=0.025,lkB=-1.28)
+    VSMC_age                     REP_YOUNG_UP  (n= 35): KD_UP n= 6 OR=2.69 (p=3.63e-02) | KD_DN n= 4 OR=0.88 (p=1.00e+00) | LeukAdj UP p=6.29e-01 DN p=5.14e-01
+      Overlap genes (kd_p<0.05): SKIL(kdLFC=+0.78,p=0.0303,lkB=+0.75), SF3B1(kdLFC=+0.44,p=0.0345,lkB=+0.21), ATP2B1(kdLFC=+0.73,p=0.0265,lkB=-0.28), EXOSC7(kdLFC=-0.39,p=0.0367,lkB=-0.40), PKDCC(kdLFC=-1.24,p=0.000796,lkB=-1.31), AP3S1(kdLFC=+0.59,p=0.0366,lkB=+0.07), PALM(kdLFC=-0.89,p=0.0312,lkB=-0.97), EZH2(kdLFC=+0.84,p=0.0123,lkB=-0.01), XPO1(kdLFC=+0.58,p=0.00422,lkB=+0.40), CSNK1E(kdLFC=-0.86,p=0.0351,lkB=-0.97)
+    VSMC_age                     REP_YOUNG_DN  (n= 22): KD_UP n= 3 OR=2.05 (p=2.07e-01) | KD_DN n= 1 OR=0.32 (p=3.49e-01) | LeukAdj UP p=3.16e-02 DN p=3.98e-01
+      Overlap genes (kd_p<0.05): PSMB9(kdLFC=+1.03,p=0.00168,lkB=+0.78), PIK3IP1(kdLFC=+1.85,p=0.0177,lkB=+0.55), PHLDA3(kdLFC=-0.71,p=0.0128,lkB=-0.68), MX1(kdLFC=+2.08,p=0.00648,lkB=+2.88)
+    ArtEC_age                    REP_YOUNG_UP  (n= 26): KD_UP n= 4 OR=2.06 (p=1.56e-01) | KD_DN n= 2 OR=0.58 (p=7.64e-01) | LeukAdj UP p=1.00e+00 DN p=1.00e+00
+      Overlap genes (kd_p<0.05): IGF2BP2(kdLFC=-1.11,p=0.025,lkB=-1.28), WLS(kdLFC=-0.62,p=0.0485,lkB=-0.11), CLHC1(kdLFC=+0.80,p=0.0472,lkB=+1.09), N4BP2(kdLFC=+0.76,p=0.00646,lkB=+0.47), GALNT7(kdLFC=+0.75,p=0.00768,lkB=+0.46), TGFB1(kdLFC=+0.86,p=0.0124,lkB=-0.10)
+
+================ 3. CROSS-ANCHOR WITH GSE63881 BLOOD AGE x CAL INTERACTION ================
+  fetal_adult_normal   interaction_dev_vs_adult__VSMC_minus_Endo     vs GSE63881 Age*CAL: N=12217, Spearman r=-0.0454 (p=5.31e-07)
+  fetal_adult_normal   interaction_dev_vs_adult__ArtEC_minus_Endo    vs GSE63881 Age*CAL: N=12217, Spearman r=-0.0650 (p=6.48e-13)
+  fetal_adult_normal   dev_vs_adult__VSMC                            vs GSE63881 Age*CAL: N=12110, Spearman r=+0.1031 (p=5.85e-30)
+  hill2022             interaction_infant_vs_child__VSMC_minus_Endo  vs GSE63881 Age*CAL: N=11997, Spearman r=-0.0320 (p=0.000451)
+  hill2022             interaction_infant_vs_child__ArtEC_minus_Endo vs GSE63881 Age*CAL: N=11997, Spearman r=-0.0296 (p=0.00116)
+
+================ 4. REACTOME PATHWAY ENRICHMENT ON REPLICATED M6 VSMC_minus_Endo & ArtEC_minus_Endo ================
+
+  Reactome VSMC_minus_Endo_interaction YOUNG_UP (gene_set=103, q<0.05=17):
+                                                           pathway  overlap  size        p        q                                                genes
+                              R-HSA-5173105 O-linked glycosylation        6    75 0.000034 0.001050      ADAMTS18,ADAMTS8,ADAMTSL4,B3GNT5,GALNTL6,THSD7A
+                        R-HSA-5083635 Defective B3GALTL causes PpS        4    31 0.000114 0.001340                     ADAMTS18,ADAMTS8,ADAMTSL4,THSD7A
+   R-HSA-5173214 O-glycosylation of TSR domain-containing proteins        4    32 0.000130 0.001340                     ADAMTS18,ADAMTS8,ADAMTSL4,THSD7A
+R-HSA-3906995 Diseases associated with O-glycosylation of proteins        4    43 0.000415 0.002801                     ADAMTS18,ADAMTS8,ADAMTSL4,THSD7A
+                   R-HSA-1474244 Extracellular matrix organization        8   220 0.000452 0.002801 ADAMTS18,ADAMTS8,COL5A3,COL9A1,DTNB,EFEMP1,ELN,FBLN5
+             R-HSA-1474228 Degradation of the extracellular matrix        5    85 0.000663 0.003425                   ADAMTS18,ADAMTS8,COL5A3,COL9A1,ELN
+            R-HSA-2129379 Molecules associated with elastic fibres        3    29 0.001687 0.007470                                     EFEMP1,ELN,FBLN5
+                             R-HSA-1566948 Elastic fibre formation        3    34 0.002681 0.010391                                     EFEMP1,ELN,FBLN5
+                             R-HSA-112043 PLC beta mediated events        3    42 0.004906 0.016898                                     GNAQ,PLCB1,PLCB3
+                            R-HSA-112040 G-protein mediated events        3    46 0.006335 0.018560                                     GNAQ,PLCB1,PLCB3
+
+  Reactome VSMC_minus_Endo_interaction YOUNG_DN (gene_set=53, q<0.05=8):
+                                                   pathway  overlap  size        p        q                    genes
+                        R-HSA-4420097 VEGFA-VEGFR2 Pathway        4    83 0.000409 0.004064 CYFIP2,HSPB1,ITPR1,PRKCB
+                            R-HSA-194138 Signaling by VEGF        4    91 0.000581 0.004064 CYFIP2,HSPB1,ITPR1,PRKCB
+                           R-HSA-397014 Muscle contraction        4   130 0.002185 0.010199    CASQ2,ITPR1,MYL6,TPM2
+              R-HSA-9006931 Signaling by Nuclear Receptors        4   190 0.008404 0.029414  HSPB1,PDHA1,PDHB,ZNF217
+                        R-HSA-9658195 Leishmania infection        3   118 0.013545 0.030265        CYFIP2,ITPR1,NT5E
+                R-HSA-9824443 Parasitic Infection Pathways        3   118 0.013545 0.030265        CYFIP2,ITPR1,NT5E
+      R-HSA-3858494 Beta-catenin independent WNT signaling        3   123 0.015133 0.030265         FZD6,ITPR1,PRKCB
+        R-HSA-112315 Transmission across Chemical Synapses        3   156 0.028168 0.049294          MAOA,NRGN,PRKCB
+                      R-HSA-5668914 Diseases of metabolism        3   186 0.043876 0.063071          MAOA,MTR,SBSPON
+R-HSA-76002 Platelet activation, signaling and aggregation        3   188 0.045051 0.063071           F8,ITPR1,PRKCB
+
+  Reactome ArtEC_minus_Endo_interaction YOUNG_UP (gene_set=69, q<0.05=9):
+                                                   pathway  overlap  size        p        q                          genes
+                         R-HSA-9769740 Coagulation pathway        3    30 0.000583 0.006414            F13A1,SDC2,SERPINE1
+                      R-HSA-5668914 Diseases of metabolism        5   186 0.003560 0.019582   ADAMTS6,CYP2U1,OMD,PCCA,SDC2
+           R-HSA-1474244 Extracellular matrix organization        5   220 0.007204 0.026413 EFEMP1,FBLN1,SDC2,SERPINE1,TNC
+                       R-HSA-114608 Platelet degranulation        3    91 0.013743 0.033163         F13A1,SELENOP,SERPINE1
+  R-HSA-76005 Response to elevated platelet cytosolic Ca2+        3    95 0.015417 0.033163         F13A1,SELENOP,SERPINE1
+R-HSA-76002 Platelet activation, signaling and aggregation        4   188 0.019901 0.033163    F13A1,GNAQ,SELENOP,SERPINE1
+                   R-HSA-3781865 Diseases of glycosylation        3   107 0.021103 0.033163               ADAMTS6,OMD,SDC2
+      R-HSA-3858494 Beta-catenin independent WNT signaling        3   123 0.030247 0.041590                AGO3,DAAM1,FZD3
+            R-HSA-9006936 Signaling by TGFB family members        3   130 0.034807 0.042542            AGO3,SERPINE1,TCF12
+                         R-HSA-195258 RHO GTPase Effectors        3   213 0.112641 0.119745             DAAM1,DIAPH2,NCOA2
+
+  Reactome ArtEC_minus_Endo_interaction YOUNG_DN (gene_set=23, q<0.05=5):
+                                     pathway  overlap  size        p        q            genes
+      R-HSA-6802957 Oncogenic MAPK signaling        3    69 0.000261 0.001307  DUSP7,KRAS,TLN1
+             R-HSA-166520 Signaling by NTRKs        3   110 0.001025 0.002563 DUSP7,FURIN,KRAS
+        R-HSA-5673001 RAF/MAP kinase cascade        3   188 0.004717 0.006344  DUSP7,KRAS,TLN1
+         R-HSA-5684996 MAPK1/MAPK3 signaling        3   193 0.005075 0.006344  DUSP7,KRAS,TLN1
+R-HSA-5683057 MAPK family signaling cascades        3   229 0.008142 0.008142  DUSP7,KRAS,TLN1
+
+  Reactome VSMC_age YOUNG_UP (gene_set=140, q<0.05=29):
+                                                           pathway  overlap  size        p        q                                               genes
+                         R-HSA-72163 mRNA Splicing - Major Pathway       11   189 0.000026 0.001586   FUS,HNRNPA1,HNRNPC,HNRNPK,HNRNPR,LSM8,PRPF6,PRPF8
+                                         R-HSA-72172 mRNA Splicing       11   195 0.000035 0.001586   FUS,HNRNPA1,HNRNPC,HNRNPK,HNRNPR,LSM8,PRPF6,PRPF8
+                      R-HSA-9918481 Dengue Virus-Host Interactions       11   202 0.000048 0.001586  FUS,HNRNPA1,HNRNPC,HNRNPK,HNRNPR,PRPF6,PRPF8,RBM17
+                                R-HSA-9770562 mRNA Polyadenylation        8   119 0.000126 0.003122 FUS,HNRNPA1,HNRNPC,HNRNPK,HNRNPR,RBM17,SF3B1,SRSF11
+                        R-HSA-5083635 Defective B3GALTL causes PpS        4    25 0.000249 0.004808                        ADAMTS8,SEMA5A,SEMA5B,THSD7A
+   R-HSA-5173214 O-glycosylation of TSR domain-containing proteins        4    26 0.000291 0.004808                        ADAMTS8,SEMA5A,SEMA5B,THSD7A
+                                R-HSA-72187 mRNA 3'-end processing        8   140 0.000385 0.005443 FUS,HNRNPA1,HNRNPC,HNRNPK,HNRNPR,RBM17,SF3B1,SRSF11
+             R-HSA-212165 Epigenetic regulation of gene expression       10   234 0.000746 0.009232     BOD1L1,CBX3,CHD4,DNMT1,EZH2,MED17,SF3B1,SMARCA2
+R-HSA-3906995 Diseases associated with O-glycosylation of proteins        4    35 0.000935 0.010283                        ADAMTS8,SEMA5A,SEMA5B,THSD7A
+          R-HSA-8868773 rRNA processing in the nucleus and cytosol        8   166 0.001182 0.011699  CSNK1E,DCAF13,EXOSC7,PELP1,RPS3,RPS4X,THUMPD1,WDR3
+
+  Reactome VSMC_age YOUNG_DN (gene_set=95, q<0.05=0):
+                                                        pathway  overlap  size        p        q              genes
+                         R-HSA-2672351 Stimuli-sensing channels        3    56 0.012115 0.105520   MLKL,SLC9C1,TRDN
+                                R-HSA-373760 L1CAM interactions        3    78 0.029081 0.105520  ANK1,SCN4B,SH3GL2
+                            R-HSA-114608 Platelet degranulation        3    83 0.034075 0.105520       F8,ITIH3,VWF
+       R-HSA-76005 Response to elevated platelet cytosolic Ca2+        3    87 0.038371 0.105520       F8,ITIH3,VWF
+     R-HSA-76002 Platelet activation, signaling and aggregation        4   165 0.052868 0.111647 F8,ITIH3,PRKCH,VWF
+                             R-HSA-983712 Ion channel transport        3   105 0.060899 0.111647   MLKL,SLC9C1,TRDN
+                 R-HSA-199977 ER to Golgi Anterograde Transport        3   119 0.081818 0.128571    ANK1,DYNC1I1,F8
+R-HSA-948021 Transport to the Golgi and subsequent modification        3   140 0.118090 0.155818    ANK1,DYNC1I1,F8
+             R-HSA-112315 Transmission across Chemical Synapses        3   145 0.127487 0.155818    MAOA,NRGN,RIMS1
+                                   R-HSA-112316 Neuronal System        3   205 0.256004 0.281604    MAOA,NRGN,RIMS1
+
+================ 5. DEEP CONFOUNDER & BIOLOGICAL AUDIT OF KEY REPLICATED + PRESPECIFIED + GWAS GENES ================
+    gene  VSMC_inf  VSMC_ch  VSMC_chdOnly_old  Endo_inf  Endo_ch  VSMC_Endo_lfc_chdOnly  VSMC_Endo_p_chdOnly  VSMC_Endo_p_ncAdj  norm_VE_lfc  norm_VE_q  RCA_VSMC  Valve_EC  KD_lfc   KD_p  KD_leukB
+     ELN     11.39     8.06              7.42      6.89     7.36                   3.11              0.00062            0.00023        3.010     0.0035      8.07      4.70   1.152 0.2582     1.990
+   FBLN5      3.41     0.76              0.10      4.15     4.86                   3.80              0.03308            0.02350        5.595     0.0136      8.20      3.29  -0.369 0.5569    -0.205
+    FBN1      6.94     5.06              4.84      7.01     6.71                   1.68              0.14370            0.19814        1.631     0.0929      6.21      6.99   0.587 0.2396     0.294
+     LOX      0.00     0.72              0.78      0.57     0.28                  -1.35              0.11127            0.21710        3.315     0.0591      3.07      2.45   1.489 0.0528    -0.174
+   LOXL1      3.30     2.20              2.66      2.27     2.12                   0.95              0.52663            0.39586       -0.354     0.7562      4.81      1.10   0.723 0.2562     0.841
+    MMP2      0.60     0.87              1.02      3.63     1.82                  -1.95              0.04268            0.00832        1.627     0.1706      4.36      2.66  -0.349 0.3634    -0.418
+    MMP9      0.00     0.00              0.00      0.00     0.38                   0.77              0.39100            0.70749          NaN        NaN      0.00      0.25  -0.160 0.8177    -1.398
+   MMP14      0.94     2.78              2.78      2.91     2.16                  -1.90              0.28773            0.07129       -0.145     0.8903      6.79      4.68   0.141 0.7295    -0.427
+   TIMP1      1.57     3.46              3.24      5.58     4.54                  -2.79              0.20517            0.10188        0.062     0.9125      8.70      6.51   0.150 0.8612    -1.506
+   TIMP2      3.73     3.99              3.91      6.32     4.79                  -2.18              0.15170            0.10092        0.693     0.0846      9.67      4.90   0.785 0.0647     0.932
+   TIMP3      9.25     8.07              8.33      9.16     8.71                   0.40              0.37134            0.22020       -1.926     0.0450      9.02      6.53  -0.619 0.1933    -0.424
+  TGFBR1      4.86     4.58              4.52      5.84     5.06                  -0.59              0.39603            0.13985        0.885     0.0746      4.66      6.35   0.708 0.0803     0.120
+  TGFBR2      6.57     5.71              5.66      8.56     8.31                   0.64              0.23964            0.17109        0.481     0.4866      6.21      8.44  -0.316 0.3137    -0.980
+   TGFB1      5.42     5.56              5.54      6.18     6.06                  -0.15              0.77826            0.38153        0.266     0.7620      3.79      6.43   0.859 0.0124    -0.095
+   TGFB2      0.94     3.17              3.13      2.50     3.68                  -1.36              0.26059            0.08864        1.975     0.0695      0.74      7.14   0.080 0.8928     0.858
+   SMAD3      3.34     4.90              4.98      8.47     7.01                  -3.10              0.06220            0.00994        1.899     0.0222      5.93      9.35  -0.502 0.2063    -1.208
+    SKIL      7.09     5.38              5.12      7.78     7.50                   1.30              0.00033            0.00006        0.853     0.0367      5.17      8.26   0.777 0.0303     0.748
+   ACTA2     10.00     9.18              9.02      1.22     3.62                   3.07              0.08642            0.04093       -0.440     0.7100     10.44      3.09   0.624 0.2575     0.553
+   MYH11     10.82    10.51             10.71      5.82     5.30                  -0.54              0.44838            0.68664        0.128     0.9307     12.34      3.46   0.036 0.9629     1.320
+   TAGLN      7.09     7.46              7.41      4.08     3.79                  -1.65              0.23046            0.34328        0.242     0.7889      9.46      3.99  -0.095 0.8952    -0.000
+    CNN1      6.14     6.19              6.14      1.90     0.42                  -1.66              0.32348            0.21393       -3.405     0.0263      9.27      0.25  -1.138 0.1480     0.041
+   PROCR      0.00     1.32              1.51      4.56     1.80                  -4.00              0.00197            0.00008       -4.248     0.0004      4.77      4.24  -0.099 0.8283    -0.874
+ TSPAN12      0.00     2.36              2.42      6.37     3.96                  -4.61              0.00190            0.00000        1.312     0.0574      3.19      4.63  -0.734 0.1637     0.234
+    FLNA      8.13     7.82              7.60      4.94     5.00                   0.03              0.97298            0.88826       -2.277     0.0005     10.72      5.70  -0.340 0.3848    -0.159
+  CXCL12      1.30     2.35              2.25      2.47     4.91                   1.98              0.29277            0.76838        3.280     0.0095      4.94      3.14   0.743 0.1679     0.429
+   CXCR4      0.00     0.52              0.64      0.00     0.34                  -0.41              0.51774            0.49448       -2.866     0.0314      6.25      0.41   3.880 0.0004     1.556
+   CCL19      0.00     0.13              0.00      0.00     0.17                   0.00                  NaN            0.37726          NaN        NaN      3.86      0.71   0.322 0.7450    -1.632
+   CCL21      0.00     0.00              0.00      2.31     3.43                   1.31              0.47423            0.78749       -3.506     0.0434      4.05      6.08  -0.315 0.6557    -1.850
+   VCAM1      0.00     0.57              0.78      5.63     5.11                  -1.14              0.25680            0.11918        3.700     0.0221      4.50      9.34   1.426 0.0731     1.099
+   ICAM1      0.60     0.93              1.12      5.18     4.90                  -0.98              0.41707            0.58633        1.295     0.0822      1.60     10.14  -0.856 0.2109    -2.710
+    SELE      0.00     0.00              0.00      3.16     2.50                   0.38              0.85964            0.78628        1.222     0.4168       NaN     11.41  -1.644 0.1371    -3.299
+   ACKR1      0.00     0.09              0.00      2.44     4.35                   2.12              0.26290            0.35691        0.303     0.8844      3.47      3.97  -1.058 0.1891    -1.395
+   FCGRT      1.87     2.16              1.76      5.24     4.62                  -0.79              0.56816            0.22971        1.240     0.0089      6.54      4.38   0.291 0.4564    -0.249
+  FCGR2A      0.00     0.35              0.00      1.91     1.49                  -0.70              0.58713            0.29586       -2.091     0.1621      4.94      1.68   2.541 0.0060     0.770
+    CD55      3.43     3.45              3.63      7.53     5.79                  -2.04              0.28478            0.31002        0.848     0.4200      5.17      8.54  -0.165 0.7705    -1.009
+    CD59      3.70     4.02              3.57      7.60     6.75                  -0.59              0.70042            0.33052        0.502     0.7528      8.99      9.29  -0.729 0.0264    -0.857
+    CD46      5.51     5.64              5.65      7.08     6.50                  -0.67              0.21930            0.12517       -0.452     0.2620      5.98      6.55   0.508 0.0436    -0.151
+     CFH      3.20     3.22              2.68      7.23     7.45                   0.47              0.79308            0.79498        3.010     0.0226      8.58      7.18   0.059 0.8826    -0.348
+      C3      0.59     0.13              0.00      1.01     2.22                   2.25              0.19190            0.37934        2.510     0.0382      7.43      3.65  -1.003 0.0509    -1.286
+   IL1R1      6.28     5.16              4.98      9.05     7.88                   0.19              0.82709            0.96646        2.650     0.0038      4.16      9.55  -0.266 0.6019    -1.707
+  IL1RAP      1.23     2.20              1.57      3.91     3.95                  -0.54              0.71059            0.28962        2.709     0.0094      0.74      5.57  -0.036 0.9549    -1.508
+   IL1RN      0.00     0.20              0.00      0.00     0.13                   0.00                  NaN            0.99859          NaN        NaN      1.89      0.00   1.491 0.0578    -1.020
+   ITPKC      4.42     3.95              3.72      6.62     6.15                  -0.02              0.98807            0.90470        1.724     0.0544      3.79      6.47  -1.244 0.0038    -2.145
+   CASP3      3.44     3.76              3.33      5.05     4.48                  -0.58              0.69799            0.36844       -0.430     0.7767      4.16      5.83   0.600 0.1011    -0.143
+     BLK      0.00     0.00              0.00      0.70     0.16                  -0.39              0.63677            0.45372          NaN        NaN      4.16      0.00   1.621 0.0287     0.627
+    CD40      1.35     2.86              2.74      3.78     3.94                  -1.96              0.17791            0.18065       -2.325     0.0489      6.04      5.72   0.361 0.3537    -0.054
+   STIM1      6.67     6.20              6.34      7.65     6.89                  -0.58              0.31121            0.61450        0.433     0.5222      5.40      6.39   0.120 0.5608    -0.253
+  NFATC1      3.66     3.41              3.33      7.33     6.10                  -1.12              0.49276            0.52494       -0.857     0.3313      4.66      6.92  -0.049 0.8814    -0.154
+  NFATC2      2.38     2.18              1.73      6.15     5.29                  -0.56              0.80834            0.76158        1.793     0.1307      3.19      5.91   1.081 0.0076     0.606
+  NFATC3      6.46     6.15              6.13      7.14     7.01                  -0.02              0.98632            0.92123        0.673     0.1302      4.62      6.60   0.283 0.3743     0.155
+  NFATC4      4.66     5.06              4.83      0.98     2.73                   1.24              0.35350            0.22599       -0.598     0.5517      6.99      3.11  -0.387 0.1454    -0.566
+    CD48      0.00     0.47              0.82      0.00     1.14                   0.08              0.91120            0.85637          NaN        NaN      2.95      0.62   2.515 0.0002     0.724
+ FAM167A      0.00     0.00              0.00      0.00     0.09                   0.00                  NaN            0.42850          NaN        NaN      0.74      0.41   0.289 0.7063    -0.522
+  NMNAT2      1.99     3.82              3.75      2.74     3.38                  -1.65              0.14770            0.08487       -0.791     0.5489      1.60      2.48   0.441 0.5838     1.546
+HLA-DPA1      0.00     0.43              0.00      0.00     3.06                   2.64              0.00423            0.00195        3.258     0.0188      5.67      3.63   4.066 0.0001     3.256
+HLA-DQB2      0.00     0.22              0.39      0.00     0.16                  -0.25              0.61757            0.80819          NaN        NaN      1.89      0.00   1.901 0.0089     1.007
+   ITGA8      9.11     8.36              8.52      8.11     5.45                  -2.42              0.03565            0.01761       -4.314     0.0007      9.00      4.51   1.108 0.1539     1.509
+  ANKUB1      6.91     6.28              6.58      6.45     6.66                   1.06              0.00059            0.00323        2.098     0.0019      0.74      5.68   0.764 0.0154     0.214
+   ARL4D      0.00     1.19              2.09      4.97     2.39                  -3.62              0.00078            0.00142       -2.244     0.0055      4.70      2.16  -0.822 0.1412     0.082
+   SKAP2      4.11     2.14              1.65      4.91     5.61                   3.16              0.00216            0.00072        3.134     0.0023      4.10      6.39   1.709 0.0109    -0.260
+  PLAAT3      0.60     3.34              3.55      6.08     5.22                  -3.99              0.00181            0.00071       -2.285     0.0055      6.57       NaN     NaN    NaN       NaN
+   TTYH1      3.51     1.31              1.32      0.00     1.37                   3.70              0.00024            0.00001        3.075     0.0166      0.74      1.12  -0.287 0.3650     0.053
+   PTPRT      5.58     2.22              2.22      2.16     3.84                   4.65              0.00430            0.00143        2.110     0.0099      0.74      1.86  -0.045 0.9622    -1.534
+    DPYD      7.97     7.03              6.82      6.24     7.75                   2.42              0.00084            0.00011        2.432     0.0105      4.31      8.59   0.641 0.0755    -0.198
+    NT5E      0.00     0.79              0.59      5.05     3.27                  -2.44              0.05007            0.01385       -2.395     0.0070      5.00      3.03   1.491 0.0110     0.749
+    NOX4      1.14     0.57              0.42      0.79     3.61                   3.16              0.14007            0.05076        1.379     0.4312      4.81      3.29   1.740 0.0009     2.531
+    GPC1      2.69     2.61              2.33      3.61     1.33                  -2.29              0.11757            0.08538       -0.468     0.6968      4.10      0.73  -1.396 0.0168    -0.453
+    UACA      7.64     6.02              5.87      7.65     7.47                   1.34              0.03353            0.01065        1.937     0.1087      8.23      7.06   0.968 0.0040     1.413
+  MYCBP2      7.11     6.87              6.77      7.84     7.60                   0.03              0.95079            0.71585        0.583     0.1039      6.34      8.72   0.051 0.8784    -0.622
+ FILIP1L      9.00     8.67              8.59      7.02     7.58                   1.39              0.28111            0.40191        0.321     0.5735      8.85      7.57   0.663 0.0908     0.677
+  EFEMP1      0.81     1.96              2.18      1.21     3.64                   1.94              0.09413            0.06636        3.773     0.0898     10.18      5.35   1.206 0.0506     0.576
+  DIAPH2      9.32     8.09              7.99      7.67     8.06                   1.80              0.00800            0.00775        1.071     0.1610      6.60     10.09  -0.007 0.9798    -0.436
+     OMD      3.01     3.26              3.41      2.60     3.34                   0.83              0.13283            0.79087        3.851     0.0127      7.20      0.78   1.065 0.0478     1.737
+  ENDOD1      0.75     2.23              2.36      5.62     4.94                  -2.56              0.12654            0.05927       -1.319     0.0116      6.86      4.39   0.249 0.4567     0.460
+ IGF2BP2      6.67     4.47              4.52      7.34     5.74                   0.54              0.55758            0.22740        3.885     0.0008      1.60      7.52  -1.111 0.0250    -1.281
+  EGFLAM      6.97     5.69              5.78      1.57     3.51                   3.70              0.07930            0.03336        0.225     0.7868      3.56      1.42  -0.273 0.5627    -0.204

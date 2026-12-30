@@ -1,0 +1,3 @@
+negative_control,status,evidence_label,reason
+non-infectious paediatric injury or fixed healthcare utilisation,unavailable,[U],no official weekly prefecture injury/utilisation series was retrieved alongside IDWR
+weather confounders,not_harvested,[U],JMA/ERA5 prefecture weekly weather files were not retrieved in this milestone run

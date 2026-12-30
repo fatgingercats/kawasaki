@@ -1,0 +1,7 @@
+run,label,group,status,n_unmapped
+SRR18744625,"FC687, replicate 2, scRNAseq",Ctrl_FC_scRNA,missing_unmapped,0
+SRR21102187,"KD1340, replicate 3, scRNAseq",KD_PreIVIG_scRNA,ok,1902
+SRR18744626,"FC665, replicate 1, scRNAseq",Ctrl_FC_scRNA,ok,207
+SRR18744628,"KD1053, replicate 1, scRNAseq",KD_PreIVIG_scRNA,ok,267
+SRR18744627,"KD1092, replicate 2, scRNAseq",KD_PreIVIG_scRNA,ok,3684
+SRR21102188,"KD1340, replicate 3, scRNAseq",KD_PreIVIG_scRNA,ok,24250

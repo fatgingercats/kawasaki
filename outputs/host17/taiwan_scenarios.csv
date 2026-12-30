@@ -1,0 +1,4 @@
+endpoint,compatible_metric,hypothetical_red_events,hypothetical_nonred_events,crude_RR,crude_OR
+first,RR,44,137,0.3312569266633546,0.13108893192313423
+first,OR,63,118,0.5506699795900257,0.3295153601694915
+month,RR,54,146,0.38148174711324684,0.1376862313768623

@@ -1,0 +1,6 @@
+{
+  "config_path": "protocol/analysis_addendum_m5_pilot_ab.yaml",
+  "sha256": "6fdf8d9a358e345718fb1ea07784b78d1d598e1d7af185f8a2bf7c0172cac4c3",
+  "locked_at_utc": "2026-12-25T09:15:26.956892+00:00",
+  "note": "Locked before Pilot A/B sequence results. Parent Milestone 0 hash remains ba40294e30cb1cf8e33c4099d3bb009fc08c195a86080447a39e1aec97b301aa. M2b/M3/M4 addendum hash remains e0218cf5dc84982477ac62dd3c4f847aba62a3351f557e057b55eb18cecbfc20."
+}

@@ -1,0 +1,15 @@
+cohort,run,group,label,virus,reads,rpm
+DRP004680,DRR140176,KD_blood_cDNA_pool11,11_KD_WholeBlood_cDNA,Alpharetrovirus avileu,124,26.72
+DRP004680,DRR140176,KD_blood_cDNA_pool11,11_KD_WholeBlood_cDNA,Pahexavirus P100A,7,1.51
+DRP004680,DRR140176,KD_blood_cDNA_pool11,11_KD_WholeBlood_cDNA,Alphatorquevirus homin7,10,2.15
+DRP004680,DRR140178,Resp_blood_cDNA_pool11,11_Resp_WholeBlood_cDNA,Alpharetrovirus avileu,5,0.48
+DRP004680,DRR140169,Resp_NP_pool11,11_Resp_NP_aspirates,Orthopneumovirus hominis,9,0.58
+DRP004680,DRR140169,Resp_NP_pool11,11_Resp_NP_aspirates,Alphainfluenzavirus influenzae,5,0.32
+DRP004680,DRR140170,KD_NP_nuclease_pool11,11_KD_NP_nuclease_viral,Alphatorquevirus homin7,71,1.67
+DRP004680,DRR140170,KD_NP_nuclease_pool11,11_KD_NP_nuclease_viral,Roseolovirus humanbeta6b,10,0.24
+DRP004680,DRR140170,KD_NP_nuclease_pool11,11_KD_NP_nuclease_viral,Alphainfluenzavirus influenzae,7,0.16
+DRP004680,DRR140172,Resp_NP_nuclease_pool11,11_Resp_NP_nuclease_viral,Orthopneumovirus hominis,46,1.55
+DRP004680,DRR140172,Resp_NP_nuclease_pool11,11_Resp_NP_nuclease_viral,Alphainfluenzavirus influenzae,5,0.17
+DRP004680,DRR140172,Resp_NP_nuclease_pool11,11_Resp_NP_nuclease_viral,Hinxtonvirus ARI0462,24,0.81
+DRP004680,DRR140172,Resp_NP_nuclease_pool11,11_Resp_NP_nuclease_viral,Cepunavirus Cp7,6,0.2
+DRP004680,DRR140172,Resp_NP_nuclease_pool11,11_Resp_NP_nuclease_viral,Nicoomyvirus moldensis,6,0.2

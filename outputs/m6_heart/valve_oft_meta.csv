@@ -1,0 +1,26 @@
+_grp,donor_id,age_bin,cell_type,n_cells
+12W_1|cardiac mesenchymal cell,12W_1,dev_oft,cardiac mesenchymal cell,3650
+12W_1|cardiac muscle cell,12W_1,dev_oft,cardiac muscle cell,3856
+12W_1|endothelial cell,12W_1,dev_oft,endothelial cell,1794
+12W_1|hematopoietic cell,12W_1,dev_oft,hematopoietic cell,181
+12W_1|neural cell,12W_1,dev_oft,neural cell,662
+12W_2|cardiac mesenchymal cell,12W_2,dev_oft,cardiac mesenchymal cell,3365
+12W_2|cardiac muscle cell,12W_2,dev_oft,cardiac muscle cell,2100
+12W_2|endothelial cell,12W_2,dev_oft,endothelial cell,1521
+12W_2|hematopoietic cell,12W_2,dev_oft,hematopoietic cell,143
+12W_2|neural cell,12W_2,dev_oft,neural cell,141
+AV1|endothelial cell,AV1,adult_valve,endothelial cell,314
+AV1|hematopoietic cell,AV1,adult_valve,hematopoietic cell,818
+AV1|valve interstitial cell,AV1,adult_valve,valve interstitial cell,1629
+AV2|endothelial cell,AV2,adult_valve,endothelial cell,46
+AV2|hematopoietic cell,AV2,adult_valve,hematopoietic cell,178
+AV2|valve interstitial cell,AV2,adult_valve,valve interstitial cell,220
+AV3|endothelial cell,AV3,adult_valve,endothelial cell,121
+AV3|hematopoietic cell,AV3,adult_valve,hematopoietic cell,663
+AV3|valve interstitial cell,AV3,adult_valve,valve interstitial cell,1435
+pooled_CS16-17_1|cardiac mesenchymal cell,pooled_CS16-17_1,dev_oft,cardiac mesenchymal cell,1785
+pooled_CS16-17_1|cardiac muscle cell,pooled_CS16-17_1,dev_oft,cardiac muscle cell,2084
+pooled_CS16-17_1|endothelial cell,pooled_CS16-17_1,dev_oft,endothelial cell,834
+pooled_CS16-17_2|cardiac mesenchymal cell,pooled_CS16-17_2,dev_oft,cardiac mesenchymal cell,771
+pooled_CS16-17_2|cardiac muscle cell,pooled_CS16-17_2,dev_oft,cardiac muscle cell,1065
+pooled_CS16-17_2|endothelial cell,pooled_CS16-17_2,dev_oft,endothelial cell,738

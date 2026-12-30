@@ -1,0 +1,20 @@
+phase        subset    endpoint  min_C0  min_V1  max_V0  max_C1  floor  attained
+acute           all         any   589.0   300.0    75.0  1299.0  1.814      True
+acute           all       small   472.0   300.0    75.0  1149.0  1.643      True
+acute           all medium_plus   116.0   300.0    75.0   319.0  1.455      True
+acute          no_B         any   467.0   289.0    75.0  1132.0  1.590      True
+acute          no_B       small   350.0   289.0    75.0  1057.0  1.276      True
+acute          no_B medium_plus    40.0   289.0    75.0   319.0  0.483      True
+acute         early         any   458.0   270.0    75.0  1299.0  1.269      True
+acute         early       small   360.0   270.0    75.0  1149.0  1.128      True
+acute         early medium_plus    62.0   270.0    75.0   319.0  0.700      True
+acute    early_no_B         any   336.0   259.0    75.0  1132.0  1.025      True
+acute    early_no_B       small   238.0   259.0    75.0  1057.0  0.778      True
+acute    early_no_B medium_plus     0.0   259.0    75.0   319.0  0.000      True
+acute       typical         any   280.0   225.0    75.0  1120.0  0.750      True
+acute       typical       small   194.0   225.0    75.0  1045.0  0.557      True
+acute       typical medium_plus    10.0   225.0    75.0   307.0  0.098      True
+acute early_typical         any   149.0   195.0    75.0  1120.0  0.346      True
+acute early_typical       small    82.0   195.0    75.0  1045.0  0.204      True
+acute early_typical medium_plus     0.0   195.0    75.0   307.0  0.000      True
+simultaneous 51 54

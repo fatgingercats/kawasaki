@@ -1,0 +1,55 @@
+       run        group  excluded  reads  expected_unique_46  unique  singletons   top_pct  same_pair
+SRR1734379   KD_treated         0    241            37.15934     139         100   8.29876    0.01473
+SRR1734380   KD_treated         2    213            36.02341      87          32   3.28638    0.01152
+SRR1734381   KD_treated         5    144            32.10036      68          39   7.63889    0.02166
+SRR1734378   KD_treated         0     46            32.00000      32          20   6.52174    0.01546
+SRR1734377 KD_untreated         1    250            35.23243     117          80   6.00000    0.01494
+SRR1734376 KD_untreated         6    208            42.26354     151         113   2.40385    0.00399
+SRR1734375 KD_untreated         2    179            27.16593      47          11   6.70391    0.02887
+SRR1734374 KD_untreated         1    103            29.59791      44          16   5.82524    0.02227
+SRR1734387      control         0    102            16.23593      21           7  19.60784    0.08096
+SRR1734383      control         0     15                 NaN       9           4  20.00000    0.06667
+SRR1734385      control         0      5                 NaN       2           1  80.00000    0.60000
+SRR1734382      control         0      4                 NaN       3           2  50.00000    0.16667
+SRR1734386      control         0      1                 NaN       1           1 100.00000        NaN
+SRR1734384      control         0      0                 NaN       0           0       NaN        NaN
+SRR1734388      control         0      0                 NaN       0           0       NaN        NaN
+KD unique per run summed 685
+KD cross-run pairs distance <=1 0
+TRBV exact shared pairs 4
+    metric           KD      control     auc  p_exact  loo_min  loo_max
+ unique_aa 7.750000e+01 2.000000e+00 1.00000  0.00031  1.00000  1.00000
+strict_RPM 2.314300e+00 5.578000e-02 0.96429  0.00124  0.95833  1.00000
+     depth 7.796873e+07 7.442220e+07 0.55357  0.77887  0.48980  0.63265
+  IGH_rows 8.350000e+01 2.000000e+00 1.00000  0.00031  1.00000  1.00000
+ IGH_reads 1.985000e+02 4.000000e+00 0.98214  0.00062  0.97917  1.00000
+   IGH_RPM 2.324460e+00 5.578000e-02 0.98214  0.00062  0.97917  1.00000
+ light_RPM 4.741690e+00 5.398000e-02 0.98214  0.00062  0.97917  1.00000
+   TRB_RPM 1.557900e-01 1.428000e-02 0.88393  0.00948  0.86735  1.00000
+        draws  fraction  p_detect_two
+        reads   0.00050       0.13527
+        reads   0.00100       0.36587
+        reads   0.00200       0.72397
+        reads   0.00500       0.98734
+        reads   0.01000       0.99996
+        reads   0.00372       0.95000
+quarter_proxy   0.00050       0.01133
+quarter_proxy   0.00100       0.04088
+quarter_proxy   0.00200       0.13349
+quarter_proxy   0.00500       0.47100
+quarter_proxy   0.01000       0.82566
+quarter_proxy   0.01493       0.95000
+trough 6 rho 1.0 two-sided 0.002777777777777778
+trough 5 rho 0.9999999999999999 two-sided 0.016666666666666666
+base2019 6 rho 0.8857142857142858 two-sided 0.03333333333333333
+base2019 5 rho 0.7999999999999999 two-sided 0.13333333333333333
+ age  trough  base2019
+  0歳 1.18885   0.89657
+  1歳 1.23079   0.97164
+  2歳 1.28737   0.91998
+  3歳 1.73379   1.12420
+  4歳 2.03324   1.09099
+5-9歳 2.28670   1.26642
+ year0    sum_0_4  relative_to_2019
+  2019 1303.90132           0.79811
+  2020 1392.03518           0.85206

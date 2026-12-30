@@ -1,0 +1,36 @@
+                      contrast        target  coverage  n1  n2  difference      p      q
+          325833_PBMC_KD_vs_HC  R-HSA-983695        97  12  12      0.2688 0.3408 0.4260
+          325833_PBMC_KD_vs_HC  R-HSA-210991        15  12  12     -0.3395 0.1572 0.2620
+          325833_PBMC_KD_vs_HC R-HSA-9942503        13  12  12     -0.7941 0.0002 0.0022
+          325833_PBMC_KD_vs_HC  R-HSA-196757        14  12  12     -0.1469 0.4705 0.5312
+          325833_PBMC_KD_vs_HC  R-HSA-202430        24  12  12     -1.0417 0.0009 0.0053
+          325833_PBMC_KD_vs_HC         ITPKC         1  12  12      0.7014 0.1260 0.2321
+          325833_PBMC_KD_vs_HC        FCGR2A         1  12  12      1.7601 0.0000 0.0011
+          325833_PBMC_KD_vs_HC           BLK         1  12  12     -1.4613 0.0004 0.0027
+          325833_PBMC_KD_vs_HC         CASP3         1  12  12     -1.5342 0.0001 0.0011
+          325833_PBMC_KD_vs_HC          CD40         1  12  12     -1.3143 0.0011 0.0055
+          325833_PBMC_KD_vs_HC       FAM167A         1  12  12     -1.0094 0.0141 0.0619
+          325833_PBMC_KD_vs_HC           BSG         1  12  12      1.5962 0.0001 0.0011
+  237851_CAL_acute_vs_subacute  R-HSA-983695        99   6   6     -0.9524 0.0312 0.0911
+  237851_CAL_acute_vs_subacute  R-HSA-210991        25   6   6     -0.6491 0.0312 0.0911
+  237851_CAL_acute_vs_subacute R-HSA-9942503        13   6   6     -0.6753 0.0625 0.1367
+  237851_CAL_acute_vs_subacute  R-HSA-196757        17   6   6     -0.6662 0.0312 0.0911
+  237851_CAL_acute_vs_subacute  R-HSA-202430        24   6   6     -1.2452 0.0312 0.0911
+  237851_CAL_acute_vs_subacute         ITPKC         1   6   6      0.1207 1.0000 1.0000
+  237851_CAL_acute_vs_subacute        FCGR2A         1   6   6      1.2617 0.1562 0.2620
+  237851_CAL_acute_vs_subacute           BLK         1   6   6     -0.6154 0.3125 0.4051
+  237851_CAL_acute_vs_subacute         CASP3         1   6   6     -1.1693 0.0938 0.1930
+  237851_CAL_acute_vs_subacute          CD40         1   6   6     -0.5646 0.5625 0.6152
+  237851_CAL_acute_vs_subacute       FAM167A         1   6   6     -0.6923 0.3125 0.4051
+  237851_CAL_acute_vs_subacute           BSG         1   6   6      0.5886 0.0625 0.1367
+345987_neutrophils_pre_vs_post  R-HSA-210991        25   5   5     -0.3889 0.1875 0.2734
+345987_neutrophils_pre_vs_post R-HSA-9942503        13   5   5     -0.3986 0.3125 0.4051
+345987_neutrophils_pre_vs_post  R-HSA-196757        17   5   5     -0.6782 0.1250 0.2321
+345987_neutrophils_pre_vs_post  R-HSA-202430        17   5   5     -0.3951 0.4375 0.5104
+345987_neutrophils_pre_vs_post         ITPKC         1   5   5     -0.7996 0.4375 0.5104
+345987_neutrophils_pre_vs_post        FCGR2A         1   5   5     -0.1331 0.8125 0.8364
+345987_neutrophils_pre_vs_post           BLK         1   5   5     -1.0070 0.1875 0.2734
+345987_neutrophils_pre_vs_post         CASP3         1   5   5     -1.4813 0.0625 0.1367
+345987_neutrophils_pre_vs_post          CD40         1   5   5     -1.4563 0.0625 0.1367
+345987_neutrophils_pre_vs_post       FAM167A         1   5   5     -0.7291 0.1875 0.2734
+345987_neutrophils_pre_vs_post           BSG         1   5   5      0.4456 0.6250 0.6629

@@ -1,0 +1,29 @@
+           item  exposed  n  control     m     RR     lo      hi      p  holm7
+        sibling        5 65      382 32201 6.4843 2.7770 15.1409 0.0011 0.0078
+     recurrence        6 65     1100 32201 2.7022 1.2580  5.8043 0.0238 0.0971
+   initial_IVIG       49 65    27693 32201 0.8766 0.7628  1.0073 0.0194 0.0971
+additional_IVIG       14 49     3432 27693 2.3054 1.4791  3.5934 0.0020 0.0118
+            any        8 65     1696 32201 2.3368 1.2192  4.4787 0.0207 0.0971
+     dilatation        5 65     1047 32201 2.3658 1.0170  5.5034 0.0607 0.1214
+       aneurysm        3 65      515 32201 2.8858 0.9525  8.7433 0.0868 0.1214
+any varying events [(6, np.float64(0.1567913041346731)), (7, np.float64(0.08416561730098514)), (8, np.float64(0.02072734773202448))]
+    variable  min_expected  max_expected  min_OE  max_at
+        male         3.234         3.563   2.245    1696
+      infant         3.140         4.223   1.894    1696
+     sibling         3.198         7.478   1.070     382
+  recurrence         3.217         7.131   1.122    1100
+    complete         3.172         4.657   1.718       0
+initial_IVIG         3.001         6.020   1.329       0
+   phase       label  exposed  control     RR  upper_age_E  upper_holm  worst_RR  reclass_to_equal
+baseline         any       73     1064 1.4857      47.5643      0.0018    1.2350                24
+baseline       small       56      957 1.2671      41.9553      0.0690    1.0337                12
+baseline medium_plus       17      104 3.5396       5.5034      0.0003    1.1450                13
+baseline       giant        3        8 8.1203       0.6065      0.0690    0.2879                 3
+   acute         any      117     1970 1.2918      83.8274      0.0016    1.1571                27
+   acute       small       89     1626 1.1905      68.3188      0.0377    1.0439                15
+   acute medium_plus       28      338 1.8018      15.3201      0.0121    1.0825                13
+   acute       giant        4       38 2.2895       1.9685      0.1311    0.3324                 3
+   month         any       39      566 1.5051      22.6191      0.0061    0.8309                14
+   month       small       23      397 1.2655      14.7778      0.0690    0.5875                 5
+   month medium_plus       16      164 2.1310       7.6624      0.0285    0.5633                 9
+   month       giant        6       30 4.3686       1.7539      0.0377    0.2700                 5

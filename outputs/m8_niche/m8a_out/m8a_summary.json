@@ -1,0 +1,22 @@
+{
+  "madissoon": {
+    "n_cells": 29505,
+    "n_donors": 10,
+    "ciliated_bronchus_donors": 5,
+    "ciliated_trachea_donors": 6,
+    "ciliated_parenchyma_donors": 8
+  },
+  "lungmap_broad_age": {
+    "n_cells": 46500,
+    "age_donors": {
+      "infant_fetal": 3,
+      "toddler_3y": 3,
+      "adult_31y": 3
+    }
+  },
+  "nasal_bronchial": {
+    "bronchial_ciliated_donors": 3,
+    "nasal_ciliated_donors": 4
+  },
+  "elapsed_s": 39.6
+}

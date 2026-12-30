@@ -1,0 +1,2 @@
+analysis,status,evidence_label,reason,n_annual_years,n_age_year_rows
+age_period_cohort_decomposition,unidentifiable,[U],official extractable tables provide annual totals and only a short 2021-2024 age-incidence slice; a full age-by-year Lexis surface was not present as numeric tables,60,28

@@ -1,0 +1,134 @@
+# Addendum locked before Pilot A pathogen scan and Pilot B BCR analysis.
+# Parent locks remain unchanged:
+#   protocol/analysis_config.yaml
+#   protocol/analysis_addendum_m2b_m3_m4.yaml
+# Do not edit windows, FDR, inclusion rules, kitome gates, or sampling after seeing sequence results.
+
+addendum_version: "1.0"
+locked: true
+locked_at: "2026-12-25"
+parent_protocol: "protocol/analysis_config.yaml"
+parent_addendum: "protocol/analysis_addendum_m2b_m3_m4.yaml"
+hypothesis_stance: "hypothesis_neutral_data_first"
+evidence_labels:
+  observation: "[O]"
+  causal: "[C]"
+  unidentifiable: "[U]"
+
+statistics:
+  multiple_testing: "benjamini_hochberg_fdr"
+  fdr_threshold: 0.05
+  sensitivity_followup_q: 0.1
+  sensitivity_note: "q < 0.1 is a predeclared follow-up screen only. Primary candidate status requires FDR q < 0.05. The locked 0.05 threshold is not replaced."
+  two_sided: true
+  random_seed: 42
+  permutation_n: 1000
+
+hardware:
+  stream_one_run: true
+  peak_new_disk_gb_max: 60
+  forbid_batch_fastq: true
+  delete_raw_fastq_after_feature_extraction: true
+  retain: "compressed nonhuman reads or CDR3 tables, plus per-run QC logs"
+  kraken2_db_max_gb: 16
+  host_map_and_kraken_sequential: true
+  ram_note: "16 GB RAM. Do not keep the GRCh38 index and the Kraken2 database loaded together if memory fails; record the fallback."
+
+references:
+  human_genome: "GRCh38 primary assembly"
+  kraken2_preferred: "PlusPF-8"
+  kraken2_fallback: "Standard-8 plus Viral, only if PlusPF-8 download fails"
+  forbid_kraken2_db_over_16gb: true
+
+pilot_a:
+  order:
+    - "DRP006594"
+    - "SRP229553"
+    - "GSE178491"
+  live_query_required: true
+  pipeline:
+    qc: "fastp with adapter, quality, and --low_complexity_filter"
+    host_depletion: "minimap2 -ax sr against GRCh38 primary assembly"
+    keep_rule: "retain a pair only when both mates are unmapped to human; retain an unpaired read only when it is unmapped"
+    taxonomy: "Kraken2 --confidence 0.1"
+    rpm_denominator: "raw sequenced read count before QC, counting both mates of a pair"
+    rpm: "taxon read count / raw_read_count * 1e6"
+    detection: "taxon read count >= 1"
+    ranks_reported: ["genus", "species"]
+  contrasts:
+    DRP006594_DNA: "KD DNA versus afebrile DNA plus healthy DNA. Afebrile is not recoded as febrile."
+    DRP006594_RNA: "KD RNA has no same-molecule control. RNA group tests are unidentifiable."
+    SRP229553: "No explicit control token. Group tests are unidentifiable. DNA and RNA are not pooled."
+    GSE178491: "Acute KD ribosomal/globin-depletion versus same-prep acute febrile controls."
+  gse178491_inclusion:
+    disease_tokens: ["Kawasaki Disease", "Febrile control"]
+    stage: "acute"
+    cdna_prep: "ribosomal/globin depletion"
+    exclude: ["polyA capture", "MIS-C", "convalescent", "subacute", "samples without an SRA run"]
+  gse178491_sampling:
+    seed: 42
+    n_kd: 15
+    n_febrile: 15
+    method: "sort eligible run accessions within group, shuffle with numpy Generator seed 42, take the first 15"
+    age_sex_matching: "unidentifiable unless a live source provides explicit age and sex for the eligible samples; no matching is fabricated"
+    failed_run_rule: "a failed download or processing is recorded and is not replaced after sequence inspection; if fewer than 15 per group remain, the contrast uses the completed samples and records the shortfall"
+  tests:
+    rpm: "two-sided Mann-Whitney U"
+    prevalence: "two-sided Fisher exact test"
+    fdr_family: "within cohort, molecule, contrast, and taxonomic rank, all taxa detected in at least one sample of that contrast"
+  kitome_or_background_gate:
+    hard_label: "kitome_or_background"
+    rules:
+      - "taxon present in at most 2 KD samples of the contrast"
+      - "control prevalence >= 0.5 and control prevalence >= KD prevalence"
+      - "name contains Cutibacterium, Ralstonia, Sphingomonas, or phiX174"
+      - "Homo sapiens, synthetic constructs, and unclassified or root-only assignments are not candidate pathogens"
+    candidate_block: "a kitome_or_background taxon is not called a candidate pathogen even if a nominal p-value is small"
+  followup:
+    trigger: "primary FDR q < 0.05, or sensitivity q < 0.1, or the same genus or species has higher median RPM in KD than controls in at least two cohorts with an identifiable contrast"
+    checks:
+      - "sequence complexity of nonhuman reads assigned to the taxon"
+      - "coverage uniformity on a matching reference, to flag single-locus low-complexity stacks"
+      - "cross-cohort direction consistency"
+    no_reference_rule: "if no matching microbial reference is already local, coverage uniformity is unidentifiable and no extra genome download is invented"
+
+pilot_b:
+  study: "SRP594059"
+  live_library_gate: "FASTQ are processed only if live metadata or the live study record identifies BCR, immunoglobulin, Ig repertoire, or CDR3 targeted sequencing, or an equivalent explicit repertoire assay"
+  genomic_random_conflict: "ENA library_source GENOMIC and library_selection RANDOM do not by themselves confirm BCR targeting"
+  skip_rule: "if the library gate fails, Pilot B is recorded as unidentifiable and FASTQ are not downloaded"
+  groups:
+    KD: "sample alias or title token KD"
+    KDCAL: "sample alias or title token KDCAL"
+    NC: "sample alias or title token NC; NC is not decoded as healthy or febrile"
+  extractor: "TRUST4; if TRUST4 cannot be installed, igblastn or a source build of TRUST4, with the version logged"
+  public_clonotype:
+    exact_key: ["IGHV", "IGHJ", "CDR3aa"]
+    mismatch_key: "same IGHV and IGHJ, CDR3aa Hamming or Levenshtein distance 1, equal length required for Hamming, otherwise Levenshtein"
+    sharing: ["present in at least 2 individuals", "present in at least 3 individuals"]
+    permutation: "shuffle group labels 1000 times with seed 42; compare the count of public clonotypes among KD or KDCAL individuals against the permuted background; NC remains the named comparison group"
+  diversity:
+    - "Shannon entropy"
+    - "clonality = 1 - normalized Shannon entropy"
+    - "top-10 clone fraction"
+  gene_and_isotype:
+    - "IGHV usage fractions"
+    - "IgA and IgG fractions among IGH clones with an assigned constant region"
+    fdr: "BH within the Pilot B gene or isotype family"
+  interpretation_gate:
+    single_antigen_support: "public CDR3 sharing higher than the permutation background"
+    superantigen_or_polyclonal: "V-gene bias without public CDR3, or neither public CDR3 nor V-gene bias"
+    unidentifiable: "library gate failure, missing CDR3 calls, or NC phenotype undecoded for a healthy-versus-disease claim"
+
+herv:
+  status: "unidentifiable"
+  reason: "the request title mentions HERV, but no HERV assay, negative control, or output rule was specified; no HERV scan is run in this round"
+
+reporting:
+  required_tables:
+    - "outputs/tables/m5_pilot_pathogen_scan.csv"
+    - "outputs/tables/m5_pilot_sample_manifest.csv"
+    - "outputs/tables/m5_bcr_public_clonotypes.csv"
+  ledger: "all kitome exclusions, taxa failing FDR, unidentifiable contrasts, and BCR null results are entered in outputs/negative_and_null_ledger.csv"
+  matrix: "outputs/causal_discovery_matrix.md gains Pilot A and Pilot B sections with [O]/[C]/[U] labels"
+  no_causal_upgrade: "a detected taxon or a public clonotype is observational; it is not a causal pathogen claim"

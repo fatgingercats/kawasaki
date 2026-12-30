@@ -1,0 +1,16 @@
+    cap  max_expected  min_OE    none  initial_only  additional
+0  1.00        6.9184  1.1563  0.0000        0.0000      0.4942
+1  0.50        6.9184  1.1563  0.0000        0.0000      0.4942
+2  0.25        6.4743  1.2357  0.1859        0.0000      0.2500
+3  0.15        5.2285  1.5301  0.1500        0.0208      0.1500
+4  0.10        4.3013  1.8599  0.1000        0.0372      0.1000
+intersection 100 [0.8395231  0.05021799]
+intersection 200 [0.86536519 0.04758998]
+intersection 300 [0.89314128 0.04476529]
+parental recurrent overlap 0 remaining RR range 2.48648864726575 7.075645546581732
+parental recurrent overlap 1 remaining RR range 2.1756775663575314 6.191189853259015
+parental recurrent overlap 2 remaining RR range 1.8648664854493127 5.3067341599362985
+parental recurrent overlap 3 remaining RR range 1.5540554045410937 4.422278466613582
+parental recurrent overlap 4 remaining RR range 1.243244323632875 3.537822773290866
+parental recurrent overlap 5 remaining RR range 0.9324332427246563 2.6533670799681492
+parental recurrent overlap 6 remaining RR range 0.6216221618164375 1.768911386645433

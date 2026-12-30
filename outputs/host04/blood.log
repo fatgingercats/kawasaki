@@ -1,0 +1,15 @@
+acute_genes 20751 0 feature         r        p       q
+   PRR5 -0.311910 0.000039 0.55182
+   ELL3  0.287935 0.000154 0.55182
+ KCTD17  0.284826 0.000183 0.55182
+ SEPHS2  0.279837 0.000239 0.55182
+acute_paths 1629 0                                                     feature         r        p        q      emp     maxT
+                          R-HSA-210991 Basigin interactions -0.280984 0.000225 0.366193 0.000999 0.090909
+               R-HSA-6804757 Regulation of TP53 Degradation -0.267431 0.000458 0.372647 0.001998 0.160839
+     R-HSA-198693 AKT phosphorylates targets in the nucleus -0.255508 0.000830 0.450508 0.001998 0.235764
+R-HSA-6806003 Regulation of TP53 Expression and Degradation -0.249249 0.001122 0.456795 0.002997 0.286713
+paired_paths 1629 0                                                feature         r        p        q      emp     maxT
+                     R-HSA-210991 Basigin interactions -0.211787 0.006004 0.891014 0.004995 0.712288
+                         R-HSA-1483191 Synthesis of PC -0.208794 0.006772 0.891014 0.010989 0.740260
+            R-HSA-8964043 Plasma lipoprotein clearance -0.207072 0.007252 0.891014 0.005994 0.762238
+R-HSA-198693 AKT phosphorylates targets in the nucleus -0.202846 0.008562 0.891014 0.009990 0.805195

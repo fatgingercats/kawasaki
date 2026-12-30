@@ -1,0 +1,17 @@
+         set  measured                     comparison   delta      p
+          II        96                            all  1.5566 0.0012
+          II        96                        treated  1.3810 0.0182
+          II        96                      untreated  1.7321 0.0030
+          II        96 leukocyte_residual_descriptive  0.1253 0.6794
+           I        73                            all  1.2993 0.0087
+           I        73                        treated  0.9755 0.0879
+           I        73                      untreated  1.6231 0.0091
+           I        73 leukocyte_residual_descriptive  0.0555 0.8830
+     overlap        28                            all  1.4125 0.0033
+     overlap        28                        treated  1.2716 0.0303
+     overlap        28                      untreated  1.5535 0.0061
+     overlap        28 leukocyte_residual_descriptive -0.0329 0.9152
+II_noHLA_noI        59                            all  1.4995 0.0017
+II_noHLA_noI        59                        treated  1.2704 0.0303
+II_noHLA_noI        59                      untreated  1.7285 0.0030
+II_noHLA_noI        59 leukocyte_residual_descriptive  0.1472 0.6636

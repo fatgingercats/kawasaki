@@ -1,0 +1,13 @@
+contrast,endpoint,young_c,young_n,old_c,old_n,rr_coronary,rr_valve,ratio_cor_over_valve,ci95_low_cons,ci95_high_cons
+Wave28: <1y vs 1-4y (primary),small,472,4909,980,19639,1.927,0.801,2.404,1.785,3.24
+Wave28: <1y vs 1-4y (primary),medium_plus,116,4909,150,19639,3.094,0.801,3.861,2.671,5.579
+Wave28: <1y vs 1-4y (primary),giant,10,4909,18,19639,2.223,0.801,2.773,1.22,6.305
+Wave28: <1y vs 1-4y (primary),any_cal,589,4909,1135,19639,2.076,0.801,2.591,1.93,3.478
+Wave28: <1y vs >=1y (ALL older),small,472,4909,1244,24694,1.909,0.779,2.45,1.83,3.28
+Wave28: <1y vs >=1y (ALL older),medium_plus,116,4909,250,24694,2.334,0.779,2.996,2.111,4.25
+Wave28: <1y vs >=1y (ALL older),giant,10,4909,32,24694,1.572,0.779,2.018,0.943,4.316
+Wave28: <1y vs >=1y (ALL older),any_cal,589,4909,1499,24694,1.977,0.779,2.537,1.902,3.384
+Wave28: 0-2y vs >=3y (nearest to <2 vs >=2),small,1105,17278,611,12325,1.29,0.816,1.581,1.281,1.951
+Wave28: 0-2y vs >=3y (nearest to <2 vs >=2),medium_plus,206,17278,160,12325,0.918,0.816,1.125,0.852,1.485
+Wave28: 0-2y vs >=3y (nearest to <2 vs >=2),giant,18,17278,24,12325,0.535,0.816,0.655,0.346,1.242
+Wave28: 0-2y vs >=3y (nearest to <2 vs >=2),any_cal,1317,17278,771,12325,1.218,0.816,1.493,1.215,1.834

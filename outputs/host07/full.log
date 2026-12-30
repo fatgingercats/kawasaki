@@ -1,0 +1,19 @@
+               jas   mean_rate
+region                        
+Chubu     0.017700  248.146970
+Chugoku   0.017680  255.100000
+Hokuriku  0.016825  254.402273
+Kanto     0.018100  279.614286
+Kinki     0.016214  273.203247
+Kyushu    0.017686  237.950649
+Okinawa   0.023500  162.300000
+Shikoku   0.016175  259.203409
+Tohoku    0.018783  229.384848
+Tokai     0.017650  253.052273
+      set period measure  within  rr_per_001        r  empirical_p  raw_rho
+    all46    all     jas   False     0.93921 -0.52336      0.00052 -0.33112
+    all46    all     jas    True     0.89082 -0.37168      0.03758 -0.33112
+   main45    all     jas   False     0.94821 -0.35589      0.01576 -0.28558
+   main45    all     jas    True     0.89082 -0.37168      0.03558 -0.28558
+holdout34    all     jas   False     0.99826 -0.01008      0.95472  0.05731
+holdout34    all     jas    True     0.91616 -0.27087      0.22142  0.05731

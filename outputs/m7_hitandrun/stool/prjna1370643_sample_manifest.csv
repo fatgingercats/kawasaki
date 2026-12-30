@@ -1,0 +1,13 @@
+acc,group,title,qc_reads,sagt_hits,elapsed
+SRR36387383,KD,Metagenome of Human Feces: KD-Rep29,1093154,12,521.6
+SRR36387384,KD,Metagenome of Human Feces: KD-Rep31,259334,3,182.4
+SRR36387385,KD,Metagenome of Human Feces: KD-Rep30,483994,16,270.4
+SRR36387394,KD,Metagenome of Human Feces: KD-Rep19,371804,7,422.8
+SRR36387395,KD,Metagenome of Human Feces: KD-Rep18,661272,62,182.2
+SRR36387380,Control,Metagenome of Human Feces: Con-Rep10,226850,5,93.5
+SRR36387382,Control,Metagenome of Human Feces: Con-Rep8,1079288,17,258.3
+SRR36387393,Control,Metagenome of Human Feces: Con-Rep7,357190,10,109.7
+SRR36387412,Control,Metagenome of Human Feces: Con-Rep43,2358764,28,923.3
+SRR36387413,Control,Metagenome of Human Feces: Con-Rep42,2999956,11,712.3
+SRR36387414,Control,Metagenome of Human Feces: Con-Rep41,882668,21,872.9
+SRR36387416,Control,Metagenome of Human Feces: Con-Rep40,1085898,23,693.3

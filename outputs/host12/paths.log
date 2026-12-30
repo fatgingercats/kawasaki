@@ -1,0 +1,16 @@
+                                          path            id  used  total  phase term    beta      p  q_all  q_panel
+                            Complement cascade  R-HSA-166658    55    155 artery   KD  0.2936 0.5851 0.9976   0.6501
+                    Interferon gamma signaling  R-HSA-877300    94     99 artery   KD  1.5404 0.0012 0.1243   0.0124
+                       Interleukin-1 signaling R-HSA-9020702    99    102 artery   KD -0.6351 0.2351 0.9976   0.4967
+                       Interleukin-6 signaling R-HSA-1059683    11     11 artery   KD  0.1153 0.8393 0.9976   0.8393
+                      Neutrophil degranulation R-HSA-6798695   454    478 artery   KD  0.6155 0.2533 0.9976   0.4967
+Platelet activation, signaling and aggregation   R-HSA-76002   252    262 artery   KD  0.5166 0.3371 0.9976   0.4967
+        Signaling by the B Cell Receptor (BCR)  R-HSA-983705   101    177 artery   KD  0.4685 0.3880 0.9976   0.4967
+                                 TCR signaling  R-HSA-202403    99    113 artery   KD  0.7143 0.1786 0.9976   0.4967
+                        The NLRP3 inflammasome  R-HSA-844456    16     17 artery   KD  0.7001 0.1888 0.9976   0.4967
+                   Toll-like Receptor Cascades  R-HSA-168898   166    174 artery   KD  0.4565 0.3974 0.9976   0.4967
+                    path            id  used  total  phase  term    beta      p  q_all  q_panel
+      Complement cascade  R-HSA-166658    55    155  acute     r  0.3080 0.0316 0.9976   0.9988
+ Interleukin-6 signaling R-HSA-1059683    11     11  acute     r  0.2751 0.0790 0.9976   0.9988
+Neutrophil degranulation R-HSA-6798695   454    478  acute     r  0.1985 0.1421 0.9976   0.9988
+  The NLRP3 inflammasome  R-HSA-844456    16     17 change aneur -0.4181 0.1498 0.9976   0.9988

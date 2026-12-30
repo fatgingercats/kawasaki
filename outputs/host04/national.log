@@ -1,0 +1,40 @@
+363bcd8bc84fb8cdd0c364d71e726ed81a13ca808e793e1eef90c150d0ecdb8d
+presentation 1980 [4900, 267, 26, 2, 1, 296]
+acute 2047 [4909, 472, 106, 10, 1, 589]
+month 2109 [4863, 163, 48, 10, 1, 222]
+valve_first 2173 [4910, 34, 5, 0]
+valve_acute 2212 [4919, 60, 6, 0]
+valve_month 2252 [4899, 14, 2, 0]
+IVIG_failure_relapse 1653 [4755, 3755, 496, 504, 1000]
+                   phase endpoint  ...  exclude_atyp_min        q
+0           presentation      all  ...           0.89886  0.00000
+3           presentation    large  ...               NaN  0.01167
+6           presentation    giant  ...               NaN  0.72567
+9                  acute      all  ...           1.46530  0.00000
+12                 acute    large  ...               NaN  0.00000
+15                 acute    giant  ...               NaN  0.09224
+18                 month      all  ...           0.69082  0.00000
+21                 month    large  ...               NaN  0.00000
+24                 month    giant  ...               NaN  0.00524
+27           valve_first    valve  ...               NaN  0.50648
+30           valve_acute    valve  ...               NaN  0.18887
+33           valve_month    valve  ...               NaN  0.18887
+36  IVIG_failure_relapse      all  ...               NaN  0.00327
+
+[13 rows x 10 columns]
+by day4 [0.73615899 0.55900182 0.5365331  0.52293578] day8+ [0.02636382 0.04485755 0.06256696 0.11926606]
+by day4 [0.57001682 0.38660547 0.25445236 0.20448878] day8+ [0.04163162 0.06431254 0.10774711 0.21197007]
+           phase     exclusion  age_index  lower_rate  upper_ref  lower_RR
+0   presentation     visit_le7          0     0.03583    0.04173   0.85855
+3   presentation  exclude_atyp          0     0.03616    0.03906   0.92585
+6   presentation          both          0     0.01069    0.04092   0.26112
+9   presentation     visit_le4          0     0.00000    0.06787   0.00000
+12         acute     visit_le7          0     0.09540    0.06870   1.38858
+15         acute  exclude_atyp          0     0.09705    0.05772   1.68147
+18         acute          both          0     0.07181    0.06048   1.18741
+21         acute     visit_le4          0     0.00000    0.11693   0.00000
+24         month     visit_le7          0     0.03228    0.03120   1.03465
+27         month  exclude_atyp          0     0.02307    0.03008   0.76681
+30         month          both          0     0.00938    0.03152   0.29764
+33         month     visit_le4          0     0.00000    0.05305   0.00000
+analytic check 0.07138277409702928 0.06047654663959825 1.1803381321097122

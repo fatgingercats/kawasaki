@@ -1,0 +1,26 @@
+B ['MS4A1', 'CD79A', 'CD79B', 'CD19', 'CD22']
+plasma ['MZB1', 'XBP1', 'SDC1', 'TNFRSF17']
+T ['CD3D', 'CD3E', 'CD2', 'TRAC', 'CD247']
+myeloid ['LYZ', 'CD14', 'CSF1R', 'AIF1', 'TYROBP']
+neutrophil ['S100A8', 'S100A9', 'FCGR3B', 'CEACAM8', 'CSF3R']
+endothelium ['VWF', 'CDH5', 'KDR', 'EMCN']
+muscle ['MYH11', 'ACTA2', 'TAGLN', 'CNN1', 'SMTN']
+matrix ['COL1A1', 'COL3A1', 'COL1A2', 'DCN', 'LUM']
+platelet ['PF4', 'PPBP', 'GP9', 'ITGA2B', 'GP1BA']
+  endpoint      feature    effect         p         q
+2     wall            T  1.000000  0.001446  0.006570
+0     wall            B  1.000000  0.001460  0.006570
+3     wall      myeloid  0.910714  0.009155  0.024040
+1     wall       plasma  0.901786  0.010684  0.024040
+7     wall       matrix  0.785714  0.072849  0.131128
+8     wall     platelet  0.767857  0.093338  0.140006
+5     wall  endothelium  0.303571  0.223899  0.287870
+4     wall   neutrophil  0.678571  0.270731  0.304573
+6     wall       muscle  0.410714  0.602524  0.602524
+muscle -1.0936835587966502 MannwhitneyuResult(statistic=np.float64(11.0), pvalue=np.float64(0.054079254079254076))
+endothelium -0.557643993179231 MannwhitneyuResult(statistic=np.float64(16.0), pvalue=np.float64(0.1892773892773893))
+matrix -2.7371167187136782 MannwhitneyuResult(statistic=np.float64(2.0), pvalue=np.float64(0.0012432012432012432))
+myeloid -4.2160682025299 MannwhitneyuResult(statistic=np.float64(1.0), pvalue=np.float64(0.0006216006216006216))
+B relative myeloid MannwhitneyuResult(statistic=np.float64(23.0), pvalue=np.float64(0.6125874125874127))
+T relative myeloid MannwhitneyuResult(statistic=np.float64(31.0), pvalue=np.float64(0.778865578865579))
+plasma relative myeloid MannwhitneyuResult(statistic=np.float64(20.0), pvalue=np.float64(0.39689199689199695))

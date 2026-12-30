@@ -1,0 +1,4 @@
+atlas,young,ref,n_y,n_ref,diff,p
+hill2022,infant_<1y,child_3_17y,4,7,0.9881721999999995,0.1
+sim2021_normal,child_4_14y,adult,3,3,2.3459518666666668,0.2
+sim2021_normal,fetal,adult,3,3,1.6098246,0.4

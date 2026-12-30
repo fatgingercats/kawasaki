@@ -1,0 +1,38 @@
+atlas,cell,age,n,mean,median
+hill2022,all_vascular_EC,child_3_17y,9,1.2845469255555555,1.3329989
+hill2022,all_vascular_EC,infant_<1y,4,0.975667815,1.16369433
+hill2022,arterial_EC_sub,child_3_17y,9,0.78630511,0.94601995
+hill2022,arterial_EC_sub,infant_<1y,4,1.4262432999999999,1.67177105
+hill2022,endocardial cell,child_3_17y,8,3.6364424250000003,3.81616365
+hill2022,endocardial cell,infant_<1y,4,2.482285725,2.53054475
+hill2022,endothelial cell,child_3_17y,9,1.3762542144444445,1.4116224
+hill2022,endothelial cell,infant_<1y,4,0.234097475,0.0
+hill2022,fibroblast of cardiac tissue,child_3_17y,9,7.251808577777778,7.4363065
+hill2022,fibroblast of cardiac tissue,infant_<1y,4,7.631031999999999,7.5482945
+hill2022,macrophage,child_3_17y,9,2.8623678444444445,3.0927804
+hill2022,macrophage,infant_<1y,4,2.26028715,2.19477915
+hill2022,pericyte,child_3_17y,9,7.304591744444445,7.307415
+hill2022,pericyte,infant_<1y,4,8.620763375,8.564595950000001
+hill2022,vascular associated smooth muscle cell,child_3_17y,7,4.640130628571429,4.331715
+hill2022,vascular associated smooth muscle cell,infant_<1y,4,6.2692828,6.34735845
+sim2021_normal,endothelial cell,adult,3,3.197922533333333,3.500745
+sim2021_normal,endothelial cell,child_4_14y,3,3.821543333333333,4.05736
+sim2021_normal,endothelial cell,fetal,3,4.592572133333333,4.717678
+sim2021_normal,fibroblast,adult,3,7.656287566666666,7.729415
+sim2021_normal,fibroblast,child_4_14y,3,7.375972,7.408754
+sim2021_normal,fibroblast,fetal,3,8.05738,8.117992
+sim2021_normal,smooth muscle cell,adult,3,4.769159599999999,4.5204654
+sim2021_normal,smooth muscle cell,child_4_14y,3,6.8347959000000005,6.482977
+sim2021_normal,smooth muscle cell,fetal,3,6.7800766333333335,6.7313724
+fetal_adult_normal,VSMC,adult_normal,6,4.956403383333334,4.73119615
+fetal_adult_normal,VSMC,developing_normal,7,5.497587185714287,5.516661
+fetal_adult_normal,arterial_EC,adult_normal,6,2.03066025,2.32291135
+fetal_adult_normal,arterial_EC,developing_normal,7,1.7620400857142857,1.897952
+fetal_adult_normal,capillary_EC,adult_normal,6,3.525533083333333,3.9866593
+fetal_adult_normal,capillary_EC,developing_normal,7,1.917307867142857,1.6486167
+fetal_adult_normal,endocardial_EC,adult_normal,6,2.1666481333333336,2.3283654499999997
+fetal_adult_normal,endocardial_EC,developing_normal,7,1.7220573285714287,1.9667125
+fetal_adult_normal,other_EC,adult_normal,6,2.8606243499999997,3.81424475
+fetal_adult_normal,other_EC,developing_normal,7,1.789785842857143,1.2194061
+fetal_adult_normal,venous_EC,adult_normal,6,1.7344552166666667,1.56495
+fetal_adult_normal,venous_EC,developing_normal,6,0.4906300333333333,0.0

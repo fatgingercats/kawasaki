@@ -1,0 +1,128 @@
+query_label,accession_id,disease_trait,pubmed_id,initial_sample_size,replication_sample_size,snp_count,full_summary_stats_available,cohort,efo_traits
+kd_disease_trait,GCST90013537,Kawasaki disease,33772158,"400 European ancestry cases, 6,101 European ancestry controls","346 European ancestry cases, 1,609 European ancestry controls",5784964.0,True,['WTCCC'],Kawasaki disease
+kd_disease_trait,GCST90014243,Kawasaki disease,33692975,"119 European ancestry cases, 6,071 European ancestry controls",NA,164395.0,True,,Kawasaki disease
+kd_disease_trait,GCST010979,Kawasaki disease,33106546,"1,276 East Asian ancestry cases, 5,086 East Asian ancestry controls","2,152 East Asian ancestry cases, 2,751 East Asian ancestry controls",6265045.0,False,,Kawasaki disease
+kd_disease_trait,GCST006809,Kawasaki disease,30304924,"296 Korean ancestry cases, 1,000 Korean ancestry controls","2,666 East Asian ancestry cases, 10,446 East Asian ancestry controls",,False,,Kawasaki disease
+kd_disease_trait,GCST004859,Kawasaki disease,28886140,"165 East Asian ancestry male cases, 84 East Asian ancestry female cases, 783 East Asian ancestry male controls, 217 East Asian ancestry female controls","705 East Asian ancestry male cases, 507 East Asian ancestry female cases, 1,484 East Asian ancestry male controls, 2,818 East Asian ancestry female controls, 64 male cases, 36 female cases, 180 male controls, 67 male controls",,False,,Kawasaki disease
+kd_disease_trait,GCST001456,Kawasaki disease,22446961,"622 Han Chinese ancestry cases, 1,107 Han Chinese ancestry controls","261 Han Chinese ancestry cases, 550 Han Chinese ancestry controls",716935.0,False,,Kawasaki disease
+kd_disease_trait,GCST001455,Kawasaki disease,22446962,"428 Japanese ancestry cases, 3,379 Japanese ancestry controls","754 Japanese ancestry cases, 947 Japanese ancestry controls",463793.0,False,,Kawasaki disease
+kd_disease_trait,GCST001322,Kawasaki disease,22081228,"405 European ancestry cases, 6,252 European ancestry controls","605 European ancestry cases and 1,349 European ancestry controls from 740 families, 135 cases and 270 controls from 135 families, 1,028 East Asian ancestry cases, 1,512 East Asian ancestry controls",494236.0,False,,Kawasaki disease
+kd_disease_trait,GCST000962,Kawasaki disease,21326860,"250 Han Chinese ancestry cases, 446 Han Chinese ancestry controls","208 Han Chinese ancestry cases, 366 Han Chinese ancestry controls",723638.0,False,,Kawasaki disease
+kd_disease_trait,GCST000939,Kawasaki disease,21221998,"186 Korean ancestry child cases, 600 Korean ancestry controls","514 East Asian ancestry child cases, 1,042 East Asian ancestry controls",641760.0,False,,Kawasaki disease
+kd_disease_trait,GCST000314,Kawasaki disease,19132087,"107 European ancestry cases, 134 European ancestry controls","583 European ancestry cases, 1,357 European ancestry controls from 583 families",223922.0,False,,Kawasaki disease
+kd_efo_trait,GCST90651339,Acute febrile mucocutaneous lymph node syndrome (Kawasaki disease) (PheCode 446.2),40465716,"244 Han Taiwanese ancestry cases, 228,546 Han Taiwanese ancestry controls",NA,14181206.0,False,['CMUH'],Kawasaki disease
+kd_efo_trait,GCST90095078,Kawasaki disease or immunoglobulin A vasculitis (pleiotropy),33993232,"402 European ancestry Kawasaki disease cases, 215 European ancestry IgAV cases, 7,538 European ancestry controls","186 East Asian ancestry Kawasaki disease cases, 600 East Asian ancestry controls, 384 IgAV European or unknown ancestry cases, 3,126 European or unknown ancestry controls",5690841.0,False,,Kawasaki disease; vasculitis
+kd_efo_trait,GCST90013537,Kawasaki disease,33772158,"400 European ancestry cases, 6,101 European ancestry controls","346 European ancestry cases, 1,609 European ancestry controls",5784964.0,True,['WTCCC'],Kawasaki disease
+kd_efo_trait,GCST90014243,Kawasaki disease,33692975,"119 European ancestry cases, 6,071 European ancestry controls",NA,164395.0,True,,Kawasaki disease
+kd_efo_trait,GCST010979,Kawasaki disease,33106546,"1,276 East Asian ancestry cases, 5,086 East Asian ancestry controls","2,152 East Asian ancestry cases, 2,751 East Asian ancestry controls",6265045.0,False,,Kawasaki disease
+kd_efo_trait,GCST006809,Kawasaki disease,30304924,"296 Korean ancestry cases, 1,000 Korean ancestry controls","2,666 East Asian ancestry cases, 10,446 East Asian ancestry controls",,False,,Kawasaki disease
+kd_efo_trait,GCST004859,Kawasaki disease,28886140,"165 East Asian ancestry male cases, 84 East Asian ancestry female cases, 783 East Asian ancestry male controls, 217 East Asian ancestry female controls","705 East Asian ancestry male cases, 507 East Asian ancestry female cases, 1,484 East Asian ancestry male controls, 2,818 East Asian ancestry female controls, 64 male cases, 36 female cases, 180 male controls, 67 male controls",,False,,Kawasaki disease
+kd_efo_trait,GCST001456,Kawasaki disease,22446961,"622 Han Chinese ancestry cases, 1,107 Han Chinese ancestry controls","261 Han Chinese ancestry cases, 550 Han Chinese ancestry controls",716935.0,False,,Kawasaki disease
+kd_efo_trait,GCST001455,Kawasaki disease,22446962,"428 Japanese ancestry cases, 3,379 Japanese ancestry controls","754 Japanese ancestry cases, 947 Japanese ancestry controls",463793.0,False,,Kawasaki disease
+kd_efo_trait,GCST001322,Kawasaki disease,22081228,"405 European ancestry cases, 6,252 European ancestry controls","605 European ancestry cases and 1,349 European ancestry controls from 740 families, 135 cases and 270 controls from 135 families, 1,028 East Asian ancestry cases, 1,512 East Asian ancestry controls",494236.0,False,,Kawasaki disease
+kd_efo_trait,GCST000962,Kawasaki disease,21326860,"250 Han Chinese ancestry cases, 446 Han Chinese ancestry controls","208 Han Chinese ancestry cases, 366 Han Chinese ancestry controls",723638.0,False,,Kawasaki disease
+kd_efo_trait,GCST000939,Kawasaki disease,21221998,"186 Korean ancestry child cases, 600 Korean ancestry controls","514 East Asian ancestry child cases, 1,042 East Asian ancestry controls",641760.0,False,,Kawasaki disease
+kd_efo_trait,GCST000314,Kawasaki disease,19132087,"107 European ancestry cases, 134 European ancestry controls","583 European ancestry cases, 1,357 European ancestry controls from 583 families",223922.0,False,,Kawasaki disease
+sepsis,GCST90103962,Sepsis,35173190,"4,840 European ancestry cases, 332,644 European ancestry controls",NA,16500000.0,False,['UKB'],sepsis
+covid,GCST90268007,COVID-19,36649279,"80 African American cases, 11 African American controls",NA,,False,['other'],COVID-19
+covid,GCST90268006,COVID-19,36649279,"124 European ancestry cases, 57 European ancestry controls",NA,,False,['other'],COVID-19
+covid,GCST90104723,COVID-19,35224516,"1,930 South Asian, African or unknown ancestry cases, 26,140 South Asian, African or unknown ancestry controls",NA,13688038.0,False,['UKB'],COVID-19
+covid,GCST90104722,COVID-19,35224516,"563 cases, 10,446 controls",NA,12057477.0,False,['UKB'],COVID-19
+covid,GCST90104721,COVID-19,35224516,"557 African ancestry cases, 7,087 African ancestry controls",NA,15511840.0,False,['UKB'],COVID-19
+covid,GCST90104720,COVID-19,35224516,"810 South Asian ancestry cases, 8,607 South Asian ancestry controls",NA,9837337.0,False,['UKB'],COVID-19
+covid,GCST90104719,COVID-19,35224516,"7,784 European ancestry male cases, 202,167 European ancestry male controls",NA,9738712.0,False,['UKB'],COVID-19
+covid,GCST90104718,COVID-19,35224516,"8,767 European ancestry female cases, 240,532 European ancestry female controls",NA,9739651.0,False,['UKB'],COVID-19
+covid,GCST90104717,COVID-19,35224516,"16,551 European ancestry cases, 442,699 European ancestry controls",NA,9739344.0,False,['UKB'],COVID-19
+covid,GCST90104716,COVID-19,35224516,"241 African ancestry male cases, 3,044 African ancestry male controls, 7,784 European ancestry male cases, 202,167 European ancestry male controls, 459 South Asian ancestry male cases, 4,627 South Asian ancestry male controls, 240 male cases, 4,529 male controls",NA,9846957.0,False,['UKB'],COVID-19
+covid,GCST90104715,COVID-19,35224516,"316 African ancestry female cases, 4,043 African ancestry female controls, 8,767 European ancestry female cases, 240,532 European ancestry female controls, 351 South Asian ancestry female cases, 3,980 South Asian ancestry female controls, 323 female cases, 5,917 female controls",NA,9866514.0,False,['UKB'],COVID-19
+covid,GCST90104714,COVID-19,35224516,"557 African ancestry cases, 7,087 African ancestry controls, 16,551 European ancestry cases, 442,699 European ancestry controls, 810 South Asian ancestry cases, 8,607 South Asian ancestry controls, 563 cases, 10,446 controls",NA,9857262.0,False,['UKB'],COVID-19
+covid,GCST90104447,COVID-19,35264675,"462 Japanese ancestry cases, 1,193 Japanese ancestry controls, 7,885 cases, 961,804 controls",NA,15167811.0,False,['NR'],COVID-19
+covid,GCST90104445,COVID-19,35264675,"462 Japanese ancestry cases, 1,193 Japanese ancestry controls",NA,15167811.0,False,['NR'],COVID-19
+covid,GCST90151687,COVID-19,36051697,"498 African American cases, 1,533 African American controls, 271 European ancestry cases, 855 European ancestry controls",NA,3854317.0,False,,COVID-19
+covid,GCST90128540,COVID-19,36051697,"271 European ancestry cases, 855 European ancestry controls",NA,486109.0,True,,COVID-19
+covid,GCST90128539,COVID-19,36051697,"498 African American cases, 1,533 African American controls",NA,367556.0,True,,COVID-19
+covid,GCST90137496,COVID-19,35927536,"87 Han Chinese ancestry symptomatic cases, 85 Han Chinese ancestry close contact controls",NA,194883.0,False,,COVID-19
+covid,GCST90103489,COVID-19,35222515,"2,497 Hispanic cases, 41,100 Hispanic controls",NA,,False,['MVP'],COVID-19
+covid,GCST90103488,COVID-19,35222515,"4,893 Black cases, 94,556 Black controls",NA,,False,['MVP'],COVID-19
+covid,GCST90103487,COVID-19,35222515,"11,778 European ancestry cases, 357,198 European ancestry controls",NA,,False,['MVP'],COVID-19
+covid,GCST90103486,COVID-19,35222515,"11,778 European ancestry cases, 357,198 European ancestry controls, 4,893 Black cases, 94,556 Black controls, 2,497 Hispanic cases, 41,100 Hispanic controls",NA,,False,['MVP'],COVID-19
+covid,GCST90093364,COVID-19,34115965,"1,146 African ancestry cases, 21,959 African ancestry controls, 88 Admixed American cases, 1,307 Admixed American controls, 80 East Asian ancestry cases, 2,085 East Asian ancestry controls, 18,920 European ancestry cases, 530,629 European ancestry controls, 718 South Asian ancestry cases, 9,225 South Asian ancestry controls",NA,7000000.0,False,"['GHS', 'UKB', 'PMB']",COVID-19
+covid,GCST90094644,COVID-19,35410379,"3,742 European ancestry cases, 79,430 European ancestry controls, 1,118 Hispanic or Latin American cases, 10,349 Hispanic or Latin American controls, 513 African American or Afro-Caribbean cases, 5,248 African American or Afro-Caribbean controls",NA,8187660.0,True,['AncestryDNA'],COVID-19
+covid,GCST90101761,COVID-19,35013560,"191 Thai ancestry cases, 31 Thai ancestry controls",NA,558132.0,False,,COVID-19
+covid,GCST012399,COVID-19,33949668,"3,288 European ancestry cases, 676,840 European ancestry controls",NA,8424883.0,False,,COVID-19
+covid,GCST013099,COVID-19,33201886,"846 European ancestry cases, 375,921 European ancestry controls, 66 African ancestry cases, 8,214 African ancestry controls, 56 Asian ancestry cases, 11,960 Asian ancestry controls",NA,9303138.0,False,,COVID-19
+covid,GCST013098,COVID-19,33201886,"56 Asian ancestry cases, 11,960 Asian ancestry controls ",NA,6029896.0,False,,COVID-19
+covid,GCST013097,COVID-19,33201886,"66 African ancestry cases, 8,214 African ancestry controls ",NA,5074382.0,False,,COVID-19
+covid,GCST013096,COVID-19,33201886,"846 European ancestry cases, 375,921 European ancestry controls",NA,9250219.0,False,,COVID-19
+jia,GCST90502824,Juvenile idiopathic arthritis,38317060,"4,550 European ancestry cases, 18,446 European ancestry controls",NA,,False,['NR'],juvenile idiopathic arthritis
+nc_bmd,GCST90014022,Bone mineral density,34017140,"365,403 British ancestry individuals",NA,11914699.0,True,['UKB'],bone tissue density
+nc_bmd,GCST90090979,Bone mineral density,31903547,"14,489 individuals","217,822 individuals",6879267.0,False,['NR'],bone tissue density
+nc_bmd,GCST011559,Bone mineral density,32929176,"8,508 European ancestry individuals, 1,539 Han Chinese ancestry individuals, 843 African American individuals, 445 Hispanic individuals","215,234 European ancestry individuals",12061510.0,False,,bone tissue density
+nc_bmd,GCST011789,Bone mineral density,32970232,"9,618 European ancestry individuals, 1,539 Han Chinese ancestry individuals, 843 African American individuals, 445 Hispanic individuals","up to 500,000 European ancestry individuals",12061510.0,False,,bone tissue density
+nc_bmd,GCST009377,Bone mineral density,31790847,"1,030 Hispanic or Latin American children",NA,1100000.0,False,,volumetric bone mineral density
+nc_bmd,GCST002276,Bone mineral density,24249740,"5,833 European ancestry females, 2,639 European ancestry males, 784 Han Chinese ancestry females, 763 Han Chinese ancestry males, 712 African American females, 409 Hispanic females"," 7,010 European ancestry females, 3,772 European ancestry males, 2,980 East Asian ancestry females, 2,159 East Asian ancestry males ",5842825.0,False,,bone tissue density
+nc_bmd,GCST002011,Bone mineral density,23644456,"4,931 European ancestry cases, 69,034 European ancestry controls",NA,30600000.0,False,,bone tissue density
+nc_bmd,GCST001962,Bone mineral density,23572186,"5,866 European ancestry individuals",715 Mexican American individuals,,False,,bone tissue density
+nc_bmd,GCST001870,Bone mineral density,23437003," up to 5,878 European ancestry individuals","up to 1,052 European ancestry individuals",2401124.0,False,,bone tissue density
+nc_bmd,GCST001594,Bone mineral density,22792070,"1,834 European ancestry children, 825 children ","11,052 European ancestry individuals",3021329.0,False,,bone tissue density
+nc_bmd,GCST001050,Bone mineral density,21533022,"900 European ancestry female individuals with low hip bone mineral density, 1,055 European ancestry female individuals with high hip bone mineral density","20,898 European ancestry female individuals",2543887.0,False,,bone tissue density
+nc_bmd,GCST000877,Bone mineral density,21124946,"1,934 European ancestry individuals","Up to 3,835 European ancestry individuals",2417199.0,False,,bone tissue density
+nc_bmd,GCST000598,Bone mineral density,20164292,"1,524 European ancestry female individuals from 762 sibships",669 African American female individuals from 383 sibships,547971.0,False,,bone tissue density
+nc_bmd,GCST000572,Bone mineral density,20096396,785 Han Chinese ancestry extreme high and low BMD female individuals,"264 Han Chinese ancestry High BMD individuals, 456 Han Chinese ancestry Low BMD individuals, 3,465 Han Chinese ancestry individuals, 13,913 European ancestry individuals",488853.0,False,,bone tissue density
+nc_bmd,GCST000515,Bone mineral density,19874204,983 European ancestry individuals,"2,557 European ancestry individuals from 750 families",342854.0,False,,bone tissue density
+nc_bmd,GCST000347,Bone mineral density,19249006,"1,000 European ancestry individuals","4,925 European ancestry individuals, 350 Chinese ancestry hip fracture cases, 350 Chinese ancestry hip fracture controls, 2,955 Chinese ancestry individuals, 908 West African ancestry males",379319.0,False,,bone tissue density
+nc_bmd,GCST000325,Bone mineral density,19181680,"1,418 European ancestry children, 134 European ancestry adult individuals","3,875 European ancestry children",315807.0,False,,bone tissue density
+nc_bmd,GCST000182,Bone mineral density,18455228,"2,094 European ancestry female individuals","6,463 European ancestry individuals",314075.0,False,,bone tissue density
+nc_bmd,GCST000092,Bone mineral density,17903296,"Up to 1,141 individuals from 241 families
+",NA,70897.0,False,,bone tissue density
+nc_myopia,GCST90134549,Myopia,35841873,"27,993 European ancestry cases, 36,275 European ancestry controls",NA,8935901.0,False,['UKB'],Myopia
+nc_myopia,GCST012379,Myopia,34241624,"295 African American cases, 100 African American controls, 132 African American individuals ",NA,98631.0,False,,Myopia
+nc_myopia,GCST003997,Myopia,27182965,"106,086 European ancestry cases, 85,757 European ancestry controls",NA,13762925.0,False,,Myopia
+nc_myopia,GCST002615,Myopia,25233373,"3,923 European ancestry cases, 11,696 European ancestry controls","1,410 European ancestry cases, 2,921 cases, 3,171 European ancestry controls, 998 controls",3397980.0,False,,Myopia
+nc_fracture,GCST90081484,Fracture,34662886,"27,850 European ancestry cases, 328,502 European ancestry controls",NA,482745.0,True,['UKB'],bone fracture
+nc_fracture,GCST90568459,Fracture,41206123,"35,192 European ancestry cases, 317,599 European ancestry controls",NA,5960673.0,True,['UKB'],bone fracture
+nc_fracture,GCST90038703,Fracture,33959723,"8,844 cases, 475,754 controls",NA,9886868.0,True,['UKB'],bone fracture
+nc_fracture,GCST006980,Fracture,30598549,"53,184 British ancestry cases, 373,611 British ancestry controls","367,900 European ancestry cases, 363,919 European ancestry controls",13977204.0,True,,bone fracture
+nc_fracture,GCST006422,Fracture,30158200,"37,857 European or East Asian ancestry cases, 227,116 European or East Asian ancestry controls","18,779 European, East Asian or other ancestry cases, 32,078 European, East Asian or other ancestry controls",2539801.0,False,,bone fracture
+nc_fracture,GCST006423,Fracture,30158200,"37,857 European or East Asian cases, 227,116 European or East Asian controls","147,200 European ancestry cases, 150,085 European ancestry controls",2539801.0,False,,bone fracture
+exp_crp,GCST90018950,C-reactive protein,34594039,"353,466 European ancestry individuals, 83,025 East Asian ancestry individuals",NA,20529698.0,True,"['BBJ', 'UKB']",c-reactive protein measurement
+exp_crp,GCST90018730,C-reactive protein,34594039,"83,025 East Asian ancestry individuals",NA,13470202.0,True,['BBJ'],c-reactive protein measurement
+exp_crp,GCST002086,C-reactive protein,23844046,"2,179 Chinese ancestry individuals, 2,275 Malay ancestry individuals, 2,238 Asian Indian ancestry individuals",NA,1745429.0,False,,c-reactive protein measurement
+exp_crp,GCST001650,C-reactive protein,22939635,"8,280 African American female individuals, 3,548 Hispanic female individuals","3,787 African American female individuals, 3,548 Hispanic female individuals, 5,656 European ancestry individuals",2203609.0,False,,c-reactive protein measurement
+exp_crp,GCST001472,C-reactive protein,22492993,837 African American individuals,486 West African ancestry individuals,2366856.0,False,,c-reactive protein measurement
+exp_crp,GCST001093,C-reactive protein,21647738,"1,709 Filipino ancestry female individuals",NA,2073674.0,False,,c-reactive protein measurement
+exp_crp,GCST000933,C-reactive protein,21196492,"10,112 Japanese ancestry individuals","2,742 Japanese ancestry individuals",477784.0,False,,c-reactive protein measurement
+exp_crp,GCST000430,C-reactive protein,19567438,"17,967 European ancestry and Indian Asian ancestry individuals ","13,615 European ancestry and Indian Asian ancestry Individuals",1400000.0,False,,c-reactive protein measurement
+exp_crp,GCST000178,C-reactive protein,18439548,"6,345 European ancestry female individuals",NA,336108.0,False,,c-reactive protein measurement
+exp_crp,GCST000179,C-reactive protein,18439552,909 European ancestry individuals,"5,106 European ancestry individuals",317000.0,False,,c-reactive protein measurement
+exp_ldl,GCST90558109,LDL cholesterol,39939757,"5,996 Greenlandic Inuit ancestry individuals",NA,1600000.0,False,['NR'],low density lipoprotein cholesterol measurement
+exp_ldl,GCST90558105,LDL cholesterol,39939757,"5,996 Greenlandic Inuit ancestry individuals",NA,1600000.0,False,['NR'],low density lipoprotein cholesterol measurement
+exp_ldl,GCST90018961,LDL cholesterol,34594039,"343,621 European ancestry individuals, 72,866 East Asian ancestry individuals",NA,20521447.0,True,"['BBJ', 'UKB']",low density lipoprotein cholesterol measurement
+exp_ldl,GCST90018741,LDL cholesterol,34594039,"72,866 East Asian ancestry individuals",NA,13461863.0,True,['BBJ'],low density lipoprotein cholesterol measurement
+exp_ldl,GCST007848,LDL cholesterol,24507774,"up to 42,208 European ancestry individuals, up to 14,330 African ancestry individuals ",NA,247644.0,False,,low density lipoprotein cholesterol measurement
+exp_ldl,GCST006612,LDL cholesterol,30275531,"215,551 European ancestry individuals, 57,332 African American individuals, 24,743 Hispanic individuals","Up to 319,677 individuals",31400000.0,False,,low density lipoprotein cholesterol measurement
+exp_ldl,GCST006471,LDL cholesterol,29404214,"1,017 Yoruban ancestry individuals, 1,765 Filipino ancestry individuals ","188,577 European and other ancestry individuals",4454201.0,False,,low density lipoprotein cholesterol measurement
+exp_ldl,GCST006307,LDL cholesterol,29404214,"1,017 Yoruban ancestry individuals, 1,765 Filipino ancestry individuals",NA,12553142.0,True,,low density lipoprotein cholesterol measurement
+exp_ldl,GCST005068,LDL cholesterol,28887542,"up to 5,574 European ancestry women, up to 4,387 European ancestry men","9,888 European ancestry individuals, 16,013 individuals",23756480.0,True,,low density lipoprotein cholesterol measurement
+exp_ldl,GCST003662,LDL cholesterol,27036123,"40,473 European ancestry individuals, 689 East Asian ancestry individuals, 6,237 African American individuals, 1,381 Hispanic individuals","60,078 European ancestry individuals, 9,729 Indian Asian ancestry individuals, 2,679 African American/Afro-Caribbean individuals",,False,,low density lipoprotein cholesterol measurement
+exp_ldl,GCST008988,LDL cholesterol,26160806,"3,681 individuals",NA,101597.0,False,,low density lipoprotein cholesterol measurement
+exp_ldl,GCST003303,LDL cholesterol,26780889,"4,383 Mexican ancestry individuals","7,876 Latin American/Hispanic individuals,  European ancestry individuals (Global Lipids Genetics Consortium et al, 2013)",370268.0,False,,low density lipoprotein cholesterol measurement
+exp_ldl,GCST003216,LDL cholesterol,26582766,"8,344 Han Chinese ancestry individuals","14,739 Han Chinese ancestry individuals",2573667.0,False,,low density lipoprotein cholesterol measurement
+exp_ldl,GCST002898,LDL cholesterol,25961943,"up 62,166 European ancestry individuals",NA,9657952.0,False,,low density lipoprotein cholesterol measurement
+exp_ldl,GCST000975,LDL cholesterol,21347282,"7,565 African American individuals","3,789 African American and Afro-Caribbean individuals",2740000.0,False,,low density lipoprotein cholesterol measurement
+exp_ldl,GCST002220,LDL cholesterol,24097068,"94,595 European ancestry individuals","up to 4,420 African ancestry individuals",,False,,low density lipoprotein cholesterol measurement
+exp_ldl,GCST002222,LDL cholesterol,24097068,"94,595 European ancestry individuals","93,982 European ancestry individuals",,True,,low density lipoprotein cholesterol measurement
+exp_ldl,GCST002042,LDL cholesterol,23726366,"7,861 African American individuals, 3,425 Hispanic individuals","7,138 African American individuals",,False,,lipid measurement
+exp_ldl,GCST001645,LDL cholesterol,23067351,"1,249 African American individuals",NA,910341.0,False,,low density lipoprotein cholesterol measurement
+exp_ldl,GCST000759,LDL cholesterol,20686565,"95,454 European ancestry individuals",NA,2600000.0,True,,low density lipoprotein cholesterol measurement
+exp_ldl,GCST001262,LDL cholesterol,21977987,"5,244 European ancestry individuals","10,754 individuals",2500000.0,False,,low density lipoprotein cholesterol measurement
+exp_ldl,GCST000866,LDL cholesterol,21059979,841 Amish individuals,663 Amish inidividuals,369241.0,False,,low density lipoprotein cholesterol measurement
+exp_ldl,GCST000807,LDL cholesterol,20864672,"up to 17,723 European ancestry individuals","up to 37,774 European ancestry individuals, up to 9,665 Indian Asian ancestry individuals",2155369.0,False,,low density lipoprotein cholesterol measurement
+exp_ldl,GCST000287,LDL cholesterol,19060906,"19,840 European ancestry individuals","Up to 20,623 European ancestry individuals",2600000.0,False,,low density lipoprotein cholesterol measurement
+exp_ldl,GCST000282,LDL cholesterol,19060911,"17,083 European ancestry individuals, 714 Orcadian individuals",NA,600000.0,False,,low density lipoprotein cholesterol measurement
+exp_ldl,GCST000283,LDL cholesterol,19060910,"4,763 Northern Finnish founder individuals",NA,329091.0,False,,low density lipoprotein cholesterol measurement
+exp_ldl,GCST000234,LDL cholesterol,18802019,"2,346 Micronesian ancestry individuals",NA,500000.0,False,,low density lipoprotein cholesterol measurement
+exp_ldl,GCST000131,LDL cholesterol,18179892,"1,955 European ancestry hypertensive individuals","2,033 European ancestry individuals from 519 families, 1,461 European ancestry twins",400496.0,False,,low density lipoprotein cholesterol measurement
+exp_ldl,GCST000132,LDL cholesterol,18193043,"8,589 European ancestry individuals","12,981 European ancestry individuals",2261000.0,False,,low density lipoprotein cholesterol measurement
+exp_ldl,GCST000134,LDL cholesterol,18193044,"2,758 European ancestry individuals","18,544 European ancestry individuals",389878.0,False,,low density lipoprotein cholesterol measurement
+exp_ldl,GCST000151,LDL cholesterol,18262040,"11,685 European ancestry individuals","Up to 4,979 European ancestry individuals",461986.0,False,,low density lipoprotein cholesterol measurement

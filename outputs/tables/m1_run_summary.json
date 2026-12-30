@@ -1,0 +1,17 @@
+{
+  "finished_at_utc": "2026-12-24T21:13:20.437946+00:00",
+  "registry_rows": 63,
+  "ncbi_counts": {
+    "geo_kd": 110,
+    "geo_misc": 22,
+    "sra_kd": 2155,
+    "sra_misc": 1568,
+    "pubmed_kd_gwas": 148
+  },
+  "gwas_kd_studies": 11,
+  "opengwas_http": 401,
+  "idwr_sample_csv_ok": 26,
+  "idwr_kawasaki_found": false,
+  "jichi_files_ok": 43,
+  "estat_app_id_present": false
+}
