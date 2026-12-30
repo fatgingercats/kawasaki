@@ -1,4 +1,4 @@
-# A Two-Arm Architecture of Kawasaki Disease: SLAMF7 Genetics and Early-Life BCG-Amplifiable CXCR3 Immunity Converging on Infant Coronary Smooth-Muscle Vulnerability (ELN/SOX17/MEOX1, Low SMAD7/NLRC5) Across 60-Year Surveillance, 13 Sequencing Projects, and Five Heart Atlases
+# A Two-Arm Model of Kawasaki Disease: SLAMF7 Genetics and Early-Life BCG/CXCR3 Immunity Converging on Infant Coronary Vulnerability (ELN/SOX17/MEOX1, Low SMAD7/NLRC5) Across 60-Year Surveillance, 13 Sequencing Projects, and Five Heart Atlases
 
 **Running Title:** Two-Arm SLAMF7/BCG/CXCR3 and Infant Coronary Vulnerability Architecture of Kawasaki Disease
 

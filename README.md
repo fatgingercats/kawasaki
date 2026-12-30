@@ -1,4 +1,4 @@
-# A Two-Arm Architecture of Kawasaki Disease: SLAMF7 Genetics and Early-Life BCG-Amplifiable CXCR3 Immunity Converging on Infant Coronary Smooth-Muscle Vulnerability (ELN/SOX17/MEOX1, Low SMAD7/NLRC5)
+# A Two-Arm Model of Kawasaki Disease: SLAMF7 Genetics and Early-Life BCG/CXCR3 Immunity Converging on Infant Coronary Vulnerability (ELN/SOX17/MEOX1, Low SMAD7/NLRC5) Across 60-Year Surveillance, 13 Sequencing Projects, and Five Heart Atlases
 
 [![Preprint](https://img.shields.io/badge/Preprint-bioRxiv%20%2F%20medRxiv%20v2-1E3A5F)](preprint_biorxiv_v2/Kawasaki_Disease_Preprint_bioRxiv_v2.pdf)
 [![License](https://img.shields.io/badge/Code%20%26%20Data-Open%20Reproducible-0D9488)](#data-and-code-availability)
@@ -11,7 +11,7 @@
 
 ## Preprint & Flagship Manuscript
 
-- **Full Manuscript PDF (v2 — 32 pages, 8 high-resolution 300-DPI figures, 6 summary tables, 49 verified references):**  
+- **Full Manuscript PDF (v2 — 35 pages, 8 high-resolution 300-DPI figures, 6 summary tables, 49 verified references):**  
   [`preprint_biorxiv_v2/Kawasaki_Disease_Preprint_bioRxiv_v2.pdf`](preprint_biorxiv_v2/Kawasaki_Disease_Preprint_bioRxiv_v2.pdf)
 - **Markdown Source:** [`preprint_biorxiv_v2/manuscript_biorxiv_v2.md`](preprint_biorxiv_v2/manuscript_biorxiv_v2.md)
 - **Supplementary Table S1 (Negative & Null Ledger):** [`preprint_biorxiv_v2/Supplementary_Table_S1_Negative_Null_Ledger.csv`](preprint_biorxiv_v2/Supplementary_Table_S1_Negative_Null_Ledger.csv)
