@@ -292,13 +292,11 @@ Across 60 years of Japanese surveillance (N = 475,529), four national BCG natura
 
 **Data and Code Availability:** All primary datasets analyzed in this study are publicly available under their original accession identifiers (GSE178491, GSE64486, GSE168732, GSE254657, GSE200743, GSE63881, GSE73461, GSE73463, GSE68004, GSE255555, GSE167028, GSE345987, GSE18606, GSE48498, GSE262098, GSE288201, GSE124218, GSE124217, GSE86627, GSE178765, DRP006594, SRP229553, SRP594059, DRP000446, DRP004680/PRJDB7117, ERP189738, PRJNA1370643, PRJDB9066, PRJNA1338940, PRJNA826467, GWAS Catalog GCST90013537 and GCST90014243, JECS kawasaki_disease_cum_4y, GTEx v8, VDJdb 2026-11-06, and CELLxGENE human heart and lung atlases). All analysis scripts, preregistered protocols, curated summary CSV tables, high-resolution figures, and Supplementary Table S1 (negative-and-null ledger) are openly available on GitHub at https://github.com/fatgingercats/kawasaki, accompanied by an archival Zenodo release bundle (`Kawasaki_Disease_TwoArm_Zenodo_v2.0.zip`) linked to the same repository. Raw full-genome JECS PheWeb summary files are not redistributed in compliance with JECS PheWeb Terms and Conditions.
 
-**Competing Interests:** The author declares no competing financial or non-financial interests.
+**Competing Interests:** The author is affiliated with Orion Biotech (三极塔生物), New Zealand, and Sanjita (Beijing) Biotechnology Co., Ltd. (三极塔（北京）生物科技有限公司), Beijing, China. Neither the author nor these companies have any diagnostic, therapeutic, or commercial products under development or planned for Kawasaki disease. The author declares no competing financial or non-financial interests.
 
-**Funding:** This work received no external funding.
+**Funding:** This work was internally funded by Orion Biotech (三极塔生物) and Sanjita (Beijing) Biotechnology Co., Ltd. (三极塔（北京）生物科技有限公司). No external public or commercial grant funding was received.
 
 **Author Contributions:** Z.W. conceived the study, designed the hypothesis-neutral audit and two-arm validation framework, oversaw all analyses, verified primary outputs, and approved the final manuscript.
-
-**AI Assistance Disclosure:** Large language model coding and analysis assistants were used to assist with bioinformatics scripting, automated statistical and adversarial quality-control audits, figure generation, and manuscript drafting; all code, statistical outputs, artifact checks, biological interpretations, and citations were verified directly against primary files and public databases by the author, who takes full responsibility for the integrity of the manuscript.
 
 ---
 ## References
