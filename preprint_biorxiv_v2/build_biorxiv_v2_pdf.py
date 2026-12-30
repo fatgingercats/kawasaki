@@ -184,9 +184,9 @@ p {
   hyphens: auto;
 }
 p.meta {
-  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "PingFang SC", "Hiragino Sans GB", Arial, sans-serif;
   font-size: 8.9pt;
-  line-height: 1.4;
+  line-height: 1.45;
   color: #334155;
   text-align: left;
   margin-bottom: 4pt;
@@ -199,10 +199,9 @@ hr {
 code {
   font-family: "Menlo", "Consolas", monospace;
   font-size: 8.4pt;
-  background: #F1F5F9;
-  padding: 0.5pt 2.5pt;
-  border-radius: 2pt;
-  color: #0F172A;
+  background: transparent;
+  padding: 0;
+  color: #1E293B;
 }
 ul, ol {
   margin-top: 3pt;

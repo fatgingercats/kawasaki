@@ -4,7 +4,7 @@
 [![License](https://img.shields.io/badge/Code%20%26%20Data-Open%20Reproducible-0D9488)](#data-and-code-availability)
 [![Zenodo](https://img.shields.io/badge/Zenodo%20Archive-Release%20DOI%20Pending-64748B)](#citation)
 
-**Author:** Zilong Wu (Orion Biotech, New Zealand; Sanjita (Beijing) Biotechnology Co., Ltd., China)  
+**Author:** Zilong Wu / 武子龙 (Orion Biotech / 三极塔生物, New Zealand; Sanjita (Beijing) Biotechnology Co., Ltd. / 三极塔（北京）生物科技有限公司, Beijing, China)  
 **Contact:** `z.wu@orion-biotech.com`
 
 ---
