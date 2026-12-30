@@ -280,8 +280,6 @@ Across 60 years of Japanese surveillance, cross-country COVID-19 contrasts, 25-y
 
 **Author Contributions:** Z.W. conceived the study, designed the hypothesis-neutral audit framework, oversaw analyses, interpreted results, and approved the final manuscript.
 
-**AI Assistance Disclosure:** Large language model coding and analysis assistants were used to help generate bioinformatics scripts, run automated statistical and adversarial quality-control audits, and draft manuscript text; all code, statistical outputs, artifact checks, biological interpretations, and PubMed citations were verified directly against primary files and public databases by the author, who takes full responsibility for the integrity of the manuscript.
-
 ---
 
 ## References

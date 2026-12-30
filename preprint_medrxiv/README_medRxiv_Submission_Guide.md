@@ -26,5 +26,5 @@
    - **Supplementary Material:** `Supplementary_Table_S1_Negative_Null_Ledger.csv`
 5. **medRxiv Screening Tips (Already Satisfied in Our Draft):**
    - Ethics/IRB statement explicitly notes 100% secondary analysis of public de-identified datasets (no human subjects recruited).
-   - Funding, Competing Interests, Data Availability (with all accession IDs), and AI Assistance Disclosure are all included.
+   - Funding, Competing Interests, and Data Availability (with all accession IDs) are all included.
    - No clinical treatment recommendations or unverified causal claims (every confounder and limitation is explicitly declared).
